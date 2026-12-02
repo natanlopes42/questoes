@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Questões com PDF</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e2e8f0;
+      --green-bg: #dcfce7;
+      --green-border: #16a34a;
+      --green-text: #166534;
+      --red-bg: #fee2e2;
+      --red-border: #dc2626;
+      --red-text: #991b1b;
+    }
+
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; padding: 20px; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 820px; margin: 0 auto; }
+
+    h1 { font-size: 1.6rem; margin-bottom: 16px; text-align: center; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; margin-top: 12px; }
+    label:first-child { margin-top: 0; }
+
+    input[type="password"], input[type="text"], input[type="number"], select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+
+    input[type="file"] {
+      width: 100%;
+      padding: 10px;
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      background: #f8fafc;
+      cursor: pointer;
+    }
+
+    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+
+    .api-row { display: flex; gap: 8px; }
+    .api-row input { flex: 1; }
+
+    button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 11px 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    button:hover { background: var(--primary-hover); }
+    button:disabled { background: #94a3b8; cursor: not-allowed; }
+    button.secondary { background: #475569; }
+    button.secondary:hover { background: #334155; }
+    button.full { width: 100%; margin-top: 16px; padding: 13px; font-size: 1rem; }
+
+    .hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    .status { margin-top: 12px; font-size: 0.92rem; font-weight: 500; }
+    .status.error { color: var(--red-text); }
+    .status.ok { color: var(--green-text); }
+
+    .score-bar {
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e293b;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .question-header {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .enunciado { font-size: 1.02rem; margin-bottom: 16px; white-space: pre-wrap; }
+
+    .options { display: flex; flex-direction: column; gap: 10px; }
+
+    .option-btn {
+      text-align: left;
+      background: #f8fafc;
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-weight: 400;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .option-btn:hover:not(:disabled) { background: #eff6ff; border-color: var(--primary); }
+    .option-btn.selected { border-color: var(--primary); background: #eff6ff; font-weight: 500; }
+    .option-btn.correct { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); }
+    .option-btn.wrong { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
+
+    .letter { font-weight: 700; min-width: 22px; }
+
+    .explanations {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: none;
+    }
+    .explanations h4 { margin: 0 0 10px 0; font-size: 0.95rem; }
+    .exp-item {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      border-left: 4px solid var(--border);
+      background: #f8fafc;
+    }
+    .exp-item.exp-correct { border-left-color: var(--green-border); background: #f0fdf4; }
+    .exp-item.exp-wrong { border-left-color: var(--red-border); background: #fef2f2; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gerador de Questões por PDF</h1>
+
+    <!-- Configuração da API -->
+    <div class="card">
+      <label for="apiKey">Chave da API do Gemini (fica salva apenas neste navegador)</label>
+      <div class="api-row">
+        <input type="password" id="apiKey" placeholder="Cole sua chave AIza... aqui">
+        <button type="button" class="secondary" onclick="saveKey()">Salvar</button>
+      </div>
+      <div id="keyStatus" class="hint"></div>
+    </div>
+
+    <!-- Upload e Opções -->
+    <div class="card">
+      <label for="pdfFiles">Selecione um ou mais PDFs</label>
+      <input type="file" id="pdfFiles" accept="application/pdf" multiple>
+      <div class="hint">Dica: prefira arquivos de até 15 MB no total para um envio rápido.</div>
+
+      <div class="row">
+        <div>
+          <label for="numQuestions">Quantidade de questões</label>
+          <input type="number" id="numQuestions" min="1" max="20" value="5">
+        </div>
+        <div>
+          <label for="numOptions">Alternativas por questão</label>
+          <select id="numOptions">
+            <option value="4">4 alternativas (A–D)</option>
+            <option value="5" selected>5 alternativas (A–E)</option>
+          </select>
+        </div>
+        <div>
+          <label for="style">Estilo das questões</label>
+          <select id="style">
+            <option value="casos práticos e contextualizados de alta complexidade">Contextualizado / Caso Prático</option>
+            <option value="questões diretas e conceituais">Direto ao Ponto</option>
+            <option value="questões difíceis com pegadinhas sutis">Nível Avançado</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="extraPrompt">Instruções extras (opcional)</label>
+      <input type="text" id="extraPrompt" placeholder="Ex.: Focar em conduta, critérios diagnósticos ou capítulos específicos">
+
+      <button id="generateBtn" class="full" onclick="generateQuiz()">Gerar Questões</button>
+      <div id="status" class="status"></div>
+    </div>
+
+    <!-- Placar -->
+    <div id="scoreBar" class="score-bar">
+      <span>Progresso: <span id="answeredCount">0</span> / <span id="totalCount">0</span></span>
+      <span>Acertos: <span id="correctCount">0</span></span>
+    </div>
+
+    <!-- Lista de Questões -->
+    <div id="quizContainer"></div>
+  </div>
+
+  <script>
+    const KEY_STORAGE = "gemini_personal_api_key";
+    let quizData = [];
+    let answered = 0;
+    let correct = 0;
+
+    // Carrega chave salva ao abrir a página
+    window.onload = () => {
+      const saved = localStorage.getItem(KEY_STORAGE);
+      if (saved) {
+        document.getElementById("apiKey").value = saved;
+        document.getElementById("keyStatus").textContent = "Chave carregada do navegador.";
+      }
+    };
+
+    function saveKey() {
+      const key = document.getElementById("apiKey").value.trim();
+      if (!key) {
+        localStorage.removeItem(KEY_STORAGE);
+        document.getElementById("keyStatus").textContent = "Chave removida.";
+        return;
+      }
+      localStorage.setItem(KEY_STORAGE, key);
+      document.getElementById("keyStatus").textContent = "Chave salva com sucesso neste dispositivo.";
+    }
+
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result.split(",")[1]);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function generateQuiz() {
+      const apiKey = document.getElementById("apiKey").value.trim();
+      const files = document.getElementById("pdfFiles").files;
+      const numQuestions = document.getElementById("numQuestions").value;
+      const numOptions = document.getElementById("numOptions").value;
+      const style = document.getElementById("style").value;
+      const extraPrompt = document.getElementById("extraPrompt").value.trim();
+
+      const statusEl = document.getElementById("status");
+      const btn = document.getElementById("generateBtn");
+
+      if (!apiKey) {
+        statusEl.className = "status error";
+        statusEl.textContent = "Cole e salve sua chave da API do Gemini primeiro.";
+        return;
+      }
+      if (!files.length) {
+        statusEl.className = "status error";
+        statusEl.textContent = "Selecione pelo menos um arquivo PDF.";
+        return;
+      }
+
+      // Salva a chave automaticamente caso o usuário esqueça de clicar em Salvar
+      localStorage.setItem(KEY_STORAGE, apiKey);
+
+      btn.disabled = true;
+      statusEl.className = "status";
+      statusEl.textContent = "Lendo PDF(s) e gerando questões com o Gemini... Isso pode levar alguns segundos.";
+      document.getElementById("quizContainer").innerHTML = "";
+      document.getElementById("scoreBar").style.display = "none";
+
+      try {
+        const parts = [];
+        for (const file of files) {
+          const base64 = await fileToBase64(file);
+          parts.push({
+            inlineData: {
+              mimeType: "application/pdf",
+              data: base64
+            }
+          });
+        }
+
+        const promptText = `
+Com base exclusivamente no conteúdo dos PDFs anexados, elabore exatamente ${numQuestions} questões de múltipla escolha em português do Brasil.
+- Estilo: ${style}.
+- Cada questão deve ter exatamente ${numOptions} alternativas (letras A até ${numOptions == 4 ? "D" : "E"}), sendo apenas UMA correta.
+- Para TODAS as alternativas (tanto a correta quanto cada uma das erradas), escreva uma explicação clara e objetiva justificando por que está certa ou por que está incorreta com base no material.
+${extraPrompt ? `- Instrução adicional do usuário: ${extraPrompt}` : ""}
+        `.trim();
+
+        parts.push({ text: promptText });
+
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+        const payload = {
+          contents: [{ parts }],
+          generationConfig: {
+            responseMimeType: "application/json",
+            responseSchema: {
+              type: "ARRAY",
+              items: {
+                type: "OBJECT",
+                properties: {
+                  enunciado: { type: "STRING" },
+                  alternativas: {
+                    type: "ARRAY",
+                    items: {
+                      type: "OBJECT",
+                      properties: {
+                        letra: { type: "STRING" },
+                        texto: { type: "STRING" },
+                        correta: { type: "BOOLEAN" },
+                        explicacao: { type: "STRING" }
+                      },
+                      required: ["letra", "texto", "correta", "explicacao"]
+                    }
+                  }
+                },
+                required: ["enunciado", "alternativas"]
+              }
+            }
+          }
+        };
+
+        const response = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.error?.message || "Erro ao comunicar com a API do Gemini.");
+        }
+
+        const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawText) throw new Error("O Gemini não retornou conteúdo.");
+
+        quizData = JSON.parse(rawText);
+        renderQuiz();
+
+        statusEl.className = "status ok";
+        statusEl.textContent = `${quizData.length} questões geradas com sucesso!`;
+      } catch (err) {
+        statusEl.className = "status error";
+        statusEl.textContent = "Erro: " + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderQuiz() {
+      const container = document.getElementById("quizContainer");
+      container.innerHTML = "";
+      answered = 0;
+      correct = 0;
+
+      document.getElementById("totalCount").textContent = quizData.length;
+      document.getElementById("answeredCount").textContent = "0";
+      document.getElementById("correctCount").textContent = "0";
+      document.getElementById("scoreBar").style.display = "flex";
+
+      quizData.forEach((q, qIndex) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.id = `q-${qIndex}`;
+
+        let optionsHtml = "";
+        q.alternativas.forEach((alt, aIndex) => {
+          optionsHtml += `
+            <button type="button" class="option-btn" id="q-${qIndex}-opt-${aIndex}" onclick="selectOption(${qIndex}, ${aIndex})">
+              <span class="letter">${escapeHtml(alt.letra)})</span>
+              <span>${escapeHtml(alt.texto)}</span>
+            </button>
+          `;
+        });
+
+        let explanationsHtml = "";
+        q.alternativas.forEach((alt) => {
+          const cls = alt.correta ? "exp-correct" : "exp-wrong";
+          const tag = alt.correta ? "CORRETA" : "INCORRETA";
+          explanationsHtml += `
+            <div class="exp-item ${cls}">
+              <strong>${escapeHtml(alt.letra)}) [${tag}]:</strong> ${escapeHtml(alt.explicacao)}
+            </div>
+          `;
+        });
+
+        card.innerHTML = `
+          <div class="question-header">Questão ${qIndex + 1}</div>
+          <div class="enunciado">${escapeHtml(q.enunciado)}</div>
+          <div class="options">${optionsHtml}</div>
+          <div class="explanations" id="exp-${qIndex}">
+            <h4>Comentários das alternativas</h4>
+            ${explanationsHtml}
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+    }
+
+    function selectOption(qIndex, selectedIndex) {
+      const q = quizData[qIndex];
+      const expDiv = document.getElementById(`exp-${qIndex}`);
+
+      // Evita responder a mesma questão duas vezes
+      if (expDiv.style.display === "block") return;
+
+      q.alternativas.forEach((alt, idx) => {
+        const btn = document.getElementById(`q-${qIndex}-opt-${idx}`);
+        btn.disabled = true;
+
+        if (alt.correta) {
+          btn.classList.add("correct");
+        } else if (idx === selectedIndex && !alt.correta) {
+          btn.classList.add("wrong");
+        }
+      });
+
+      answered++;
+      if (q.alternativas[selectedIndex].correta) {
+        correct++;
+      }
+
+      document.getElementById("answeredCount").textContent = answered;
+      document.getElementById("correctCount").textContent = correct;
+      expDiv.style.display = "block";
+    }
+  </script>
+</body>
+</html>
