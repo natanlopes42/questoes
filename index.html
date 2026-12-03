@@ -87,11 +87,13 @@
       cursor: pointer;
     }
     button:hover { background: var(--primary-hover); }
-    button:disabled { background: #94a3b8; cursor: not-allowed; }
+    button:disabled { background: #94a3b8; cursor: not-allowed; opacity: 0.7; }
     button.secondary { background: #475569; }
     button.secondary:hover { background: #334155; }
     button.danger { background: #dc2626; }
-    button.danger:hover { background: #b91c1c; }
+    button.danger:hover:not(:disabled) { background: #b91c1c; }
+    button.outline-danger { background: #fff; color: #dc2626; border: 1.5px solid #dc2626; }
+    button.outline-danger:hover:not(:disabled) { background: #fef2f2; }
     button.full { width: 100%; margin-top: 16px; padding: 13px; font-size: 1rem; }
 
     .hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
@@ -187,7 +189,7 @@
         <div class="row">
           <div>
             <label for="themeFilter">Filtrar por Tema</label>
-            <select id="themeFilter" onchange="renderStudyQuiz()">
+            <select id="themeFilter" onchange="onThemeChange()">
               <option value="ALL">Todos os temas</option>
             </select>
           </div>
@@ -203,8 +205,9 @@
 
         <div class="actions-row">
           <button type="button" class="secondary" onclick="loadSavedQuestions()">Atualizar Banco</button>
-          <button type="button" class="secondary" onclick="renderStudyQuiz(true)">Sortear / Embaralhar</button>
-          <button type="button" class="danger" onclick="resetHistory()">Zerar Histórico de Feitas</button>
+          <button type="button" class="secondary" onclick="renderStudyQuiz(true)">Embaralhar</button>
+          <button type="button" class="outline-danger" onclick="resetHistory()">Zerar Histórico de Feitas</button>
+          <button type="button" id="deleteThemeBtn" class="danger" onclick="deleteSelectedTheme()" disabled>Excluir Tema Selecionado</button>
         </div>
 
         <div id="studyStatus" class="hint" style="margin-top:10px;">Carregando questões salvas...</div>
@@ -346,7 +349,6 @@
       renderStudyQuiz();
     }
 
-    // Gera um identificador estável para cada questão com base no enunciado
     function getQuestionId(q) {
       if (q.id) return q.id;
       const str = (q.enunciado || "").trim().toLowerCase().slice(0, 120);
@@ -398,6 +400,16 @@
       });
     }
 
+    function updateDeleteButtonState() {
+      const selectedTheme = document.getElementById("themeFilter").value;
+      document.getElementById("deleteThemeBtn").disabled = (selectedTheme === "ALL");
+    }
+
+    function onThemeChange() {
+      updateDeleteButtonState();
+      renderStudyQuiz();
+    }
+
     async function loadSavedQuestions() {
       const statusEl = document.getElementById("studyStatus");
       statusEl.textContent = "Carregando banco de questões...";
@@ -436,6 +448,76 @@
       });
 
       if (themes.includes(currentVal)) select.value = currentVal;
+      else select.value = "ALL";
+
+      updateDeleteButtonState();
+    }
+
+    async function deleteSelectedTheme() {
+      const selectedTheme = document.getElementById("themeFilter").value;
+      if (selectedTheme === "ALL") return;
+
+      const ghToken = document.getElementById("ghToken").value.trim();
+      const ghOwner = document.getElementById("ghOwner").value.trim();
+      const ghRepo = document.getElementById("ghRepo").value.trim();
+
+      if (!ghToken || !ghOwner || !ghRepo) {
+        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Adicionar PDF e Gerar' e salve.");
+        return;
+      }
+
+      const countInTheme = allQuestions.filter(q => (q.tema || "Sem tema") === selectedTheme).length;
+      const ok = confirm(`Tem certeza que deseja excluir permanentemente o tema "${selectedTheme}" (${countInTheme} questões) do seu GitHub?`);
+      if (!ok) return;
+
+      const btn = document.getElementById("deleteThemeBtn");
+      const statusEl = document.getElementById("studyStatus");
+      btn.disabled = true;
+      statusEl.textContent = `Excluindo tema "${selectedTheme}" no GitHub...`;
+
+      try {
+        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
+        const ghHeaders = {
+          "Authorization": `Bearer ${ghToken}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        };
+
+        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
+        if (!getRes.ok) {
+          const errData = await getRes.json();
+          throw new Error(errData.message || "Não foi possível ler o arquivo no GitHub.");
+        }
+
+        const fileData = await getRes.json();
+        const existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
+        const remaining = existingQuestions.filter(q => (q.tema || "Sem tema") !== selectedTheme);
+
+        const putRes = await fetch(ghApiUrl, {
+          method: "PUT",
+          headers: ghHeaders,
+          body: JSON.stringify({
+            message: `Remove tema: ${selectedTheme}`,
+            content: utf8ToBase64(JSON.stringify(remaining, null, 2)),
+            sha: fileData.sha
+          })
+        });
+
+        if (!putRes.ok) {
+          const errData = await putRes.json();
+          throw new Error(errData.message || "Erro ao salvar exclusão no GitHub.");
+        }
+
+        allQuestions = remaining;
+        document.getElementById("themeFilter").value = "ALL";
+        populateThemes();
+        renderStudyQuiz(true);
+        statusEl.textContent = `Tema "${selectedTheme}" excluído com sucesso! Restam ${allQuestions.length} questões no banco.`;
+      } catch (err) {
+        alert("Erro ao excluir tema: " + err.message);
+        statusEl.textContent = "Erro ao excluir tema: " + err.message;
+        updateDeleteButtonState();
+      }
     }
 
     function renderStudyQuiz(shuffle = true) {
@@ -595,7 +677,6 @@
           throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
         }
 
-        // Resumo das últimas 60 questões para o Gemini não repetir
         const existingSummary = existingQuestions
           .slice(0, 60)
           .map((q, i) => `${i + 1}. [${q.tema || "Geral"}] ${(q.enunciado || "").slice(0, 140)}`)
@@ -670,7 +751,6 @@ ${extraPrompt ? `\n- Instrução adicional: ${extraPrompt}` : ""}
           throw new Error("O Gemini não conseguiu extrair questões deste PDF.");
         }
 
-        // Garante ID único em cada nova questão
         newQuestions.forEach((q, idx) => {
           q.id = `q_${Date.now()}_${idx}`;
         });
