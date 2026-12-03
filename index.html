@@ -74,14 +74,15 @@
     }
 
     .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 
     button {
       background: var(--primary);
       color: #fff;
       border: none;
       border-radius: 8px;
-      padding: 11px 18px;
-      font-size: 0.95rem;
+      padding: 10px 16px;
+      font-size: 0.92rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -89,6 +90,8 @@
     button:disabled { background: #94a3b8; cursor: not-allowed; }
     button.secondary { background: #475569; }
     button.secondary:hover { background: #334155; }
+    button.danger { background: #dc2626; }
+    button.danger:hover { background: #b91c1c; }
     button.full { width: 100%; margin-top: 16px; padding: 13px; font-size: 1rem; }
 
     .hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
@@ -106,6 +109,8 @@
       border-radius: 10px;
       margin-bottom: 20px;
       font-weight: 600;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .question-meta {
@@ -186,15 +191,27 @@
               <option value="ALL">Todos os temas</option>
             </select>
           </div>
-          <div style="display:flex; align-items:flex-end; gap:8px;">
-            <button type="button" class="secondary" style="width:100%;" onclick="loadSavedQuestions()">Atualizar Banco</button>
+          <div>
+            <label for="statusFilter">Mostrar</label>
+            <select id="statusFilter" onchange="renderStudyQuiz()">
+              <option value="UNANSWERED" selected>Apenas não feitas</option>
+              <option value="WRONG">Apenas erradas (revisão)</option>
+              <option value="ALL">Todas (incluindo já feitas)</option>
+            </select>
           </div>
         </div>
+
+        <div class="actions-row">
+          <button type="button" class="secondary" onclick="loadSavedQuestions()">Atualizar Banco</button>
+          <button type="button" class="secondary" onclick="renderStudyQuiz(true)">Sortear / Embaralhar</button>
+          <button type="button" class="danger" onclick="resetHistory()">Zerar Histórico de Feitas</button>
+        </div>
+
         <div id="studyStatus" class="hint" style="margin-top:10px;">Carregando questões salvas...</div>
       </div>
 
       <div id="scoreBar" class="score-bar" style="display:none;">
-        <span>Respondidas: <span id="answeredCount">0</span> / <span id="totalCount">0</span></span>
+        <span>Nesta sessão: <span id="answeredCount">0</span> / <span id="totalCount">0</span></span>
         <span>Acertos: <span id="correctCount">0</span></span>
       </div>
 
@@ -207,8 +224,8 @@
         <label for="apiKey">Chave da API do Gemini (AIza...)</label>
         <input type="password" id="apiKey" placeholder="Cole sua chave do Google AI Studio">
 
-        <label for="ghToken">Token do GitHub (github_pat_...)</label>
-        <input type="password" id="ghToken" placeholder="Cole seu Fine-grained Token com permissão Contents">
+        <label for="ghToken">Token do GitHub (ghp_... ou github_pat_...)</label>
+        <input type="password" id="ghToken" placeholder="Cole seu Token do GitHub">
 
         <div class="row">
           <div>
@@ -228,7 +245,7 @@
       <div class="card">
         <label for="pdfFiles">Selecione um ou mais PDFs</label>
         <input type="file" id="pdfFiles" accept="application/pdf" multiple>
-        <div class="hint">O Gemini vai identificar os temas/capítulos do PDF e classificar cada questão automaticamente.</div>
+        <div class="hint">O Gemini consulta seu banco atual para evitar repetir questões já criadas.</div>
 
         <div class="row">
           <div>
@@ -253,9 +270,9 @@
         </div>
 
         <label for="extraPrompt">Instruções extras (opcional)</label>
-        <input type="text" id="extraPrompt" placeholder="Ex.: Agrupar pelos títulos principais das seções do PDF">
+        <input type="text" id="extraPrompt" placeholder="Ex.: Focar em conduta, critérios diagnósticos ou capítulos específicos">
 
-        <button id="generateBtn" class="full" onclick="generateAndSave()">Gerar Questões e Salvar no GitHub</button>
+        <button id="generateBtn" class="full" onclick="generateAndSave()">Gerar Questões Inéditas e Salvar no GitHub</button>
         <div id="status" class="status"></div>
       </div>
     </div>
@@ -263,6 +280,8 @@
 
   <script>
     const FILE_PATH = "questoes.json";
+    const HISTORY_KEY = "quiz_answered_history_v1";
+
     let allQuestions = [];
     let currentFiltered = [];
     let answered = 0;
@@ -284,7 +303,6 @@
       document.getElementById("apiKey").value = localStorage.getItem("gemini_personal_api_key") || "";
       document.getElementById("ghToken").value = localStorage.getItem("gh_personal_token") || "";
 
-      // Tenta detectar automaticamente usuário e repositório pela URL do GitHub Pages
       let savedOwner = localStorage.getItem("gh_owner") || "";
       let savedRepo = localStorage.getItem("gh_repo") || "";
 
@@ -306,6 +324,47 @@
       localStorage.setItem("gh_owner", document.getElementById("ghOwner").value.trim());
       localStorage.setItem("gh_repo", document.getElementById("ghRepo").value.trim());
       document.getElementById("settingsStatus").textContent = "Configurações salvas neste navegador.";
+    }
+
+    function getHistory() {
+      try {
+        return JSON.parse(localStorage.getItem(HISTORY_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveQuestionHistory(qId, isCorrect) {
+      const history = getHistory();
+      history[qId] = isCorrect ? "correct" : "wrong";
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+    }
+
+    function resetHistory() {
+      if (!confirm("Deseja zerar o histórico de questões já respondidas neste dispositivo?")) return;
+      localStorage.removeItem(HISTORY_KEY);
+      renderStudyQuiz();
+    }
+
+    // Gera um identificador estável para cada questão com base no enunciado
+    function getQuestionId(q) {
+      if (q.id) return q.id;
+      const str = (q.enunciado || "").trim().toLowerCase().slice(0, 120);
+      let hash = 0;
+      for (let i = 0; i < str.length; i++) {
+        hash = ((hash << 5) - hash) + str.charCodeAt(i);
+        hash |= 0;
+      }
+      return "q_" + Math.abs(hash);
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
     }
 
     function escapeHtml(text) {
@@ -355,9 +414,8 @@
         if (!res.ok) throw new Error("Não foi possível ler o arquivo de questões.");
 
         allQuestions = await res.json();
-        statusEl.textContent = `${allQuestions.length} questões carregadas do seu GitHub.`;
         populateThemes();
-        renderStudyQuiz();
+        renderStudyQuiz(true);
       } catch (err) {
         statusEl.textContent = "Banco vazio ou aguardando publicação do GitHub Pages.";
       }
@@ -380,11 +438,28 @@
       if (themes.includes(currentVal)) select.value = currentVal;
     }
 
-    function renderStudyQuiz() {
+    function renderStudyQuiz(shuffle = true) {
       const selectedTheme = document.getElementById("themeFilter").value;
-      currentFiltered = selectedTheme === "ALL"
+      const statusFilter = document.getElementById("statusFilter").value;
+      const history = getHistory();
+
+      let list = selectedTheme === "ALL"
         ? allQuestions
         : allQuestions.filter(q => (q.tema || "Sem tema") === selectedTheme);
+
+      const totalTheme = list.length;
+
+      if (statusFilter === "UNANSWERED") {
+        list = list.filter(q => !history[getQuestionId(q)]);
+      } else if (statusFilter === "WRONG") {
+        list = list.filter(q => history[getQuestionId(q)] === "wrong");
+      }
+
+      currentFiltered = shuffle ? shuffleArray(list) : list;
+
+      const statusEl = document.getElementById("studyStatus");
+      const doneCount = Object.keys(history).length;
+      statusEl.textContent = `Banco total: ${allQuestions.length} questões | Já feitas: ${doneCount} | Exibindo agora: ${currentFiltered.length} de ${totalTheme}`;
 
       const container = document.getElementById("quizContainer");
       container.innerHTML = "";
@@ -393,6 +468,9 @@
 
       if (!currentFiltered.length) {
         document.getElementById("scoreBar").style.display = "none";
+        if (allQuestions.length > 0) {
+          container.innerHTML = `<div class="card">Nenhuma questão disponível para este filtro. Você já respondeu todas deste tema ou pode mudar o filtro acima para <strong>Todas</strong> ou <strong>Zerar Histórico</strong>.</div>`;
+        }
         return;
       }
 
@@ -454,8 +532,11 @@
         else if (idx === selectedIndex && !alt.correta) btn.classList.add("wrong");
       });
 
+      const isCorrect = Boolean(q.alternativas[selectedIndex].correta);
+      saveQuestionHistory(getQuestionId(q), isCorrect);
+
       answered++;
-      if (q.alternativas[selectedIndex].correta) correct++;
+      if (isCorrect) correct++;
 
       document.getElementById("answeredCount").textContent = answered;
       document.getElementById("correctCount").textContent = correct;
@@ -491,9 +572,37 @@
 
       btn.disabled = true;
       statusEl.className = "status";
-      statusEl.textContent = "1/2: Lendo PDF(s) e gerando questões por tema com o Gemini...";
+      statusEl.textContent = "1/3: Verificando questões já existentes no GitHub...";
 
       try {
+        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
+        const ghHeaders = {
+          "Authorization": `Bearer ${ghToken}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        };
+
+        let existingQuestions = [];
+        let fileSha = null;
+
+        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
+        if (getRes.ok) {
+          const fileData = await getRes.json();
+          fileSha = fileData.sha;
+          existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
+        } else if (getRes.status !== 404) {
+          const errData = await getRes.json();
+          throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
+        }
+
+        // Resumo das últimas 60 questões para o Gemini não repetir
+        const existingSummary = existingQuestions
+          .slice(0, 60)
+          .map((q, i) => `${i + 1}. [${q.tema || "Geral"}] ${(q.enunciado || "").slice(0, 140)}`)
+          .join("\n");
+
+        statusEl.textContent = "2/3: Lendo PDF(s) e gerando questões inéditas com o Gemini...";
+
         const parts = [];
         for (const file of files) {
           const base64 = await fileToBase64(file);
@@ -501,12 +610,14 @@
         }
 
         const promptText = `
-Com base exclusivamente no conteúdo dos PDFs anexados, elabore exatamente ${numQuestions} questões de múltipla escolha em português do Brasil.
-- Identifique os temas/capítulos exatamente como nomeados no PDF e preencha o campo "tema" de cada questão com o nome do tema correspondente (padronize o nome do tema para questões do mesmo assunto).
+Analise o conteúdo dos PDFs anexados (incluindo textos, slides, tabelas e imagens) e elabore exatamente ${numQuestions} questões de múltipla escolha INÉDITAS em português do Brasil.
+- É obrigatório retornar exatamente ${numQuestions} questões. Nunca retorne uma lista vazia.
+- Identifique os temas/capítulos do PDF e preencha o campo "tema" de cada questão (padronize o nome do tema para questões do mesmo assunto).
 - Estilo: ${style}.
 - Cada questão deve ter exatamente ${numOptions} alternativas (A até ${numOptions == 4 ? "D" : "E"}), sendo apenas UMA correta.
 - Explique detalhadamente por que a correta está certa e por que cada uma das outras está errada.
-${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
+${existingSummary ? `\nATENÇÃO - NÃO REPITA QUESTÕES: As questões abaixo já existem no banco. NÃO crie perguntas iguais, parecidas ou que cobrem exatamente o mesmo ponto já cobrado abaixo. Explore outros detalhes, critérios, condutas ou cenários diferentes do PDF:\n${existingSummary}` : ""}
+${extraPrompt ? `\n- Instrução adicional: ${extraPrompt}` : ""}
         `.trim();
 
         parts.push({ text: promptText });
@@ -551,33 +662,24 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
         const gData = await gRes.json();
         if (!gRes.ok) throw new Error(gData.error?.message || "Erro na API do Gemini.");
 
-        const newQuestions = JSON.parse(gData.candidates[0].content.parts[0].text);
+        const rawText = gData.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawText) throw new Error("O Gemini não retornou texto. Tente um PDF menor.");
 
-        // 2/2: Salvar no GitHub
-        statusEl.textContent = "2/2: Salvando questões no seu repositório do GitHub...";
-        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
-        const ghHeaders = {
-          "Authorization": `Bearer ${ghToken}`,
-          "Accept": "application/vnd.github+json",
-          "Content-Type": "application/json"
-        };
-
-        let existingQuestions = [];
-        let fileSha = null;
-
-        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
-        if (getRes.ok) {
-          const fileData = await getRes.json();
-          fileSha = fileData.sha;
-          existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
-        } else if (getRes.status !== 404) {
-          const errData = await getRes.json();
-          throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
+        const newQuestions = JSON.parse(rawText);
+        if (!Array.isArray(newQuestions) || newQuestions.length === 0) {
+          throw new Error("O Gemini não conseguiu extrair questões deste PDF.");
         }
+
+        // Garante ID único em cada nova questão
+        newQuestions.forEach((q, idx) => {
+          q.id = `q_${Date.now()}_${idx}`;
+        });
+
+        statusEl.textContent = "3/3: Salvando questões inéditas no GitHub...";
 
         const merged = [...newQuestions, ...existingQuestions];
         const putBody = {
-          message: `Adiciona ${newQuestions.length} questões via PDF`,
+          message: `Adiciona ${newQuestions.length} questões inéditas via PDF`,
           content: utf8ToBase64(JSON.stringify(merged, null, 2))
         };
         if (fileSha) putBody.sha = fileSha;
@@ -593,13 +695,12 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
           throw new Error("Erro ao salvar no GitHub: " + (errData.message || putRes.status));
         }
 
-        // Atualiza imediatamente na tela sem precisar esperar o GitHub Pages reconstruir
         allQuestions = merged;
         populateThemes();
-        renderStudyQuiz();
+        renderStudyQuiz(true);
 
         statusEl.className = "status ok";
-        statusEl.textContent = `${newQuestions.length} questões geradas e salvas no GitHub! Vá para a aba "Estudar" para responder.`;
+        statusEl.textContent = `${newQuestions.length} questões inéditas geradas e salvas no GitHub!`;
       } catch (err) {
         statusEl.className = "status error";
         statusEl.textContent = "Erro: " + err.message;
