@@ -3848,43 +3848,6 @@
     "id": "q_1796423639165_7"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Em qual das seguintes condições há maior probabilidade de se encontrarem cilindros hialinos no sedimento urinário?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Depleção de volume (pré-renal).",
-        "correta": true,
-        "explicacao": "Cilindros hialinos são formados pela proteína de Tamm-Horsfall e podem aparecer na urina concentrada de pacientes com depleção de volume."
-      },
-      {
-        "letra": "B",
-        "texto": "Necrose tubular aguda.",
-        "correta": false,
-        "explicacao": "Na NTA, predominam cilindros granulosos marrons e células epiteliais tubulares."
-      },
-      {
-        "letra": "C",
-        "texto": "Nefrite intersticial aguda.",
-        "correta": false,
-        "explicacao": "A NIA cursa com cilindros leucocitários e eosinófilos na urinálise."
-      },
-      {
-        "letra": "D",
-        "texto": "Uropatia obstrutiva.",
-        "correta": false,
-        "explicacao": "Geralmente apresenta sedimento urinário pouco alterado ou com hemácias e leucócitos esparsos."
-      },
-      {
-        "letra": "E",
-        "texto": "Glomerulonefrite difusa aguda.",
-        "correta": false,
-        "explicacao": "Apresenta cilindros hemáticos característicos."
-      }
-    ],
-    "id": "q_1796423639165_8"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Mulher de 24 anos em uso de ibuprofeno apresenta febre, lesões cutâneas e insuficiência renal aguda. Qual a hipótese diagnóstica e o achado urinário mais provável?",
     "alternativas": [
@@ -3994,43 +3957,6 @@
       }
     ],
     "id": "q_1796423639165_11"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Qual medida preventiva possui a evidência mais robusta e é recomendada para pacientes de alto risco submetidos a exames com contraste iodado (prevenção de NIC)?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Expansão volêmica intravenosa com solução salina isotônica ou bicarbonato de sódio.",
-        "correta": true,
-        "explicacao": "A hidratação venosa vigorosa é a medida com maior eficácia comprovada para prevenir a nefropatia induzida por contraste."
-      },
-      {
-        "letra": "B",
-        "texto": "Suspensão de estatinas e IECA 48 horas antes.",
-        "correta": false,
-        "explicacao": "Estatinas em doses de ataque podem até exercer efeito nefroprotetor, e IECA não precisam ser suspensos rotineiramente por esse motivo."
-      },
-      {
-        "letra": "C",
-        "texto": "Administração de N-acetilcisteína oral em altas doses isolada.",
-        "correta": false,
-        "explicacao": "A N-acetilcisteína tem eficácia questionada e inferior à hidratação adequada."
-      },
-      {
-        "letra": "D",
-        "texto": "Uso de diuréticos de alça durante o exame para lavar os túbulos.",
-        "correta": false,
-        "explicacao": "Diuréticos aumentam o risco de desidratação e concentração medular do contraste, piorando a lesão renal."
-      },
-      {
-        "letra": "E",
-        "texto": "Uso profilático de manitol hipertônico.",
-        "correta": false,
-        "explicacao": "O manitol não é recomendado devido ao risco de expansão osmótica deletéria."
-      }
-    ],
-    "id": "q_1796423639165_12"
   },
   {
     "tema": "Tubulopatias",
@@ -4292,43 +4218,6 @@
     "id": "q_1796423639165_19"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente oncológico em programação de radioterapia apresenta LRA oligúrica, hipercalemia, cilindros granulosos e fração de excreção de sódio (FENa) de 2,5%. O diagnóstico mais provável é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Insuficiência renal aguda pré-renal.",
-        "correta": false,
-        "explicacao": "A FENa em pré-renal é tipicamente menor que 1%."
-      },
-      {
-        "letra": "B",
-        "texto": "Síndrome de lise tumoral espontânea ou pré-tratamento.",
-        "correta": false,
-        "explicacao": "Pode cursar com hiperuricemia, mas o padrão com cilindros granulosos e FENa > 1% aponta para necrose tubular."
-      },
-      {
-        "letra": "C",
-        "texto": "Necrose tubular aguda (NTA).",
-        "correta": true,
-        "explicacao": "FENa > 1% (neste caso 2,5%), presença de cilindros granulosos e perda da capacidade de concentração indicam necrose tubular aguda."
-      },
-      {
-        "letra": "D",
-        "texto": "Amiloidose renal secundária.",
-        "correta": false,
-        "explicacao": "Cursa com proteinúria nefrótica crônica, não com queda aguda abrupta e FENa elevada."
-      },
-      {
-        "letra": "E",
-        "texto": "Obstrução bilateral por massa tumoral.",
-        "correta": false,
-        "explicacao": "Geralmente cursa com rins hidronefróticos ao ultrassom, sem necessariamente FENa alta na fase inicial."
-      }
-    ],
-    "id": "q_1796423639165_20"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Quais são as etiologias de nefrite intersticial aguda mais frequentemente encontradas em idosos na prática clínica?",
     "alternativas": [
@@ -4403,43 +4292,6 @@
     "id": "q_1796423639165_22"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente diabético em uso de IECA/metformina realiza angioplastia coronariana e 48 horas depois apresenta febre, dor lombar, livedo reticular em membros inferiores, eosinofilia e queda de complemento. A principal causa da lesão renal é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Nefrotoxicidade direta pelo contraste iodado.",
-        "correta": false,
-        "explicacao": "A NIC clássica não cursa com livedo reticular, eosinofilia acentuada ou queda do complemento."
-      },
-      {
-        "letra": "B",
-        "texto": "Nefrite intersticial aguda medicamentosa.",
-        "correta": false,
-        "explicacao": "Embora haja eosinofilia, o livedo reticular e a manipulação arterial aórtica direcionam para outra etiologia."
-      },
-      {
-        "letra": "C",
-        "texto": "Crioglobulinemia mista essencial.",
-        "correta": false,
-        "explicacao": "Menos provável no contexto pós-cateterismo imediato com êmbolos."
-      },
-      {
-        "letra": "D",
-        "texto": "Doença ateroembólica renal (êmbolos de colesterol).",
-        "correta": true,
-        "explicacao": "A manipulação de cateteres na aorta em pacientes com ateromatose pode causar embolização de cristais de colesterol, cursando com livedo reticular, eosinofilia e queda do complemento."
-      },
-      {
-        "letra": "E",
-        "texto": "Nefropatia por ácido úrico.",
-        "correta": false,
-        "explicacao": "Típica de síndrome de lise tumoral."
-      }
-    ],
-    "id": "q_1796423639165_23"
-  },
-  {
     "tema": "Tubulopatias",
     "enunciado": "Qual fármaco é classicamente utilizado para prevenir e tratar o diabetes insipidus nefrogênico induzido pelo uso crônico de lítio?",
     "alternativas": [
@@ -4475,80 +4327,6 @@
       }
     ],
     "id": "q_1796423639165_24"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente com linfoma não Hodgkin em quimioterapia apresenta hipercalemia grave, hipocalcemia, hiperuricemia e hiperfosfatemia. Qual a condição clínica e a conduta imediata?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Nefrite intersticial — hidratação vigorosa.",
-        "correta": false,
-        "explicacao": "O quadro metabólico é característico de lise tumoral."
-      },
-      {
-        "letra": "B",
-        "texto": "Síndrome de lise tumoral — reposição imediata de cálcio em todos os casos sintomáticos ou não.",
-        "correta": false,
-        "explicacao": "A reposição de cálcio deve ser cautelosa pelo risco de precipitação de fosfato de cálcio."
-      },
-      {
-        "letra": "C",
-        "texto": "Síndrome de lise tumoral — restrição hídrica rigorosa.",
-        "correta": false,
-        "explicacao": "A hidratação deve ser vigorosa para depurar ácido úrico e fosfato."
-      },
-      {
-        "letra": "D",
-        "texto": "Síndrome de lise tumoral — hidratação vigorosa e medidas hipouricemiantes.",
-        "correta": true,
-        "explicacao": "A lise tumoral cursa com hipercalemia, hiperuricemia, hiperfosfatemia e hipocalcemia. O manejo requer hidratação agressiva e controle metabólico."
-      },
-      {
-        "letra": "E",
-        "texto": "Síndrome nefrítica aguda — restrição de sódio.",
-        "correta": false,
-        "explicacao": "Incompatível com o perfil bioquímico apresentado."
-      }
-    ],
-    "id": "q_1796423639165_25"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Em relação à Lesão Renal Aguda (LRA) adquirida no ambiente hospitalar, assinale a afirmativa INCORRETA:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Na necrose tubular aguda, o sódio urinário costuma ser superior a 20-40 mEq/L e a FENa é maior que 2%.",
-        "correta": false,
-        "explicacao": "Esta afirmativa é verdadeira (tubulos danificados perdem a capacidade de reabsorver sódio)."
-      },
-      {
-        "letra": "B",
-        "texto": "Na LRA pré-renal, observa-se aumento desproporcional da ureia em relação à creatinina sérica.",
-        "correta": false,
-        "explicacao": "Verdadeiro (reabsorção passiva aumentada de ureia)."
-      },
-      {
-        "letra": "C",
-        "texto": "A nefropatia por contraste é definida como aumento de pelo menos 0,5 mg/dL ou 25% da creatinina basal.",
-        "correta": false,
-        "explicacao": "Verdadeiro, critério padrão."
-      },
-      {
-        "letra": "D",
-        "texto": "O achado histopatológico mais comum nas biópsias de pacientes com LRA associada à COVID-19 é a necrose tubular aguda.",
-        "correta": false,
-        "explicacao": "Verdadeiro, NTA é o achado mais frequente na LRA por COVID-19."
-      },
-      {
-        "letra": "E",
-        "texto": "O mecanismo pelo qual os AINEs causam insuficiência renal é a vasoconstrição da arteríola eferente por inibição das prostaglandinas.",
-        "correta": true,
-        "explicacao": "Incorreto! Os AINEs inibem as prostaglandinas que mantêm a dilatação da arteríola AFERENTE, e não da eferente."
-      }
-    ],
-    "id": "q_1796423639165_26"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -4625,43 +4403,6 @@
     "id": "q_1796423639165_28"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 72 anos com DRC basal e endocardite por Enterococcus em uso de gentamicina apresenta LRA oligúrica com FENa > 1% e cilindros granulosos marrons. O dado que mais fortemente sugere NTA por aminoglicosídeo é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Início da retenção de escórias após episódio transitório de hipotensão.",
-        "correta": false,
-        "explicacao": "Isso caracterizaria insulto isquêmico puro."
-      },
-      {
-        "letra": "B",
-        "texto": "Volume de diurese preservado.",
-        "correta": false,
-        "explicacao": "A NTA pode ser não oligúrica, mas o sedimento é soberano."
-      },
-      {
-        "letra": "C",
-        "texto": "Presença de cilindros granulosos marrons e células epiteliais tubulares, com instalação gradual após vários dias de uso.",
-        "correta": true,
-        "explicacao": "A nefrotoxicidade por aminoglicosídeos manifesta-se tipicamente após 5-7 dias de tratamento, com LRA não oligúrica e cilindros granulosos marrons."
-      },
-      {
-        "letra": "D",
-        "texto": "Ausência absoluta de eosinófilos que descarta qualquer lesão tóxica.",
-        "correta": false,
-        "explicacao": "Eosinófilos estão ausentes na NTA tóxica, o que é esperado."
-      },
-      {
-        "letra": "E",
-        "texto": "Resposta imediata à reposição volêmica.",
-        "correta": false,
-        "explicacao": "NTA não responde a expansão volêmica."
-      }
-    ],
-    "id": "q_1796423639165_29"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Quantas pirâmides renais são encontradas tipicamente em cada rim humano adulto?",
     "alternativas": [
@@ -4734,43 +4475,6 @@
       }
     ],
     "id": "q_1796423639165_31"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente de 65 anos, diabético e hipertenso, com creatinina de 2,5 mg/dL, necessita realizar exames com contraste iodado. Assinale a conduta adequada para profilaxia da nefropatia por contraste:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Suspender furosemida, realizar hidratação venosa com soro fisiológico, menor volume de contraste e agente isosmolar.",
-        "correta": true,
-        "explicacao": "A hidratação adequada, suspensão de diuréticos depletores e uso mínimo de contraste de baixa ou alta osmolalidade (preferência isosmolar/baixo osmolar) formam a base preventiva."
-      },
-      {
-        "letra": "B",
-        "texto": "Suspender IECA, hidratar com soro hipotônico e usar contraste hiperosmolar.",
-        "correta": false,
-        "explicacao": "Contraste hiperosmolar é contraindicado pelo alto risco de nefrotoxicidade."
-      },
-      {
-        "letra": "C",
-        "texto": "Manter diuréticos em dose alta e realizar restrição hídrica.",
-        "correta": false,
-        "explicacao": "Restrição hídrica e diuréticos aumentam drasticamente o risco de NIC."
-      },
-      {
-        "letra": "D",
-        "texto": "Usar manitol isolado sem hidratação salina.",
-        "correta": false,
-        "explicacao": "Manitol não substitui a expansão volêmica com soro isotônico."
-      },
-      {
-        "letra": "E",
-        "texto": "Realizar hemodiálise profilática imediata pré-exame.",
-        "correta": false,
-        "explicacao": "Hemodiálise profilática não previne a lesão renal pelo contraste e não é recomendada."
-      }
-    ],
-    "id": "q_1796423639165_32"
   },
   {
     "tema": "Tubulopatias",
@@ -4921,80 +4625,6 @@
     "id": "q_1796423639165_36"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente com histórico de esforço físico intenso sob calor e desidratação apresenta CPK superior a 15.000 UI/L, urina escura com sangue positivo na fita e ausência de hemácias significativas ao microscópio. O diagnóstico é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Glomerulonefrite aguda.",
-        "correta": false,
-        "explicacao": "Apresenta hemácias dismórficas ao microscópio."
-      },
-      {
-        "letra": "B",
-        "texto": "Embolia por colesterol.",
-        "correta": false,
-        "explicacao": "Sem relação com CPK elevada por esforço."
-      },
-      {
-        "letra": "C",
-        "texto": "Nefrite intersticial aguda.",
-        "correta": false,
-        "explicacao": "CPK estaria normal."
-      },
-      {
-        "letra": "D",
-        "texto": "Lesão renal aguda por rabdomiólise.",
-        "correta": true,
-        "explicacao": "A tríade de história de esforço/trauma, CPK extremamente elevada e teste de sangue positivo na fita sem hemácias ao microscópio confirma rabdomiólise."
-      },
-      {
-        "letra": "E",
-        "texto": "Infecção do trato urinário inferior.",
-        "correta": false,
-        "explicacao": "Não explica a elevação maciça de CPK."
-      }
-    ],
-    "id": "q_1796423639165_37"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Qual das seguintes medidas é a mais indicada para prevenir Lesão Renal Aguda em paciente com DRC estágio 3 agendado para angiografia coronária percutânea?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Administração de acetilcisteína oral isolada.",
-        "correta": false,
-        "explicacao": "Menos eficaz que a hidratação."
-      },
-      {
-        "letra": "B",
-        "texto": "Alcalinização da urina com bicarbonato e suspensão de losartana profilaticamente.",
-        "correta": false,
-        "explicacao": "Suspender IECA/BRA rotineiramente não previne NIC de forma superior à hidratação."
-      },
-      {
-        "letra": "C",
-        "texto": "Infusão intravenosa de solução salina 0,9%.",
-        "correta": true,
-        "explicacao": "A hidratação venosa com solução salina isotônica é a conduta padrão ouro e mais eficaz para prevenir a nefropatia induzida por contraste."
-      },
-      {
-        "letra": "D",
-        "texto": "Uso de manitol em bolus antes do contraste.",
-        "correta": false,
-        "explicacao": "Manitol não é recomendado."
-      },
-      {
-        "letra": "E",
-        "texto": "Administração de furosemida em altas doses.",
-        "correta": false,
-        "explicacao": "Piora o risco de nefrotoxicidade."
-      }
-    ],
-    "id": "q_1796423639165_38"
-  },
-  {
     "tema": "Tubulopatias",
     "enunciado": "Homem em uso de lítio há mais de 10 anos apresenta poliúria intensa (8 litros/dia), sódio sérico limítrofe alto e urina muito diluída (densidade 1.005). O diagnóstico é:",
     "alternativas": [
@@ -5067,80 +4697,6 @@
       }
     ],
     "id": "q_1796423639165_40"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem com histórico de maratona apresenta urina escura, hipotensão, creatinina 1,6 mg/dL, potássio 5,5 mEq/L e mioglobinúria. Qual a melhor estratégia de tratamento preventivo para evitar LRA?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Apenas administração de diurético de alça em bolus.",
-        "correta": false,
-        "explicacao": "Diuréticos isolados não previnem a lesão tubular sem hidratação adequada."
-      },
-      {
-        "letra": "B",
-        "texto": "Reposição volêmica com solução glicosada e cloreto de potássio.",
-        "correta": false,
-        "explicacao": "Potássio está contraindicado na vigência de hipercalemia e rabdomiólise."
-      },
-      {
-        "letra": "C",
-        "texto": "Reposição volêmica agressiva com solução salina e alcalinização da urina com bicarbonato de sódio.",
-        "correta": true,
-        "explicacao": "A expansão volêmica vigorosa associada à alcalinização urinária com bicarbonato previne a precipitação de mioglobina nos túbulos renais."
-      },
-      {
-        "letra": "D",
-        "texto": "Restrição hídrica para evitar edema pulmonar.",
-        "correta": false,
-        "explicacao": "Restrição agrava a lesão renal por hipoperfusão e precipitação de pigmentos."
-      },
-      {
-        "letra": "E",
-        "texto": "Uso exclusivo de inibidores da ECA.",
-        "correta": false,
-        "explicacao": "IECA é nefrotóxico em vigência de depleção volêmica e rabdomiólise."
-      }
-    ],
-    "id": "q_1796423639165_41"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Mulher com tumores mediastinais vai iniciar quimioterapia e recebe hidratação venosa e alopurinol para prevenir a síndrome de lise tumoral. Essa síndrome cursa com hiperuricemia e:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Hipercalcemia e hiperfosfatemia.",
-        "correta": false,
-        "explicacao": "Ocorre hipocalcemia, e não hipercalcemia."
-      },
-      {
-        "letra": "B",
-        "texto": "Hipocalcemia e hiperfosfatemia.",
-        "correta": true,
-        "explicacao": "A lise celular liberada maciçamente no sangue gera hiperfosfatemia, que por sua vez se liga ao cálcio circulante, provocando hipocalcemia secundária."
-      },
-      {
-        "letra": "C",
-        "texto": "Hipercalcemia e hipofosfatemia.",
-        "correta": false,
-        "explicacao": "Invertido."
-      },
-      {
-        "letra": "D",
-        "texto": "Hipocalcemia e hipofosfatemia.",
-        "correta": false,
-        "explicacao": "O fósforo está elevado."
-      },
-      {
-        "letra": "E",
-        "texto": "Normocalcemia e hipofosfatemia isolada.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      }
-    ],
-    "id": "q_1796423639165_42"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -5439,80 +4995,6 @@
     "id": "q_1796423639165_50"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Na Lesão Renal Aguda associada à necrose tubular aguda (NTA), assinale a alternativa correta:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "O sódio urinário se mostra elevado (> 40 mEq/L) devido à perda da capacidade de reabsorção tubular.",
-        "correta": true,
-        "explicacao": "Com os túbulos lesados, há perda da capacidade de reabsorver sódio, resultando em sódio urinário alto e FENa > 1%."
-      },
-      {
-        "letra": "B",
-        "texto": "O edema agudo de pulmão é impossível na fase oligúrica.",
-        "correta": false,
-        "explicacao": "Ocorre retenção hídrica grave na oligúria, sendo o edema agudo de pulmão uma complicação temida."
-      },
-      {
-        "letra": "C",
-        "texto": "Rins de tamanho reduzido são achados comuns na NTA aguda.",
-        "correta": false,
-        "explicacao": "Rins reduzidos sugerem doença renal crônica prévia."
-      },
-      {
-        "letra": "D",
-        "texto": "As microvilosidades do túbulo proximal aumentam a reabsorção de potássio.",
-        "correta": false,
-        "explicacao": "As microvilosidades sofrem necrose e descamação (cilindros)."
-      },
-      {
-        "letra": "E",
-        "texto": "A hipopotassemia é a principal ameaça à vida na oligúria.",
-        "correta": false,
-        "explicacao": "A hipercalemia é o distúrbio eletrolítico mais grave e ameaçador na oligúria."
-      }
-    ],
-    "id": "q_1796423639165_51"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 32 anos encontrado arresponsivo, com CPK de 40.650 U/L, creatinina 2,8 mg/dL, FENa < 1% (pré-renal/rabdomiólise inicial), hipercalemia e acidose metabólica. Qual a conduta imediata mais adequada?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Glicose intravenosa a 5% isolada.",
-        "correta": false,
-        "explicacao": "Não trata a acidose ou a agressão renal."
-      },
-      {
-        "letra": "B",
-        "texto": "Gluconato de cálcio intravenoso se houver alterações eletrocardiográficas ou hipercalemia grave.",
-        "correta": false,
-        "explicacao": "Embora o cálcio seja usado na hipercalemia grave com alterações de ECG, a hidratação venosa agressiva é a base imediata para proteger os rins da mioglobina."
-      },
-      {
-        "letra": "C",
-        "texto": "Hemodiálise de emergência sem hidratação prévia.",
-        "correta": false,
-        "explicacao": "A diálise é reservada para refratariedade clínica, sendo a hidratação a primeira linha."
-      },
-      {
-        "letra": "D",
-        "texto": "Naloxona intravenosa.",
-        "correta": false,
-        "explicacao": "Indicada para reversão de overdose de opiáceos se houver depressão respiratória, mas não trata a lesão renal estabelecida por rabdomiólise."
-      },
-      {
-        "letra": "E",
-        "texto": "Solução salina 0,9% intravenosa em grande volume.",
-        "correta": true,
-        "explicacao": "A expansão volêmica agressiva com soro fisiológico é a conduta inicial mandatória para restaurar a perfusão renal e prevenir a precipitação de mioglobina."
-      }
-    ],
-    "id": "q_1796423639165_52"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Paciente de 70 anos com câncer gástrico acamada, em uso de anticoagulante profilático, apresenta LRA com eosinofilia (990/mm³), cianose bilateral na planta dos pés (purple toes) e livedo. O diagnóstico provável pode ser sugerido por:",
     "alternativas": [
@@ -5548,43 +5030,6 @@
       }
     ],
     "id": "q_1796423639165_53"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem no terceiro pós-operatório de cirurgia bariátrica apresenta oligúria, urina acastanhada com grumos, creatinina 3,0 mg/dL, K+ 5,8 mEq/L e hemoglobina 4+ na fita com poucas hemácias ao microscópio. Qual o diagnóstico e a conduta inicial?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Rabdomiólise / hemólise pós-operatória e expansão volêmica/correção eletrolítica.",
-        "correta": true,
-        "explicacao": "A presença de urina acastanhada, positividade para sangue na fita sem hemácias ao microscópio (mioglobinúria ou hemoglobinúria) e hipercalemia pós-cirúrgica sugerem rabdomiólise ou hemólise com LRA, exigindo hidratação e controle do potássio."
-      },
-      {
-        "letra": "B",
-        "texto": "Nefrotoxicidade por analgésicos — suspensão e observação.",
-        "correta": false,
-        "explicacao": "Incompleto frente à hipercalemia grave e oligúria com pigmentúria."
-      },
-      {
-        "letra": "C",
-        "texto": "Obstrução urinária — troca de sonda vesical.",
-        "correta": false,
-        "explicacao": "A cor acastanhada com grumos e fita positiva sem hemácias descarta obstrução simples."
-      },
-      {
-        "letra": "D",
-        "texto": "Infecção urinária — antibiótico empírico.",
-        "correta": false,
-        "explicacao": "Incompatível com a pigmentúria maciça e hipercalemia."
-      },
-      {
-        "letra": "E",
-        "texto": "Glomerulonefrite aguda — pulsoterapia.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      }
-    ],
-    "id": "q_1796423639165_54"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -5698,43 +5143,6 @@
     "id": "q_1796423639165_57"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente com diabetes e hipertensão, com função renal reduzida a 50%, necessita de tomografia computadorizada. Qual conduta é a mais adequada para reduzir o risco de LRA por contraste?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Solicitar tomografia com contraste iodado sem preparo hidromineral.",
-        "correta": false,
-        "explicacao": "Alto risco de nefrotoxicidade."
-      },
-      {
-        "letra": "B",
-        "texto": "Substituir por ultrassom de abdômen total se aplicável ou realizar hidratação rigorosa com protocolo com bicarbonato/soro fisiológico se a tomografia for estritamente necessária.",
-        "correta": true,
-        "explicacao": "Em pacientes com DRC e diabetes, deve-se avaliar métodos alternativos sem contraste (como USG) ou realizar hidratação rigorosa se o exame com contraste for imprescindível."
-      },
-      {
-        "letra": "C",
-        "texto": "Administrar soro glicofisiológico sem controle.",
-        "correta": false,
-        "explicacao": "Soluções isotônicas salinas ou bicarbonatadas são as preferidas."
-      },
-      {
-        "letra": "D",
-        "texto": "Realizar o exame sem restrições em regime ambulatorial sem hidratação.",
-        "correta": false,
-        "explicacao": "Incorreto e perigoso."
-      },
-      {
-        "letra": "E",
-        "texto": "Utilizar contraste de alta osmolalidade em grande volume.",
-        "correta": false,
-        "explicacao": "Contraste de alta osmolalidade é altamente nefrotóxico."
-      }
-    ],
-    "id": "q_1796423639165_58"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Homem de 32 anos em uso recente de amoxicilina por sinusite desenvolve rash cutâneo pruriginoso, eosinofilia e creatinina de 1,6 mg/dL. Para tratar a causa que provocou a lesão renal, a conduta é:",
     "alternativas": [
@@ -5770,43 +5178,6 @@
       }
     ],
     "id": "q_1796423639165_59"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem resgatado após soterramento, com CPK de 27.000 U/L, creatinina 2,5 mg/dL, K+ 6,2 mEq/L, pH 7,23 e diurese mantida. A melhor conduta imediata é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Furosemida isolada sem hidratação.",
-        "correta": false,
-        "explicacao": "Piora a desidratação e a precipitação tubular."
-      },
-      {
-        "letra": "B",
-        "texto": "Alcalinização da urina com bicarbonato e medidas para hipercalemia.",
-        "correta": true,
-        "explicacao": "O paciente apresenta rabdomiólise com hipercalemia e acidose. O manejo exige hidratação, alcalinização urinária e tratamento da hipercalemia."
-      },
-      {
-        "letra": "C",
-        "texto": "Hemodiálise imediata e solução polarizante com insulina/glicose e gluconato de cálcio.",
-        "correta": false,
-        "explicacao": "A diálise imediata sem teste clínico e hidratação não é a primeira linha se houver diurese e estabilidade, embora o suporte para hipercalemia deva ser feito."
-      },
-      {
-        "letra": "D",
-        "texto": "Restrição rigorosa de fluidos.",
-        "correta": false,
-        "explicacao": "Levaria à falência renal completa por necrose."
-      },
-      {
-        "letra": "E",
-        "texto": "Infusão de potássio para contrabalançar.",
-        "correta": false,
-        "explicacao": "Potássio está severamente contraindicado (K+ de 6,2)."
-      }
-    ],
-    "id": "q_1796423639165_60"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -5881,80 +5252,6 @@
       }
     ],
     "id": "q_1796423639165_62"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 57 anos com DM2, creatinina 2,7 mg/dl, relação albumina/creatinina de 1000 mg/g, em uso de furosemida, será submetido a cateterismo cardíaco. Qual a melhor orientação preventiva contra NIC?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Suspender anti-hipertensivos e hidratar com soro fisiológico 0,5 ml/kg/h a cada 24 horas.",
-        "correta": false,
-        "explicacao": "Esquema inadequado de volume."
-      },
-      {
-        "letra": "B",
-        "texto": "Suspender o diurético, iniciar solução bicarbonatada em infusão antes e após o procedimento.",
-        "correta": false,
-        "explicacao": "Esquema incompleto de hidratação pré e pós prolongada."
-      },
-      {
-        "letra": "C",
-        "texto": "Suspender diuréticos/nefrotóxicos, iniciar hidratação venosa com soro isotônico antes e depois do procedimento, associando ou não N-acetilcisteína.",
-        "correta": true,
-        "explicacao": "A suspensão de diuréticos (evitando depleção) e a hidratação venosa vigorosa com soro isotônico (ou bicarbonato) antes e após o contraste é a conduta padrão ouro."
-      },
-      {
-        "letra": "D",
-        "texto": "Manter furosemida em dose alta e hidratar com soro ao meio.",
-        "correta": false,
-        "explicacao": "Furosemida piora a NIC."
-      },
-      {
-        "letra": "E",
-        "texto": "Fazer restrição hídrica para evitar hipervolemia.",
-        "correta": false,
-        "explicacao": "Restrição hídrica é contraindicada."
-      }
-    ],
-    "id": "q_1796423639165_63"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Em relação à nefropatia associada ao contraste radiológico (NAC), assinale a alternativa INCORRETA:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Doença renal crônica pré-exibida e repetição de exames em < 72h são fatores de risco.",
-        "correta": false,
-        "explicacao": "Afirmação correta, logo não é a incorreta."
-      },
-      {
-        "letra": "B",
-        "texto": "Pacientes com risco aumentado devem receber manitol profilaticamente pela superioridade comprovada.",
-        "correta": true,
-        "explicacao": "Incorreto! O manitol NÃO tem superioridade comprovada e não é recomendado rotineiramente na prevenção da NAC, sendo a hidratação salina o pilar."
-      },
-      {
-        "letra": "C",
-        "texto": "Define-se como aumento de pelo menos 0,5 mg/dl ou 25% da creatinina basal em 2 a 5 dias.",
-        "correta": false,
-        "explicacao": "Definição correta."
-      },
-      {
-        "letra": "D",
-        "texto": "O sumário de urina pode mostrar cilindros granulosos e células epiteliais.",
-        "correta": false,
-        "explicacao": "Achados compatíveis com NTA induzida por contraste."
-      },
-      {
-        "letra": "E",
-        "texto": "A maioria dos pacientes com NAC são não oligúricos.",
-        "correta": false,
-        "explicacao": "Verdadeiro, a maioria apresenta débito urinário preservado."
-      }
-    ],
-    "id": "q_1796423639165_64"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -6140,43 +5437,6 @@
       }
     ],
     "id": "q_1796423639165_69"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Em relação à rabdomiólise induzida por drogas e toxinas, assinale a afirmativa correta:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Colchicina e ciclosporina não causam miotoxicitade.",
-        "correta": false,
-        "explicacao": "Ambas podem causar miopatia e rabdomiólise."
-      },
-      {
-        "letra": "B",
-        "texto": "A miotoxicidade por cocaína não tem relação com o grau de intoxicação.",
-        "correta": false,
-        "explicacao": "Tem forte relação com isquemia e toxicidade direta."
-      },
-      {
-        "letra": "C",
-        "texto": "Miotoxicidade por estatinas pode ser potencializada por interações medicamentosas e estados de desidratação/insuficiência renal.",
-        "correta": true,
-        "explicacao": "O risco de rabdomiólise por estatinas aumenta com uso concomitante de inibidores do CYP3A4, hipotireoidismo, insuficiência renal e desidratação."
-      },
-      {
-        "letra": "D",
-        "texto": "O uso de etanol nunca causa rabdomiólise.",
-        "correta": false,
-        "explicacao": "O etilismo crônico e agudo é uma das causas mais comuns de rabdomiólise."
-      },
-      {
-        "letra": "E",
-        "texto": "Derivados de anfetamina (ecstasy) não causam lesão muscular.",
-        "correta": false,
-        "explicacao": "Causam hipertermia grave e rabdomiólise."
-      }
-    ],
-    "id": "q_1796423639165_70"
   },
   {
     "tema": "Nefropatias Tubulointersticiais",
@@ -6549,43 +5809,6 @@
     "id": "q_1796423639165_80"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 45 anos em uso de sinvastatina e colchicina apresenta mialgia, fraqueza nos 4 membros, urina escura, CPK de 2.570 U/L e K+ de 5,7 mEq/L. Sobre a fisiopatogênese do quadro, a afirmação CORRETA é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "A fraqueza muscular se deve principalmente à hipercalemia.",
-        "correta": false,
-        "explicacao": "A fraqueza decorre da rabdomiólise e miopatia tóxica pelas drogas."
-      },
-      {
-        "letra": "B",
-        "texto": "A hipercalemia se deve principalmente à liberação do potássio intracelular após necrose dos miócitos.",
-        "correta": true,
-        "explicacao": "A destruição maciça de células musculares (rabdomiólise) libera grandes quantidades de potássio, fósforo e mioglobina no espaço extracelular."
-      },
-      {
-        "letra": "C",
-        "texto": "A injúria renal aguda se deve exclusivamente aos níveis elevados de CPK.",
-        "correta": false,
-        "explicacao": "A CPK em si não é nefrotóxica; a lesão renal decorre da precipitação de mioglobina e vasoconstrição."
-      },
-      {
-        "letra": "D",
-        "texto": "A lesão do miócito não tem relação com a associação de sinvastatina e colchicina.",
-        "correta": false,
-        "explicacao": "A associação dessas drogas aumenta exponencialmente o risco de miopatia grave."
-      },
-      {
-        "letra": "E",
-        "texto": "A creatinina sérica permanece inalterada na rabdomiólise.",
-        "correta": false,
-        "explicacao": "A creatinina sobe devido à LRA e à liberação de creatina/creatinina muscular."
-      }
-    ],
-    "id": "q_1796423639165_81"
-  },
-  {
     "tema": "Tubulopatias",
     "enunciado": "Homem de 62 anos hipertenso e diabético com tumoração retrorbitária apresenta proteinúria nefrótica (4,8 g/g) e função renal alterada. A causa mais provável das alterações renais é:",
     "alternativas": [
@@ -6623,43 +5846,6 @@
     "id": "q_1796423639165_82"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Em relação à nefropatia induzida por contraste (NIC), assinale a alternativa INCORRETA:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Nefropatia diabética e idade avançada são fatores de risco importantes.",
-        "correta": false,
-        "explicacao": "Verdadeiro, aumentam muito o risco."
-      },
-      {
-        "letra": "B",
-        "texto": "Contrases hiperosmolares de primeira geração apresentam maior risco de NIC.",
-        "correta": false,
-        "explicacao": "Verdadeiro, foram abandonados justamente por isso."
-      },
-      {
-        "letra": "C",
-        "texto": "A maioria dos pacientes apresenta LRA não oligúrica com aumento de ureia e creatinina.",
-        "correta": false,
-        "explicacao": "Verdadeiro, o débito urinário costuma ser preservado."
-      },
-      {
-        "letra": "D",
-        "texto": "O pico de piora da função renal ocorre nas primeiras 24 horas e nunca se recupera.",
-        "correta": true,
-        "explicacao": "Incorreto! O pico ocorre tipicamente entre 3 a 5 dias, e a grande maioria dos pacientes recupera a função renal em até 1 a 3 semanas."
-      },
-      {
-        "letra": "E",
-        "texto": "A injeção intra-arterial (ex: coronariografia) tem maior risco de NIC que a intravenosa devido à concentração direta no leito renal.",
-        "correta": false,
-        "explicacao": "Verdadeiro."
-      }
-    ],
-    "id": "q_1796423639165_83"
-  },
-  {
     "tema": "Tubulopatias",
     "enunciado": "Entre as causas de rabdomiólise, destacam-se drogas como estatinas e colchicina. O risco de toxicidade muscular por estatinas aumenta na presença de:",
     "alternativas": [
@@ -6695,43 +5881,6 @@
       }
     ],
     "id": "q_1796423639165_84"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente de 25 anos apresenta urina escurecida, mialgia e fraqueza após aula de cross-fit (rabdomiólise). Assinale a alternativa correta sobre a abordagem:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "É esperado encontrar alcalose metabólica lática.",
-        "correta": false,
-        "explicacao": "Cursa com ACIDOSE metabólica (por liberação de ácidos orgânicos e insuficiência renal)."
-      },
-      {
-        "letra": "B",
-        "texto": "A biópsia muscular é obrigatória para o diagnóstico de rabdomiólise.",
-        "correta": false,
-        "explicacao": "O diagnóstico baseia-se na clínica e na elevação marcante de CPK."
-      },
-      {
-        "letra": "C",
-        "texto": "A hemólise e a glomerulonefrite não são diferenciais importantes.",
-        "correta": false,
-        "explicacao": "Fazem parte do diagnóstico diferencial de urina escura."
-      },
-      {
-        "letra": "D",
-        "texto": "Pode ser necessária expansão volêmica vigorosa com grandes volumes de cristaloides para prevenir lesão tubular por mioglobina.",
-        "correta": true,
-        "explicacao": "A hidratação agressiva (muitas vezes exigindo vários litros) é a base para manter o fluxo tubular e evitar a precipitação da mioglobina."
-      },
-      {
-        "letra": "E",
-        "texto": "O uso de diuréticos de alça elimina a necessidade de soro.",
-        "correta": false,
-        "explicacao": "Diuréticos não substituem a reposição volêmica."
-      }
-    ],
-    "id": "q_1796423639165_85"
   },
   {
     "tema": "Tubulopatias",
@@ -6845,117 +5994,6 @@
     "id": "q_1796423639165_88"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 53 anos com convulsão tônico-clônica, pneumonia à direita, desidratação, K+ 6,3 mEq/L, CPK 15.000 U/L e urina 3+ de sangue sem hemácias. O manejo clínico inicial completo envolve:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Hidratação venosa vigorosa visando diurese alta, eletrocardiograma, avaliação de cálcio/gluconato e antibiótico para pneumonia.",
-        "correta": true,
-        "explicacao": "O paciente tem rabdomiólise pós-convulsão, hipercalemia, pneumonia aspirativa e LRA potencial. Exige hidratação agressiva, tratamento da hipercalemia/ECG e antibioticoterapia."
-      },
-      {
-        "letra": "B",
-        "texto": "Restrição hídrica rigorosa e diurético isolado.",
-        "correta": false,
-        "explicacao": "Ineficaz e perigoso na rabdomiólise."
-      },
-      {
-        "letra": "C",
-        "texto": "Administração exclusiva de potássio oral.",
-        "correta": false,
-        "explicacao": "O potássio sérico está em 6,3 mEq/L (hipercalemia grave), mataria o paciente."
-      },
-      {
-        "letra": "D",
-        "texto": "Apenas observação neurológica.",
-        "correta": false,
-        "explicacao": "Ignora a rabdomiólise e a sepse pulmonar."
-      },
-      {
-        "letra": "E",
-        "texto": "Hemodiálise imediata sem hidratação.",
-        "correta": false,
-        "explicacao": "Incorreto como conduta inicial absoluta."
-      }
-    ],
-    "id": "q_1796423639165_89"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Paciente com linfoma não Hodgkin em quimioterapia apresenta ureia 90, creatinina 1,9, potássio 7,5 mEq/L, fósforo 6,0, cálcio 5,5, ácido úrico 12 mg/dL. O diagnóstico e a medida adotada são:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Nefrite intersticial — pulsoterapia com corticoide.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      },
-      {
-        "letra": "B",
-        "texto": "Insuficiência adrenal aguda — reposição de glicocorticoide.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      },
-      {
-        "letra": "C",
-        "texto": "Pancreatite aguda — hidratação.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      },
-      {
-        "letra": "D",
-        "texto": "Síndrome de lise tumoral — hidratação vigorosa, agentes hipouricemiantes e manejo agressivo da hipercalemia/hipocalcemia.",
-        "correta": true,
-        "explicacao": "O perfil laboratorial (K muito alto, ácido úrico alto, fósforo alto, cálcio baixo) em paciente com linfoma em quimioterapia define síndrome de lise tumoral, exigindo hidratação vigorosa e suporte metabólico."
-      },
-      {
-        "letra": "E",
-        "texto": "Rabdomiólise isolada por esforço.",
-        "correta": false,
-        "explicacao": "Sem relação com quimioterapia de linfoma."
-      }
-    ],
-    "id": "q_1796423639165_90"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 58 anos com DRC, DM2, ICC, em uso de múltiplos medicamentos, realiza TC com contraste iodado e evolui com oligúria e creatinina de 4,5 mg/dL. O principal fator de risco e o perfil urinário compatível com NTA por contraste ou isquêmico associado são:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "DM2 / sódio urinário baixo (< 20 mEq/L).",
-        "correta": false,
-        "explicacao": "Sódio urinário baixo é de pré-renal."
-      },
-      {
-        "letra": "B",
-        "texto": "Uso de metformina / sódio urinário baixo.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      },
-      {
-        "letra": "C",
-        "texto": "Doença renal crônica prévia / sódio urinário alto (> 40 mEq/L e FENa > 1%).",
-        "correta": true,
-        "explicacao": "A DRC pré-exibida é um dos maiores fatores de risco para NIC/NTA. Na NTA estabelecida, o sódio urinário e a FENa estão elevados devido à perda de função tubular."
-      },
-      {
-        "letra": "D",
-        "texto": "Insuficiência cardíaca / sódio urinário alto com FENa < 1%.",
-        "correta": false,
-        "explicacao": "ICC pode cursar com pré-renal (FENa < 1%), mas quando evolui para necrose tubular o sódio sobe."
-      },
-      {
-        "letra": "E",
-        "texto": "Idade avançada / urina altamente concentrada com densidade 1.035.",
-        "correta": false,
-        "explicacao": "Na NTA há perda da capacidade de concentrar a urina (isostenúria)."
-      }
-    ],
-    "id": "q_1796423639165_91"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Homem de 59 anos com febre e mal-estar há duas semanas, dispepsia, uso irregular de omeprazol. Exame com eosinofilia periférica (15%), creatinina 2,5 mg/dL, sumário de urina com leucócitos, > 1% de eosinófilos urinários e proteinúria leve. O exame complementar capaz de confirmar o diagnóstico é:",
     "alternativas": [
@@ -7030,43 +6068,6 @@
     "id": "q_1796423639165_93"
   },
   {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "A estratégia mais eficaz baseada em evidências para reduzir o risco de nefropatia induzida por contraste em pacientes submetidos a angiografia coronariana é:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Uso de furosemida em altas doses antes do procedimento.",
-        "correta": false,
-        "explicacao": "Aumenta o risco de NIC."
-      },
-      {
-        "letra": "B",
-        "texto": "Administração de manitol hipertônico.",
-        "correta": false,
-        "explicacao": "Não recomendado."
-      },
-      {
-        "letra": "C",
-        "texto": "Infusão intravenosa de solução salina isotônica (0,9%) ou bicarbonato de sódio antes e após o procedimento.",
-        "correta": true,
-        "explicacao": "A hidratação venosa com soro fisiológico ou bicarbonato é a intervenção preventiva com maior nível de evidência para prevenir NIC."
-      },
-      {
-        "letra": "D",
-        "texto": "Uso de N-acetilcisteína oral isolada sem hidratação.",
-        "correta": false,
-        "explicacao": "Inadequada sem hidratação."
-      },
-      {
-        "letra": "E",
-        "texto": "Alcalinização da dieta sem fluidos venosos.",
-        "correta": false,
-        "explicacao": "Ineficaz."
-      }
-    ],
-    "id": "q_1796423639165_94"
-  },
-  {
     "tema": "Nefropatias Tubulointersticiais",
     "enunciado": "Homem de 59 anos com febre, mal-estar, dispepsia, uso irregular de omeprazol, eosinofilia (15%), creatinina 2,5 mg/dL, sumário de urina com leucócitos, > 1% de eosinófilos urinários e proteinúria leve (2+). O diagnóstico mais provável é:",
     "alternativas": [
@@ -7139,80 +6140,6 @@
       }
     ],
     "id": "q_1796423639165_96"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Homem de 27 anos levado à emergência com agitação, alucinações, fraqueza muscular difusa, usuário de cocaína, apresenta urina escura, proteinúria sem hematúria ao sumário. É mais provável tratar-se de:",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Encefalopatia hepática.",
-        "correta": false,
-        "explicacao": "Incompatível com a urina escura com fita positiva para heme sem hemácias e uso de cocaína com fraqueza muscular."
-      },
-      {
-        "letra": "B",
-        "texto": "Rabdomiólise aguda induzida por cocaína.",
-        "correta": true,
-        "explicacao": "O uso de cocaína é um forte indutor de vasoespasmo, agitação e rabdomiólise, resultando em mioglobinúria (urina escura, sangue positivo na fita sem hemácias)."
-      },
-      {
-        "letra": "C",
-        "texto": "Leptospirose grave.",
-        "correta": false,
-        "explicacao": "Menos provável que o quadro tóxico agudo por cocaína."
-      },
-      {
-        "letra": "D",
-        "texto": "Nefropatia por IgA.",
-        "correta": false,
-        "explicacao": "Cursa com hematúria macroscópica com hemácias íntegras/dismórficas."
-      },
-      {
-        "letra": "E",
-        "texto": "Glomerulonefrite rapidamente progressiva.",
-        "correta": false,
-        "explicacao": "Incorreto."
-      }
-    ],
-    "id": "q_1796423639165_97"
-  },
-  {
-    "tema": "Lesão Renal Aguda",
-    "enunciado": "Qual das seguintes condições NÃO aumenta a possibilidade de rabdomiólise grave induzida por estatinas?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Doença hepática obstrutiva com icterícia obstrutiva crônica.",
-        "correta": true,
-        "explicacao": "Doenças obstrutivas biliares não alteram diretamente o metabolismo muscular por estatinas da forma que o hipotireoidismo, insuficiência renal ou interações farmacológicas fazem."
-      },
-      {
-        "letra": "B",
-        "texto": "Diabetes mellitus.",
-        "correta": false,
-        "explicacao": "Fator de risco frequentemente associado a neuropatias e comorbidades que aumentam o risco."
-      },
-      {
-        "letra": "C",
-        "texto": "Hipotireoidismo.",
-        "correta": false,
-        "explicacao": "Aumenta comprovadamente o risco de miopatia por estatinas."
-      },
-      {
-        "letra": "D",
-        "texto": "Insuficiência renal crônica.",
-        "correta": false,
-        "explicacao": "Diminui a depuração de metabólitos da estatina, aumentando o risco."
-      },
-      {
-        "letra": "E",
-        "texto": "Deficiência de vitamina D grave.",
-        "correta": false,
-        "explicacao": "Associada a dores musculares e maior vulnerabilidade miopática."
-      }
-    ],
-    "id": "q_1796423639165_98"
   },
   {
     "tema": "Tubulopatias",
