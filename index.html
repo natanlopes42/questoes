@@ -55,7 +55,7 @@
     label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; margin-top: 12px; }
     label:first-child { margin-top: 0; }
 
-    input[type="password"], input[type="text"], input[type="number"], select {
+    input[type="password"], input[type="text"], select {
       width: 100%;
       padding: 10px 12px;
       border: 1px solid var(--border);
@@ -180,7 +180,7 @@
 
     <div class="tabs">
       <button class="tab-btn active" id="btnTabStudy" onclick="switchTab('study')">Estudar (Questões Salvas)</button>
-      <button class="tab-btn" id="btnTabAdd" onclick="switchTab('add')">Adicionar PDF e Gerar</button>
+      <button class="tab-btn" id="btnTabAdd" onclick="switchTab('add')">Importar PDF de Questões</button>
     </div>
 
     <!-- ABA 1: ESTUDAR -->
@@ -221,7 +221,7 @@
       <div id="quizContainer"></div>
     </div>
 
-    <!-- ABA 2: ADICIONAR PDF -->
+    <!-- ABA 2: IMPORTAR PDF -->
     <div id="tab-add" class="tab-content">
       <div class="card">
         <label for="apiKey">Chave da API do Gemini (AIza...)</label>
@@ -237,7 +237,7 @@
           </div>
           <div>
             <label for="ghRepo">Nome do Repositório</label>
-            <input type="text" id="ghRepo" placeholder="ex: meus-simulados">
+            <input type="text" id="ghRepo" placeholder="ex: questoes">
           </div>
         </div>
 
@@ -246,36 +246,25 @@
       </div>
 
       <div class="card">
-        <label for="pdfFiles">Selecione um ou mais PDFs</label>
+        <label for="pdfFiles">Selecione o PDF com as questões</label>
         <input type="file" id="pdfFiles" accept="application/pdf" multiple>
-        <div class="hint">O Gemini consulta seu banco atual para evitar repetir questões já criadas.</div>
+        <div class="hint">O Gemini vai extrair as questões originais do PDF, resolver e justificar cada alternativa.</div>
 
         <div class="row">
           <div>
-            <label for="numQuestions">Quantidade de questões</label>
-            <input type="number" id="numQuestions" min="1" max="20" value="5">
+            <label for="customTheme">Nome do Tema (opcional)</label>
+            <input type="text" id="customTheme" placeholder="Se vazio, usa o nome do PDF">
           </div>
           <div>
-            <label for="numOptions">Alternativas</label>
-            <select id="numOptions">
-              <option value="4">4 alternativas (A–D)</option>
-              <option value="5" selected>5 alternativas (A–E)</option>
-            </select>
-          </div>
-          <div>
-            <label for="style">Estilo</label>
-            <select id="style">
-              <option value="casos práticos e contextualizados de alta complexidade">Contextualizado / Caso Prático</option>
-              <option value="questões diretas e conceituais">Direto ao Ponto</option>
-              <option value="questões difíceis com pegadinhas sutis">Nível Avançado</option>
-            </select>
+            <label for="questionRange">Intervalo de questões (opcional)</label>
+            <input type="text" id="questionRange" placeholder="Ex.: 1 a 10 (recomendado para PDFs grandes)">
           </div>
         </div>
 
         <label for="extraPrompt">Instruções extras (opcional)</label>
-        <input type="text" id="extraPrompt" placeholder="Ex.: Focar em conduta, critérios diagnósticos ou capítulos específicos">
+        <input type="text" id="extraPrompt" placeholder="Ex.: Considerar o gabarito oficial no final do PDF, se houver">
 
-        <button id="generateBtn" class="full" onclick="generateAndSave()">Gerar Questões Inéditas e Salvar no GitHub</button>
+        <button id="generateBtn" class="full" onclick="extractAndSave()">Extrair, Resolver e Salvar no GitHub</button>
         <div id="status" class="status"></div>
       </div>
     </div>
@@ -418,7 +407,7 @@
         const res = await fetch(`./${FILE_PATH}?t=${Date.now()}`);
         if (res.status === 404) {
           allQuestions = [];
-          statusEl.textContent = "Nenhuma questão salva ainda. Vá na aba 'Adicionar PDF e Gerar' para começar.";
+          statusEl.textContent = "Nenhuma questão salva ainda. Vá na aba 'Importar PDF de Questões' para começar.";
           populateThemes();
           renderStudyQuiz();
           return;
@@ -462,7 +451,7 @@
       const ghRepo = document.getElementById("ghRepo").value.trim();
 
       if (!ghToken || !ghOwner || !ghRepo) {
-        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Adicionar PDF e Gerar' e salve.");
+        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Importar PDF de Questões' e salve.");
         return;
       }
 
@@ -625,7 +614,7 @@
       expDiv.style.display = "block";
     }
 
-    async function generateAndSave() {
+    async function extractAndSave() {
       saveSettings();
 
       const apiKey = document.getElementById("apiKey").value.trim();
@@ -633,9 +622,8 @@
       const ghOwner = document.getElementById("ghOwner").value.trim();
       const ghRepo = document.getElementById("ghRepo").value.trim();
       const files = document.getElementById("pdfFiles").files;
-      const numQuestions = document.getElementById("numQuestions").value;
-      const numOptions = document.getElementById("numOptions").value;
-      const style = document.getElementById("style").value;
+      const customTheme = document.getElementById("customTheme").value.trim();
+      const questionRange = document.getElementById("questionRange").value.trim();
       const extraPrompt = document.getElementById("extraPrompt").value.trim();
 
       const statusEl = document.getElementById("status");
@@ -652,38 +640,13 @@
         return;
       }
 
+      const defaultTheme = customTheme || files[0].name.replace(/\.pdf$/i, "");
+
       btn.disabled = true;
       statusEl.className = "status";
-      statusEl.textContent = "1/3: Verificando questões já existentes no GitHub...";
+      statusEl.textContent = "1/3: Lendo PDF(s), extraindo questões originais e gerando justificativas...";
 
       try {
-        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
-        const ghHeaders = {
-          "Authorization": `Bearer ${ghToken}`,
-          "Accept": "application/vnd.github+json",
-          "Content-Type": "application/json"
-        };
-
-        let existingQuestions = [];
-        let fileSha = null;
-
-        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
-        if (getRes.ok) {
-          const fileData = await getRes.json();
-          fileSha = fileData.sha;
-          existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
-        } else if (getRes.status !== 404) {
-          const errData = await getRes.json();
-          throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
-        }
-
-        const existingSummary = existingQuestions
-          .slice(0, 60)
-          .map((q, i) => `${i + 1}. [${q.tema || "Geral"}] ${(q.enunciado || "").slice(0, 140)}`)
-          .join("\n");
-
-        statusEl.textContent = "2/3: Lendo PDF(s) e gerando questões inéditas com o Gemini...";
-
         const parts = [];
         for (const file of files) {
           const base64 = await fileToBase64(file);
@@ -691,14 +654,14 @@
         }
 
         const promptText = `
-Analise o conteúdo dos PDFs anexados (incluindo textos, slides, tabelas e imagens) e elabore exatamente ${numQuestions} questões de múltipla escolha INÉDITAS em português do Brasil.
-- É obrigatório retornar exatamente ${numQuestions} questões. Nunca retorne uma lista vazia.
-- Identifique os temas/capítulos do PDF e preencha o campo "tema" de cada questão (padronize o nome do tema para questões do mesmo assunto).
-- Estilo: ${style}.
-- Cada questão deve ter exatamente ${numOptions} alternativas (A até ${numOptions == 4 ? "D" : "E"}), sendo apenas UMA correta.
-- Explique detalhadamente por que a correta está certa e por que cada uma das outras está errada.
-${existingSummary ? `\nATENÇÃO - NÃO REPITA QUESTÕES: As questões abaixo já existem no banco. NÃO crie perguntas iguais, parecidas ou que cobrem exatamente o mesmo ponto já cobrado abaixo. Explore outros detalhes, critérios, condutas ou cenários diferentes do PDF:\n${existingSummary}` : ""}
-${extraPrompt ? `\n- Instrução adicional: ${extraPrompt}` : ""}
+Você receberá um ou mais PDFs contendo questões de múltipla escolha já prontas.
+SUA TAREFA:
+- NÃO crie, NÃO invente e NÃO altere questões. Apenas EXTRAIA e TRANSCREVA fielmente o enunciado e todas as alternativas das questões já existentes no PDF.
+${questionRange ? `- Extraia APENAS as questões do intervalo: ${questionRange}.` : "- Extraia todas as questões presentes no PDF."}
+- Para cada questão extraída, resolva-a com precisão, marcando qual alternativa é a correta (correta: true) e as demais como incorretas (correta: false).
+- Para TODAS as alternativas (tanto a correta quanto cada uma das erradas), escreva uma explicação clara, objetiva e fundamentada justificando por que está certa ou errada.
+- Preencha o campo "tema" com "${defaultTheme}".
+${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
         `.trim();
 
         parts.push({ text: promptText });
@@ -744,22 +707,45 @@ ${extraPrompt ? `\n- Instrução adicional: ${extraPrompt}` : ""}
         if (!gRes.ok) throw new Error(gData.error?.message || "Erro na API do Gemini.");
 
         const rawText = gData.candidates?.[0]?.content?.parts?.[0]?.text;
-        if (!rawText) throw new Error("O Gemini não retornou texto. Tente um PDF menor.");
+        if (!rawText) throw new Error("O Gemini não retornou texto. Tente enviar um intervalo menor de questões.");
 
         const newQuestions = JSON.parse(rawText);
         if (!Array.isArray(newQuestions) || newQuestions.length === 0) {
-          throw new Error("O Gemini não conseguiu extrair questões deste PDF.");
+          throw new Error("Nenhuma questão foi encontrada neste PDF.");
         }
 
         newQuestions.forEach((q, idx) => {
           q.id = `q_${Date.now()}_${idx}`;
+          q.tema = defaultTheme;
         });
 
-        statusEl.textContent = "3/3: Salvando questões inéditas no GitHub...";
+        statusEl.textContent = "2/3: Lendo banco atual no GitHub...";
+
+        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
+        const ghHeaders = {
+          "Authorization": `Bearer ${ghToken}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        };
+
+        let existingQuestions = [];
+        let fileSha = null;
+
+        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
+        if (getRes.ok) {
+          const fileData = await getRes.json();
+          fileSha = fileData.sha;
+          existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
+        } else if (getRes.status !== 404) {
+          const errData = await getRes.json();
+          throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
+        }
+
+        statusEl.textContent = "3/3: Salvando questões resolvidas no GitHub...";
 
         const merged = [...newQuestions, ...existingQuestions];
         const putBody = {
-          message: `Adiciona ${newQuestions.length} questões inéditas via PDF`,
+          message: `Importa ${newQuestions.length} questões resolvidas de ${defaultTheme}`,
           content: utf8ToBase64(JSON.stringify(merged, null, 2))
         };
         if (fileSha) putBody.sha = fileSha;
@@ -780,7 +766,7 @@ ${extraPrompt ? `\n- Instrução adicional: ${extraPrompt}` : ""}
         renderStudyQuiz(true);
 
         statusEl.className = "status ok";
-        statusEl.textContent = `${newQuestions.length} questões inéditas geradas e salvas no GitHub!`;
+        statusEl.textContent = `${newQuestions.length} questões extraídas, resolvidas e salvas no tema "${defaultTheme}"!`;
       } catch (err) {
         statusEl.className = "status error";
         statusEl.textContent = "Erro: " + err.message;
