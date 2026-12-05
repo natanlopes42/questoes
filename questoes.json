@@ -1,1 +1,2489 @@
-[]
+[
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Pacientes com problemas urinários de longa data podem requerer sondagem vesical de demora, sendo que, durante a remoção da sonda vesical de demora, pode ocorrer falha no mecanismo de deflação do balonete do catéter. Considerando um catéter de demora que apresenta resistência na sua remoção, assinale a técnica adequada quando há falha na aspiração do balonete.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A medida adequada é cortar a entrada de água do balonete, impedindo seu efeito de válvula e permitindo o fluxo de água do balonete.",
+        "correta": true,
+        "explicacao": "Cortar o ramo de insuflação do balão (via do balonete) acima da válvula corta-a e permite o escoamento passivo da água devido à remoção do mecanismo valvular."
+      },
+      {
+        "letra": "B",
+        "texto": "A medida adequada é romper o balão por hiperinsuflação. Para isso, deve-se injetar o dobro de água da capacidade nominal do balão.",
+        "correta": false,
+        "explicacao": "A hiperinsuflação para romper o balão pode causar fragmentação e lesão uretral grave, não sendo a primeira conduta recomendada por risco de retenção de fragmentos."
+      },
+      {
+        "letra": "C",
+        "texto": "A medida adequada é a remoção vigorosa da sonda, após aplicação de anestesia local com vasoconstritor no meato uretral, para impedir sangramentos.",
+        "correta": false,
+        "explicacao": "A tração vigorosa sem esvaziar o balão causa laceração da uretra, hemorragia severa e trauma urológico irreversível."
+      },
+      {
+        "letra": "D",
+        "texto": "A medida adequada, devido ao risco de trauma de uretra, e a realização de punção do balão guiada por ultrassonografia.",
+        "correta": false,
+        "explicacao": "A punção transabdominal ou suprapúbica guiada por imagem é uma alternativa para balões não esvaziáveis, mas o corte da via de enchimento é a manobra inicial padrão e menos invasiva."
+      },
+      {
+        "letra": "E",
+        "texto": "A medida adequada lateralmente é dilatar a uretra ao catéter, usando dilatadores curvos e iniciando com um tamanho 2 Fr maior que a sonda do paciente.",
+        "correta": false,
+        "explicacao": "Dilatação uretral não soluciona o problema do balonete inflado e aumenta o risco de trauma iatrogênico."
+      }
+    ],
+    "id": "q_1796501239320_0"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Paciente masculino, de 40 anos, com diagnóstico de hipercalciúria idiopática, consultou por apresentar episódios frequentes de cólica renal e eliminação de cálculos. A última tomografia computadorizada abdominal demonstrara cálculos renais em ambos os rins, sem hidronefrose. Em acompanhamento com nutricionista, fazia dieta restrita em sal e proteínas. Relatou ingerir em torno de 3 litros de água por dia. Os exames laboratoriais indicaram resultados normais para níveis séricos de ureia, creatinina, sódio, potássio, cálcio total e ácido úrico. A urina de 24 horas evidenciou volume urinário de 2.500 ml/24 horas e hipercalciúria (cálcio urinário de 400 mg/24 horas). Os níveis de ácido úrico, citrato e oxalato na urina de 24 horas estão dentro dos limites da normalidade. Para prevenir a formação de novos cálculos, deve-se indicar",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "restrição de cálcio na dieta.",
+        "correta": false,
+        "explicacao": "A restrição severa de cálcio na dieta não é recomendada pois aumenta a absorção intestinal de oxalato e pode levar à osteoporose."
+      },
+      {
+        "letra": "B",
+        "texto": "administração de furosemida (40 mg/dia).",
+        "correta": false,
+        "explicacao": "A furosemida é um diurético de alça que induz caliurese (aumenta a excreção urinária de cálcio), piorando o quadro de hipercalciúria."
+      },
+      {
+        "letra": "C",
+        "texto": "administração de hidroclorotiazida (25 mg/dia).",
+        "correta": true,
+        "explicacao": "Os diuréticos tiazídicos, como a hidroclorotiazida, aumentam a reabsorção tubular proximal e distal de cálcio, reduzindo a calciúria e prevenindo a formação de novos cálculos."
+      },
+      {
+        "letra": "D",
+        "texto": "administração de amilorida (5 mg/dia).",
+        "correta": false,
+        "explicacao": "A amilorida poupa potássio, mas tem efeito muito fraco na redução da calciúria comparada aos tiazídicos."
+      }
+    ],
+    "id": "q_1796501239320_1"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 76 anos vem com queixa de urgência urinária, com algumas ocasiões em que houve perda involuntária de urina antes que conseguisse chegar ao banheiro. Seus sintomas pioraram gradualmente ao longo de vários meses. Tem antecedente de hipertensão arterial sistêmica e dois acidentes vasculares cerebrais isquêmicos prévios, faz uso de anlodipino 5 mg por dia; duas gestações, dois filhos vivos. Ao exame físico: não mostrou anormalidades significativas além de discreta hipertonia e hiperreflexia em braço e perna esquerdos. Sua pontuação no Mini Exame do Estado Mental (MEEM) foi de 28/30. Urina 1 sem alterações. A explicação mais provável para o quadro de incontinência é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dissinergia do esfíncter detrusor.",
+        "correta": false,
+        "explicacao": "A dissinergia detrusor-esfincteriana é típica de lesões medulares (neurológicas infra-sacrais/supramedulares), não sendo o achado comum de AVE cortical/subcortical isolado."
+      },
+      {
+        "letra": "B",
+        "texto": "Fraqueza do assoalho pélvico.",
+        "correta": false,
+        "explicacao": "Fraqueza do assoalho pélvico causa tipicamente incontinência urinária de esforço, e não urgência com perda imperativa."
+      },
+      {
+        "letra": "C",
+        "texto": "Bexiga hiperativa.",
+        "correta": true,
+        "explicacao": "A paciente apresenta quadro clássico de urgência urinária com perdas (incontinência de urgência), característico de bexiga hiperativa, frequentemente associada a lesões do sistema nervoso central como AVE (perda do controle inibitório cortical)."
+      },
+      {
+        "letra": "D",
+        "texto": "Retenção urinária com incontinência por transbordamento.",
+        "correta": false,
+        "explicacao": "Não há dados de retenção urinária ou grande resíduo pós-miccional; a urina 1 é normal e o quadro é de urgência."
+      }
+    ],
+    "id": "q_1796501239320_2"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 72 anos, obesa grau 2, restrita ao leito há 30 dias por fratura de fêmur. Queixava-se há 5 dias, de dor lombar à direita em cólica, de moderada intensidade, com irradiação para região inguinal ipsilateral. Após hidratação e analgesia endovenosas, expeliu cálculo de aproximadamente 0,3 mm. Qual o tratamento mais indicado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Clortalidona.",
+        "correta": false,
+        "explicacao": "Não há confirmação da composição do cálculo ou presença de hipercalciúria sustentada que justifique o uso imediato de tiazídicos sem estudo metabólico prévio."
+      },
+      {
+        "letra": "B",
+        "texto": "Furosemida.",
+        "correta": false,
+        "explicacao": "Furosemida aumenta a excreção de cálcio e favorece a litíase, além de não ser tratamento profilático padrão."
+      },
+      {
+        "letra": "C",
+        "texto": "Citrato de potássio.",
+        "correta": false,
+        "explicacao": "O citrato de potássio é indicado para pacientes com hipocitratúria ou cálculos de ácido úrico/cistina, mas para evento isolado sem análise do cálculo ou perfil metabólico completo, a medida principal é hidratação."
+      },
+      {
+        "letra": "D",
+        "texto": "Bicarbonato de sódio.",
+        "correta": false,
+        "explicacao": "Não há indicação para alcalinização sem perfil bioquímico urinário."
+      }
+    ],
+    "id": "q_1796501239320_3"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 80 anos vem ao Pronto-Socorro em anúria há 24 h. Detectou-se retenção urinária e coloca-se sonda de alívio com saída de 1200 mL de urina. Antes da sondagem, seus exames mostravam ureia = 96 mg/dL e creatinina = 2,8 mg/dL. No primeiro dia de internação, urinou três litros. Recebeu três litros de soro fisiológico IV e no segundo dia urinou quatro litros. A sequência dos eventos fisiopatológicos que devem ter ocorrido neste paciente, após a desobstrução urinária, são respectivamente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipovolemia, deficiência da ação do hormônio antidiurético.",
+        "correta": false,
+        "explicacao": "A poliúria pós-desobstrução decorre primariamente de um defeito osmótico/tubular e perda de gradiente medular, não por deficiência primária de ADH isolada."
+      },
+      {
+        "letra": "B",
+        "texto": "Deficiência da ação do hormônio anti-diurético, perda do sistema de contra corrente da medula renal.",
+        "correta": false,
+        "explicacao": "A ordem correta engloba primeiramente a perda do mecanismo de contracorrente por lavagem medular decorrente da obstrução."
+      },
+      {
+        "letra": "C",
+        "texto": "Perda do sistema de contra corrente da medula renal, hipovolemia.",
+        "correta": true,
+        "explicacao": "A diurese osmótica e a perda do gradiente medular (lavagem medular) levam à incapacidade de concentrar a urina (poliúria obstrutiva), o que secundariamente pode resultar em depleção de volume (hipovolemia) se a reposição não for adequada."
+      },
+      {
+        "letra": "D",
+        "texto": "Deficiência da ação do hormônio anti-diurético, hipovolemia.",
+        "correta": false,
+        "explicacao": "Incorreto fisiopatologicamente para a diurese pós-desobstrução obstrutiva clássica."
+      }
+    ],
+    "id": "q_1796501239320_4"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Paciente, 40 anos, diabética há 02 anos, histórico de litíase recorrente e investigação para nefrocalcinose, vem apresentando boca e olhos secos. Admitida na emergência com fraqueza muscular importante, sem conseguir deambular e exames laboratoriais solicitados para elucidação diagnóstica evidenciando as seguintes alterações: Hemoglobina 12,5 g/dL, Leucócitos 4.800/mm3 , plaquetas 250.000/mm3 , Cr= 1,0 mg/dL, Ureia= 40mg/dl, K= 1,9, Ca=9,0, Albumina=3,5, pH=7,15, pCO2=20 HCO3= 10 Cl=110. Sumário de urina: pH=6,5, proteinúria, hemácias e leucócitos ausentes. Cálcio na urina de 24 horas= 350mg (normal até 250mg). Assinale a afirmativa com o diagnóstico e condição mais provável para este caso.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose tubular renal tipo II proximal, devendo-se investigar síndrome de Fanconi.",
+        "correta": false,
+        "explicacao": "Na ATR proximal (tipo II), o pH urinário costuma ser inferior a 5,5 quando o HCO3 plasmático está baixo."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose tubular renal tipo I distal, estando associado a cálculos de fosfato de cálcio.",
+        "correta": true,
+        "explicacao": "A paciente apresenta acidose metabólica hiperclorêmica com ânion-gap normal, hipocalemia grave, pH urinário inapropriadamente alto (> 5,5) na vigência de acidose sistêmica, associado a boca e olhos secos (sugestivo de Síndrome de Sjögren primária), o que caracteriza a Acidose Tubular Renal Distal (Tipo I), frequentemente associada a nefrocalcinose, litíase e cálculos de fosfato de cálcio."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose tubular renal tipo II proximal, devendo-se investigar gamopatia monoclonal.",
+        "correta": false,
+        "explicacao": "Incompatível com o pH urinário alto e o quadro clínico de ATR distal."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose tubular renal tipo IV, estando associada a maior incidência de cálculos de ácido úrico",
+        "correta": false,
+        "explicacao": "A ATR tipo IV cursa com hipercalemia, e a paciente apresenta hipocalemia grave (K = 1,9)."
+      }
+    ],
+    "id": "q_1796501239320_5"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Um homem de 31 anos de idade, previamente hígido, compareceu à emergência hospitalar por apresentar, havia uma hora, dor importante no flanco esquerdo, com irradiação para os testículos. O paciente encontrava-se afebril, com punho-percussão da região costovertebral esquerda intensamente dolorosa. O exame de urina revelou hematúria moderada, porém sem a presença de nitrito ou leucocitúria. Nesse caso clínico hipotético, o exame de escolha para a confirmação diagnóstica é a",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "urografia excretora.",
+        "correta": false,
+        "explicacao": "A urografia excretora foi superada pela TC e expõe a altas doses de radiação e contraste iodado."
+      },
+      {
+        "letra": "B",
+        "texto": "radiografia simples de abdome.",
+        "correta": false,
+        "explicacao": "Muitos cálculos são radiotransparentes ou pequenos demais para serem vistos na radiografia simples."
+      },
+      {
+        "letra": "C",
+        "texto": "ultrassonografia de rins e vias urinárias.",
+        "correta": false,
+        "explicacao": "A ultrassonografia é útil, mas tem baixa sensibilidade para cálculos ureterais pequenos."
+      },
+      {
+        "letra": "D",
+        "texto": "tomografia computadorizada helicoidal de abdome total.",
+        "correta": true,
+        "explicacao": "A tomografia computadorizada sem contraste (helicoidal) é o exame padrão-ouro para o diagnóstico de urolitíase, com altíssima sensibilidade e especificidade para identificar cálculos em qualquer ponto do trato urinário."
+      }
+    ],
+    "id": "q_1796501239320_6"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Sobre a retenção urinária aguda, é INCORRETO afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A estenose uretral, a hiperplasia de próstata, a bexiga neurogênica, a insuficiência do músculo detrusor, o uso de medicamentos (como antidepressivos e antipsicóticos) e as infecções do trato urinário são possíveis causas de retenção urinária aguda.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta; todas são causas conhecidas de retenção urinária aguda."
+      },
+      {
+        "letra": "B",
+        "texto": "A retenção urinária aguda pode ser causa de IRA grave levando o paciente até mesmo a precisar de TRS se esta causa não for identificada prontamente.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta; a uropatia obstrutiva bilateral ou em rim único pode causar IRA obstrutiva grave."
+      },
+      {
+        "letra": "C",
+        "texto": "A ausência de dor suprapúbica associada à presença de débito urinário à anamnese ou ao exame físico praticamente descartam retenção urinária aguda como causa de IRA.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA (gabarito da questão). Pacientes com retenção urinária crônica agudizada podem apresentar transbordamento (incontinência paradoxal com débito urinário aparente) e ausência de dor intensa, não descartando a retenção."
+      },
+      {
+        "letra": "D",
+        "texto": "O pilar do manejo agudo da retenção urinária aguda é a descompressão vesical que pode ser obtida com a passagem de uma sonda vesical de demora ou, caso não seja possível, com a realização de cistostomia.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta; a descompressão imediata por cateterismo é o tratamento padrão."
+      }
+    ],
+    "id": "q_1796501239320_7"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Uma mulher de 45 anos realiza um exame de ultrassonografia abdominal de rotina, que revela a presença de múltiplos cistos renais bilaterais. Ela não apresenta sintomas significativos, mas tem histórico familiar de doença renal. Os cistos variam em tamanho e alguns apresentam septações finas. Qual alternativa é a mais adequada para o quadro apresentado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cistos simples renais que geralmente não requerem intervenção adicional.",
+        "correta": false,
+        "explicacao": "Cistos múltiplos bilaterais com histórico familiar positivo sugerem doença hereditária, e não cistos simples isolados."
+      },
+      {
+        "letra": "B",
+        "texto": "Cisto complexo renal, que deve ser encaminhado para avaliação por um urologista devido ao risco potencial de malignidade.",
+        "correta": false,
+        "explicacao": "O quadro clínico com histórico familiar e múltiplos cistos bilaterais aponta para patologia genética sistêmica."
+      },
+      {
+        "letra": "C",
+        "texto": "Doença renal policística autossômica dominante (DRPAD), caracterizada pela presença de múltiplos cistos renais bilaterais e histórico familiar positivo.",
+        "correta": true,
+        "explicacao": "A presença de múltiplos cistos renais bilaterais associada a histórico familiar positivo é o achado clássico da Doença Renal Policística Autossômica Dominante (DRPAD)."
+      },
+      {
+        "letra": "D",
+        "texto": "Hidronefrose, geralmente associada a obstrução do trato urinário, mas não compatível com cistos bilaterais.",
+        "correta": false,
+        "explicacao": "Hidronefrose apresenta dilatação do sistema pielocalicial, diferindo de parênquima com múltiplos cistos."
+      }
+    ],
+    "id": "q_1796501239320_8"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Doença policística renal associa-se a:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "elevação de IgA sérica.",
+        "correta": false,
+        "explicacao": "A nefropatia por IgA não possui associação direta com a DRPAD."
+      },
+      {
+        "letra": "B",
+        "texto": "surdez neurosensorial.",
+        "correta": false,
+        "explicacao": "Surdez neurosensorial está associada a outras nefropatias genéticas, como a Síndrome de Alport."
+      },
+      {
+        "letra": "C",
+        "texto": "aneurismas no polígono de Willis.",
+        "correta": true,
+        "explicacao": "A Doença Renal Policística Autossômica Dominante (DRPAD) associa-se a manifestações extrarrenais, sendo os aneurismas intracranianos (polígono de Willis) uma das complicações vasculares mais temidas."
+      },
+      {
+        "letra": "D",
+        "texto": "hemorragia alveolar.",
+        "correta": false,
+        "explicacao": "Hemorragia alveolar ocorre na Síndrome de Goodpasture."
+      },
+      {
+        "letra": "E",
+        "texto": "púrpura de Henoch-Schönlein.",
+        "correta": false,
+        "explicacao": "Vasculite sistêmica sem relação direta com a DRPAD."
+      }
+    ],
+    "id": "q_1796501239320_9"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Durante a avaliação pré-transplante renal, o urologista identifica que o paciente candidato a receptor apresenta rim policístico bilateral volumoso que impede anatomicamente a colocação do enxerto no retroperitôneo. Assinale a alternativa que apresenta as indicações corretas para nefrectomia dos rins primitivos antes do transplante renal:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Proteinúria maciça superior a 5 g por dia, infecções urinárias de repetição ou cistos renais simples.",
+        "correta": false,
+        "explicacao": "Cistos renais simples não são indicação de nefrectomia pré-transplante."
+      },
+      {
+        "letra": "B",
+        "texto": "Hematúria microscópica isolada, hipertensão arterial controlada ou litíase renal assintomática.",
+        "correta": false,
+        "explicacao": "Hipertensão controlada e hematúria microscópica isolada não justificam o procedimento cirúrgico de nefrectomia."
+      },
+      {
+        "letra": "C",
+        "texto": "Doença litiásica ativa, hematúria macroscópica, hipertensão refratária ao tratamento clínico ou tumores renais.",
+        "correta": true,
+        "explicacao": "As indicações clássicas para nefrectomia de rins nativos em pacientes com DRPD antes do transplante incluem: dor refratária, infecções de repetição, hematúria macroscópica grave/recorrente, hipertensão arterial refratária, litíase ativa, suspeita de malignidade ou necessidade de espaço anatômico para o enxerto."
+      },
+      {
+        "letra": "D",
+        "texto": "Insuficiência renal dialítica, atrofia renal bilateral ou nefropatia diabética avançada.",
+        "correta": false,
+        "explicacao": "Atrofia renal bilateral não se aplica a rins volumosos policísticos."
+      },
+      {
+        "letra": "E",
+        "texto": "Rim único funcionante, pielonefrite aguda tratada ou clearance de creatinina abaixo de 10 ml/min.",
+        "correta": false,
+        "explicacao": "Pielonefrite aguda tratada e clearance baixo não são indicações isoladas sem outras complicações."
+      }
+    ],
+    "id": "q_1796501239320_10"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 55 anos, apresenta cálculos renais recorrentes, três episódios de cólica nefrética no último ano. O terceiro episódio ocorreu após condutas iniciais de aumento de ingesta de água e redução da ingestão de sal. Vem para consulta ambulatorial com os seguintes exames laboratoriais: Ca: 8,9 mg/dL, PTH: 40, cálcio urinário: 300 mg/d (55- 220 mg/d), oxalato urinário 32 mg/d (7-44 mg/d), citrato urinário 200 mg/d (> 320 mg/d). Entre as opções abaixo, a conduta mais adequada, neste momento, para esta paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Losartana 50 mg/d e citrato de potássio.",
+        "correta": false,
+        "explicacao": "Embora o citrato esteja baixo, a hipercalciúria idiopática requer diurético tiazídico como primeira linha para redução do cálcio urinário."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidroclorotiazida 50 mg/d e citrato de potássio.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hipercalciúria (cálcio urinário 300 mg/d) e hipocitratúria (citrato urinário 200 mg/d). O tratamento de escolha envolve a associação de um diurético tiazídico (hidroclorotiazida) para reduzir a calciúria e citrato de potássio para corrigir a hipocitratúria e alcalinizar a urina."
+      },
+      {
+        "letra": "C",
+        "texto": "Hidroclorotiazida 50 mg/d e losartana 50 mg/d.",
+        "correta": false,
+        "explicacao": "Não há indicação primária de BRA associado ao tiazídico neste cenário sem proteinúria ou hipertensão específica."
+      },
+      {
+        "letra": "D",
+        "texto": "Losartana 50 mg/d e restringir ingesta de álcool.",
+        "correta": false,
+        "explicacao": "Não trata a hipercalciúria nem a hipocitratúria."
+      },
+      {
+        "letra": "E",
+        "texto": "Hidroclorotiazida 50 mg/d e restringir ingesta de álcool.",
+        "correta": false,
+        "explicacao": "Falta a correção da hipocitratúria com citrato."
+      }
+    ],
+    "id": "q_1796501239320_11"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Um paciente, branco, de 40 anos de idade, com história de litíase do trato urinário, apresenta vários episódios prévios de eliminação de cálculos e hematúria. Em tempos de pandemia, procurou informações na internet e encaminhou para que o médico confirme a veracidade das mesmas. Com base nesse caso hipotético, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Como os cálculos urinários são na maioria formados por cálcio (oxalato e ou fosfato de cálcio), a restrição de cálcio na dieta deve ser contínua e não ultrapassar 500mg por dia, evitando leite e derivados.",
+        "correta": false,
+        "explicacao": "A restrição excessiva de cálcio na dieta é contraindicada, pois aumenta a absorção intestinal de oxalato, elevando o risco de litíase."
+      },
+      {
+        "letra": "B",
+        "texto": "Para a manutenção de uma diurese adequada preconizada de 20 a 30 mililitros por quilo de peso nas 24 horas, deve-se estimular a ingesta de água, refrigerantes dietéticos e sucos industrializados.",
+        "correta": false,
+        "explicacao": "Refrigerantes escuros (ricos em ácido fosfórico) e alguns sucos industrializados podem não ser benéficos; a hidratação deve ser prioritariamente com água."
+      },
+      {
+        "letra": "C",
+        "texto": "O uso de diuréticos que agem na alça ascendente de Henle como a furosemida, facilita a eliminação de cristais na urina, sendo recomendados para evitar as recorrências da doença.",
+        "correta": false,
+        "explicacao": "Furosemida aumenta a calciúria e não é recomendada para prevenção de cálculos de cálcio."
+      },
+      {
+        "letra": "D",
+        "texto": "A ingesta diária de frutas cítricas que interferem no pH da urina e a orientação dietética reforçando evitar excesso de sódio com também de carne vermelha podem ser favoráveis para diminuir a formação de cálculos.",
+        "correta": true,
+        "explicacao": "O consumo de frutas cítricas aumenta a excreção de citrato urinário (inibidor da cristalização). Além disso, a restrição de sódio diminui a reabsorção renal de cálcio (reduzindo a calciúria) e a moderação de proteína animal reduz a carga ácida e a excreção de cálcio/ácido úrico."
+      },
+      {
+        "letra": "E",
+        "texto": "Cristais de fosfato triplo ou fosfato amônia-magnésio podem ser normais ou estar associados à urina ácida e a infecção urinária por micro-organismos produtores de urease.",
+        "correta": false,
+        "explicacao": "Cristais de fosfato amônia-magnésio (estruvita) formam-se exclusivamente em urina ALCALINA induzida por infecção por bactérias produtoras de urease."
+      }
+    ],
+    "id": "q_1796501239320_12"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 63 anos apresentou episódio isolado de urina de coloração vermelho escuro. Não possui outras queixas, desconhece comorbidades e não faz uso de medicamentos. Fuma 1 maço de cigarro desde os 20 anos de idade e nega etilismo. O exame físico, inclusive o toque retal, não apresenta anormalidades. Exame de urina: 7hemácias por campo, sem cilindros, sem proteína. Ultrassonografia do trato urinário e da pelve masculina: sem anormalidades. Assinale a alternativa que apresenta a conduta MAIS ADEQUADA nesse caso:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Solicitar cistoscopia e uro-ressonância magnética.",
+        "correta": false,
+        "explicacao": "A tomografia com contraste (uro-TC) é o exame de imagem padrão-ouro para o trato superior."
+      },
+      {
+        "letra": "B",
+        "texto": "Solicitar exames para a propedêutica de glomerulopatias.",
+        "correta": false,
+        "explicacao": "O paciente tem macrohematúria com baixa contagem de hemácias no sedimento atual e fatores de risco para malignidade urotelial (tabagismo pesado)."
+      },
+      {
+        "letra": "C",
+        "texto": "Solicitar tomografia computadorizada do abdome com contraste.",
+        "correta": true,
+        "explicacao": "Paciente tabagista com episódio de hematúria macroscópica tem alto risco para neoplasia urotelial (carcinoma de células uroteliais de bexiga ou trato superior). Mesmo com ultrassonografia negativa, a investigação de hematúria indolor em paciente de alto risco exige cistoscopia e tomografia computadorizada do abdome e pelve com contraste (uro-TC)."
+      },
+      {
+        "letra": "D",
+        "texto": "Tranquilizar o paciente e orientar a retornar se o sintoma recorrer.",
+        "correta": false,
+        "explicacao": "Conduta inadequada frente ao risco elevado de neoplasia urotelial em tabagista com hematúria macroscópica."
+      }
+    ],
+    "id": "q_1796501239320_13"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem, 33 anos, procura o pronto-socorro devido à dor lombar súbita à esquerda há 1 hora, irradiada para a bolsa escrotal, forte intensidade e sem fatores de melhora. Ao exame, fácies de dor, FC= 95 bpm, PA= 138 x 74 mmHg, mucosas úmidas, afebril e com boa perfusão periférica. A conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Analgésico não opióide, antiespasmódico e ultrassom.",
+        "correta": false,
+        "explicacao": "Incompleto para o manejo analgésico adequado da crise de cólica nefrética de forte intensidade."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidratação, furosemida, analgésico não opióide e exame de sedimento urinário.",
+        "correta": false,
+        "explicacao": "Furosemida não é indicada na fase aguda e pode piorar a dor."
+      },
+      {
+        "letra": "C",
+        "texto": "Anti-inflamatório não esteroidal, analgésico e urocultura.",
+        "correta": false,
+        "explicacao": "Urocultura não é exame de emergência para cólica renal aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "Anti-inflamatório, exame de sedimento urinário e tomografia.",
+        "correta": true,
+        "explicacao": "O manejo da cólica nefrética aguda inclui analgesia vigorosa (AINEs ou opioides), avaliação laboratorial básica (sedimento urinário) e exame de imagem (preferencialmente tomografia sem contraste) para confirmação diagnóstica e planejamento terapêutico."
+      }
+    ],
+    "id": "q_1796501239320_14"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Durante um plantão na unidade de Clínica Médica, foram realizados alguns exames de urina Assinale a alternativa FALSA quanto à interpretação diagnóstica e à conduta terapêutica:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os cristais encontrados em urina com pH ácido (pH<5,5) incluem os cristais de fosfato, carbonato de cálcio e aqueles cristais descritos em pacientes que fazem uso de Indinavir. Os cristais encontrados em urina com alcalino (pH>7,5) incluem os de ácido úrico, oxalato de cálcio e cistina.",
+        "correta": true,
+        "explicacao": "Esta alternativa é a FALSA e, portanto, o gabarito. Os cristais de ácido úrico, oxalato de cálcio e cistina formam-se em urina ÁCIDA, enquanto os fosfatos (como fosfato triplo) formam-se em urina ALCALINA. O enunciado inverteu a relação dos pHs para esses cristais."
+      },
+      {
+        "letra": "B",
+        "texto": "O screening do teste de nitrito para investigação de bacteriúria se baseia na habilidade das bactérias Gram negativas em converter o nitrato urinário em nitrito. Resultados falso negativos podem ocorrer em infecções por enterococcus ou quando a urina permaneceu por pouco tempo (< 4h) na bexiga para permitir a produção suficiente de nitrito a partir do nitrato.",
+        "correta": false,
+        "explicacao": "Afirmação verdadeira sobre o teste de nitrito."
+      },
+      {
+        "letra": "C",
+        "texto": "Cilindros hemáticos indicam sangramento intra-parenquimatoso renal e são uma marca registrada das glomerulonefrites. Após atividade física, no entanto, podem também ser observados em indivíduos saudáveis.",
+        "correta": false,
+        "explicacao": "Afirmação verdadeira sobre cilindros hemáticos."
+      },
+      {
+        "letra": "D",
+        "texto": "A análise semi-quantitativa da proteinúria através de fitas-reagentes tem boa correlação com a precipitação protéica pelo ácido sulfo-salicílico. Quando a proteinúria é negativa na fita reagente, mas positiva com a precipitação com o ácido sulfo-salicílico, é necessária a realização de imuno-eletroforese para investigação de proteínas de cadeias leves.",
+        "correta": false,
+        "explicacao": "Afirmação verdadeira (fitas reagentes detectam primariamente albumina)."
+      },
+      {
+        "letra": "E",
+        "texto": "A lipidúria deve ser analisada com o campo claro ao microscópio e com a luz polarizada, sugerindo síndrome nefrótica, quando presente.",
+        "correta": false,
+        "explicacao": "Afirmação verdadeira (cruz de malta sob luz polarizada)."
+      }
+    ],
+    "id": "q_1796501239320_15"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "No que diz respeito à incontinência urinária (IU) nos idosos, é correto afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É a queixa mais prevalente no consultório geriátrico, mas tem pouca eficácia com as terapias atuais.",
+        "correta": false,
+        "explicacao": "Existem diversas terapias comportamentais, medicamentosas e cirúrgicas altamente eficazes."
+      },
+      {
+        "letra": "B",
+        "texto": "A história clínica e o exame físico agregam pouco na investigação da causa, por isso, o estudo urodinâmico deve ser a escolha para triagem dos casos.",
+        "correta": false,
+        "explicacao": "A história clínica e o exame físico são fundamentais para a triagem e diferenciação inicial dos tipos de IU."
+      },
+      {
+        "letra": "C",
+        "texto": "Diabetes melitus está implicado com risco duas vezes maior em idosas, em comparação às não diabéticas.",
+        "correta": true,
+        "explicacao": "O diabetes mellitus mal controlado causa poliúria osmótica, neuropatia autonômica e disfunção vesical, aumentando expressivamente o risco de incontinência urinária em idosas."
+      },
+      {
+        "letra": "D",
+        "texto": "Os homens idosos tem maior prevalência de IU em comparação às idosas, contudo evoluem com menor incidência de infecção urinária.",
+        "correta": false,
+        "explicacao": "A prevalência de incontinência urinária é consideravelmente maior em mulheres do que em homens em quase todas as faixas etárias."
+      }
+    ],
+    "id": "q_1796501239320_16"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Maria Aparecida, 36 anos, previamente hígida, há 2 horas com dores em flanco direito e cólicas, com irradiação para região inguinal. Certa de que se tratava de cólica nefrótica, procurou pronto atendi- mento. Resolução com analgesia simples parenteral. Já familiarizada com a situação, permaneceu em jejum e tomou laxativo, para realização de exames de imagem. Rx simples de abdome não evidenciou sinais de litíase. Ultrassonografia de aparelho urinário mostrando cálculo em ureter distal e múltiplos cálculos renais bilateralmente. Qual a mais provável composição mineral destes cálculos e qual a alteração de bioquímica urinária compatível, entre as opções abaixo?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Fosfato de cálcio – hipercalciúria.",
+        "correta": false,
+        "explicacao": "Embora a hipercalciúria esteja associada a cálculos de cálcio, o tipo mais comum disparado é o oxalato de cálcio."
+      },
+      {
+        "letra": "B",
+        "texto": "Cistina – hipocitratúria.",
+        "correta": false,
+        "explicacao": "Cálculos de cistina são raros e decorrentes de cistinúria congênita."
+      },
+      {
+        "letra": "C",
+        "texto": "Oxalato de cálcio – hiperoxalúria.",
+        "correta": false,
+        "explicacao": "Hiperoxalúria primária ou entérica é causa específica, sendo a hipercalciúria o distúrbio mais comum na litíase de cálcio idiopática."
+      },
+      {
+        "letra": "D",
+        "texto": "Ácido úrico – hiperuricosúria.",
+        "correta": false,
+        "explicacao": "Cálculos de ácido úrico são radiotransparentes no Rx simples, mas o enunciado cita cálculos múltiplos renais e ureterais com alta frequência de oxalato de cálcio."
+      },
+      {
+        "letra": "E",
+        "texto": "Oxalato de cálcio – hipercalciúria.",
+        "correta": true,
+        "explicacao": "O oxalato de cálcio é disparado o componente mais comum dos cálculos renais na população geral, e a hipercalciúria idiopática é a alteração metabólica urinária mais frequente associada a eles."
+      }
+    ],
+    "id": "q_1796501239320_17"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Assinale a assertiva correta sobre o manejo preventivo de litíase renal recorrente.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A prevenção requer uso de medicação contínua, independentemente do tipo de cálculo.",
+        "correta": false,
+        "explicacao": "Muitos pacientes controlam a recorrência apenas com medidas dietéticas e hidratação adequada sem fármacos."
+      },
+      {
+        "letra": "B",
+        "texto": "O consumo de fluidos deve ser suficiente para manter o débito urinário em 2 litros/dia.",
+        "correta": true,
+        "explicacao": "A alta ingesta hídrica para garantir um débito urinário de pelo menos 2 a 2,5 litros por dia é a medida universal mais eficaz para a prevenção de todos os tipos de cálculos renais."
+      },
+      {
+        "letra": "C",
+        "texto": "O consumo de cálcio deve ser inferior a 1.000 mg/dia, e o de sódio, superior a 100 mEq/dia",
+        "correta": false,
+        "explicacao": "O consumo de sódio deve ser restrito (inferior a 100 mEq/dia), e a restrição exagerada de cálcio na dieta não é recomendada."
+      },
+      {
+        "letra": "D",
+        "texto": "O consumo de frutas e vegetais deve ser evitado pelo risco de formação de cálculos de oxalato de cálcio.",
+        "correta": false,
+        "explicacao": "Frutas e vegetais contêm citrato e são benéficos na prevenção de cálculos."
+      }
+    ],
+    "id": "q_1796501239320_18"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Os antagonistas alfa-adrenérgicos são utilizados para tratamento de qual tipo de incontinência urinária geriátrica masculina?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "De esforço.",
+        "correta": false,
+        "explicacao": "Alfa-bloqueadores relaxam o colo vesical e a próstata, não sendo indicados para incontinência de esforço."
+      },
+      {
+        "letra": "B",
+        "texto": "Urgência e bexiga hiperativa.",
+        "correta": false,
+        "explicacao": "Anticolinérgicos e beta-3 agonistas são para urgência; alfa-bloqueadores tratam sintomas obstrutivos."
+      },
+      {
+        "letra": "C",
+        "texto": "Incontinência com esvaziamento vesical incompleto.",
+        "correta": true,
+        "explicacao": "Os alfa-bloqueadores (ex: tansulosina) relaxam a musculatura lisa do colo vesical e da próstata, sendo indicados no tratamento de sintomas do trato urinário inferior (STUI) e incontinência associada ao esvaziamento vesical incompleto (ex: obstrução por HPB ou retenção urinária parcial)."
+      },
+      {
+        "letra": "D",
+        "texto": "Incontinência com comprometimento da função física.",
+        "correta": false,
+        "explicacao": "Incontinência funcional decorre de limitações físicas/cognitivas."
+      }
+    ],
+    "id": "q_1796501239320_19"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 80 anos, com comprometimento cognitivo uva amnéstico, queixando-se de incontinência urinária de urgência há um ano, com necessidade do uso frequente de absorvente. Tem ingerido menos água e saído menos de casa por conta da queixa urinária. Exame físico: BEG, hidratada. PA: 124 x 82 mmNg, FC: 72 bpm. Ausculta cardíaca e pulmonar sem alterações. Abdome normotenso, RHA presentes, ausência de massas palpáveis. Exames laboratoriais: Urina tipo I sem alterações e urocultura negativa. Qual é o tratamento mais adequado para a queixa urinária?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mirabegrona.",
+        "correta": true,
+        "explicacao": "Em pacientes idosas com déficit cognitivo (como sugerido no enunciado), o uso de anticolinérgicos tradicionais (oxibutinina, tolterodina, solifenacina) está associado a um risco significativo de declínio cognitivo, confusão mental e efeitos anticolinérgicos centrais. A mirabegrona (agonista beta-3) é uma alternativa segura e eficaz por não possuir efeitos anticolinérgicos centrais."
+      },
+      {
+        "letra": "B",
+        "texto": "Oxibutinina.",
+        "correta": false,
+        "explicacao": "Anticolinérgico com alta penetração barreira hematoencefálica, com risco de precipitar delirium e piora cognitiva em idosos."
+      },
+      {
+        "letra": "C",
+        "texto": "Solifenacina.",
+        "correta": false,
+        "explicacao": "Anticolinérgico, com risco de efeitos adversos cognitivos em pacientes idosas vulneráveis."
+      },
+      {
+        "letra": "D",
+        "texto": "Tolterodina.",
+        "correta": false,
+        "explicacao": "Também pertence à classe dos anticolinérgicos."
+      }
+    ],
+    "id": "q_1796501239320_20"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Paciente 38 anos, sem antecedentes prévios, vem encaminhado ao ambulatório de nefrologia devido achado em exame de cisto simples. Refere que estava apresentando dor lombar e por isso realizou exame na UBS. Sobre as doenças císticas, marque a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os cistos simples são alterações genéticas derivadas de alterações no Gene PKD1 e devem ser operados de urgência pelo risco de rompimento.",
+        "correta": false,
+        "explicacao": "Cistos simples não são causados por mutações no PKD1 e raramente necessitam de cirurgia."
+      },
+      {
+        "letra": "B",
+        "texto": "Os cistos simples são cistos benignos que não tem repercussão clínica como dor lombar e são classificados como BOSNIAK I.",
+        "correta": true,
+        "explicacao": "Cistos renais simples são lesões benignas, classificadas como Bosniak I na ultrassonografia ou tomografia, geralmente assintomáticas, embora possam causar dor lombar leve se muito volumosos."
+      },
+      {
+        "letra": "C",
+        "texto": "A caracterização dos cistos complexos pode ser feita apenas por USG de rins e vias urinárias e devem ser encaminhados ao urologista para retirada.",
+        "correta": false,
+        "explicacao": "Cistos complexos exigem tomografia computadorizada com contraste (ou ressonância) para estratificação correta."
+      },
+      {
+        "letra": "D",
+        "texto": "Os cistos complexos, BOSNIAK III e IV, devem ser acompanhados com exame de imagem a cada 3 meses. A progressão para BOSNIAK V é indicativo de neoplasia.",
+        "correta": false,
+        "explicacao": "Não existe classificação Bosniak V; Bosniak III e IV têm indicação cirúrgica devido ao alto risco de malignidade."
+      }
+    ],
+    "id": "q_1796501239320_21"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem, 78 anos, com hipertensão arterial e DM bem controlados, há 1 ano apresenta perda urinária. Relata urgência súbita, seguida de incapacidade de chegar ao banheiro a tempo. Refere também noctúria frequente. Ao exame físico, apresenta próstata discretamente aumentada, sem nodularidade. Não há déficit motor ou sensitivo. O resíduo pós-miccional medido por ultrassonografia é mínimo. Qual é o diagnóstico mais provável de acordo com as informações apresentadas?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Incontinência urinária de esforço, frequentemente associada a aumento da pressão abdominal (ex.: tosse, espirro).",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro de urgência e noctúria em homem."
+      },
+      {
+        "letra": "B",
+        "texto": "Incontinência urinária funcional, caracterizada pela incapacidade de chegar ao banheiro por limitações físicas ou cognitivas, sem disfunção do trato urinário inferior.",
+        "correta": false,
+        "explicacao": "Não há limitações físicas ou cognitivas relatadas."
+      },
+      {
+        "letra": "C",
+        "texto": "Incontinência urinária de urgência, usualmente relacionada à hiperatividade do músculo detrusor, com queixas de urgência súbita, noctúria e baixa associação com resíduo pós-miccional.",
+        "correta": true,
+        "explicacao": "O paciente apresenta sintomas clássicos de bexiga hiperativa com incontinência urinária de urgência (urgência súbita, noctúria, incapacidade de segurar até o banheiro) e resíduo pós-miccional mínimo, afastando retenção por transbordamento."
+      },
+      {
+        "letra": "D",
+        "texto": "Incontinência urinária por transbordamento, típica de obstrução crônica do trato urinário inferior, com grande resíduo pós-miccional e esvaziamento vesical incompleto.",
+        "correta": false,
+        "explicacao": "O resíduo pós-miccional é mínimo, o que afasta transbordamento."
+      },
+      {
+        "letra": "E",
+        "texto": "Incontinência urinária mista, definida pela associação documentada de sintomas de esforço e urgência em proporções semelhantes.",
+        "correta": false,
+        "explicacao": "Não há componente de esforço."
+      }
+    ],
+    "id": "q_1796501239320_22"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 36 anos é avaliado no pronto-socorro devido dor no flanco direito com hematúria macroscópica há 2 dias. Não apresenta febre ou náuseas. Não apresenta comorbidades e o pai tem histórico de nefrolitíase. Ao exame físico apresenta temperatura 37,1 C, pressão arterial 128x76 mmHg, FC 78 bpm e dor à palpação em flanco direito. Nos exames laboratoriais o hemograma e a creatinina são normais e o sedimento urinário revela hemácias 150.000/ml. Foi solicitado TC abdominal sem contraste que revelou cálculo de 11 mm no terço proximal de ureter direito. Qual a conduta mais apropriada para esse paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nifedipina.",
+        "correta": false,
+        "explicacao": "Bloqueadores alfa-1 (como tansulosina) são mais específicos e eficazes que bloqueadores de canal de cálcio para terapia expulsiva."
+      },
+      {
+        "letra": "B",
+        "texto": "Tansulosina.",
+        "correta": false,
+        "explicacao": "Embora a tansulosina seja usada para terapia médica expulsiva, o cálculo tem 11 mm no terço proximal. Cálculos > 10 mm e localizados no ureter proximal têm taxa de eliminação espontânea extremamente baixa."
+      },
+      {
+        "letra": "C",
+        "texto": "Corticóide oral.",
+        "correta": false,
+        "explicacao": "Não resolve a obstrução por um cálculo de grande porte (11 mm)."
+      },
+      {
+        "letra": "D",
+        "texto": "Remoção cirúrgica do cálculo.",
+        "correta": true,
+        "explicacao": "Cálculos maiores que 10 mm (1 cm) ou localizados no ureter proximal com baixa probabilidade de eliminação espontânea requerem intervenção urológica ativa (como ureterorrenoscopia ou litotripsia extracorpórea, dependendo do caso)."
+      }
+    ],
+    "id": "q_1796501239320_23"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Uma paciente de 78 anos procura o seu clínico por estar apresentando perda urinária quando tosse ou espirra. Durante a anamnese, a paciente também relata ter urgência urinária. Em relação à incontinência urinária em pacientes como a do caso relatado acima, é correto afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É incomum mulheres mais velhas apresentarem incontinência urinária mista (estresse e urgência).",
+        "correta": false,
+        "explicacao": "A incontinência urinária mista é bastante comum em mulheres idosas."
+      },
+      {
+        "letra": "B",
+        "texto": "Caso o exame sumário de urina (urina I) evidencie bacteriúria, mesmo que assintomática, deverá ser tratada.",
+        "correta": false,
+        "explicacao": "Bacteriúria assintomática em idosas não deve ser tratada (exceto em gestantes ou antes de procedimentos urológicos invasivos)."
+      },
+      {
+        "letra": "C",
+        "texto": "Diuréticos, antidepressivos e hipnóticos sedativos podem precipitar a incontinência urinária.",
+        "correta": true,
+        "explicacao": "Vários medicamentos de uso comum em idosos (como diuréticos que aumentam o débito, sedativos/hipnóticos que causam incontinência funcional por sedação profunda e antidepressivos com efeitos anticolinérgicos ou alfa-bloqueadores) podem precipitar ou piorar quadros de incontinência urinária."
+      },
+      {
+        "letra": "D",
+        "texto": "A pessoa idosa deverá ser estimulada a usar fralda descartável para poder retornar mais rapidamente para a sua vida social.",
+        "correta": false,
+        "explicacao": "Fraldas são paliativos e devem ser evitadas como primeira linha quando há opções de tratamento e reabilitação."
+      }
+    ],
+    "id": "q_1796501239320_24"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 35 anos refere litíase renal de repetição desde os 20 anos. Sem outros antecedentes. Vem com os resultados a seguir: Cr 0,9 mg/dl, Na+ 142 mEq/L, K+ 4,0 meq/L, cálcio total 9,0 mg/dL, fósforo 3,0 mg/dL, ácido úrico 6,5 mg/dL, PTH 54 pg/dL, pH sérico 7,36, bicarbonato 24 mEq/L. Calciúria de 24h 342 mg (valor normal até 250 mg), citratúria de 24h 94 mg (valor normal acima de 350mg), uricosúria de 24h 550 mg (valor normal até 750 mg). O melhor tratamento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Furosemida e alopurinol.",
+        "correta": false,
+        "explicacao": "Furosemida piora a calciúria."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidroclorotiazida e alopurinol.",
+        "correta": false,
+        "explicacao": "Ácido úrico urinário está normal (550 mg, abaixo de 750), logo o alopurinol não é indicado."
+      },
+      {
+        "letra": "C",
+        "texto": "Hidroclorotiazida e citrato de potássio.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hipercalciúria (342 mg/24h) e grave hipocitratúria (94 mg/24h). O tratamento ideal consiste na associação de um diurético tiazídico (hidroclorotiazida) para reduzir a excreção de cálcio e citrato de potássio para repor o citrato urinário e alcalinizar a urina."
+      },
+      {
+        "letra": "D",
+        "texto": "Furosemida e citrato de potássio.",
+        "correta": false,
+        "explicacao": "Furosemida aumenta a perda renal de cálcio."
+      }
+    ],
+    "id": "q_1796501239320_25"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 75 anos, portadora de hipertensão arterial sistêmica e diabetes mellitus bem controlados. Queixa-se de urgência miccional há 6 meses, associada a perdas urinárias frequentes, com necessidade do uso de absorvente e redução da ingestão hídrica. Ao exame: BEG, consciente e orientada. PA: 128 x 62 mmHg, FC: 80 bpm. Abdome sem massas palpáveis. Exame neurológico sem alterações. Qual é a avaliação diagnóstica inicial mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Urina tipo I.",
+        "correta": true,
+        "explicacao": "A avaliação diagnóstica inicial obrigatória em qualquer paciente com sintomas do trato urinário inferior e queixa de incontinência inclui a realização de um sumário de urina (Urina I) e urocultura para descartar infecção do trato urinário ou hematúria microscópica."
+      },
+      {
+        "letra": "B",
+        "texto": "Estudo urodinâmico.",
+        "correta": false,
+        "explicacao": "O estudo urodinâmico é um exame complementar invasivo reservado para casos refratários ou suspeita de bexiga neurogênica complexa, não sendo a avaliação inicial."
+      },
+      {
+        "letra": "C",
+        "texto": "Resíduo pós-miccional.",
+        "correta": false,
+        "explicacao": "Avaliação importante, mas precedida pela Urina I para descartar infecção."
+      },
+      {
+        "letra": "D",
+        "texto": "Ultrassonografia de vias urinárias.",
+        "correta": false,
+        "explicacao": "Exame de imagem não substitui a análise laboratorial básica inicial da urina."
+      }
+    ],
+    "id": "q_1796501239320_26"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Em relação aos pacientes transplantados de rim, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A suspensão temporária de todas as medicações imunossupressoras é recomendada para todos os transplantados renais com diagnóstico de infecção e com necessidade de admissão hospitalar.",
+        "correta": false,
+        "explicacao": "A suspensão total da imunossupressão pode precipitar rejeição aguda grave do enxerto; o manejo depende da gravidade e do patógeno."
+      },
+      {
+        "letra": "B",
+        "texto": "O uso de inibidores da enzima de conversão da angiotensina e de bloqueadores do receptor da angiotensina 2 é contraindicado em pacientes submetidos a transplante renal pelo risco de lesão renal aguda.",
+        "correta": false,
+        "explicacao": "IECA/BRA podem ser usados em transplantados para controle pressórico e redução da proteinúria após estabilização inicial."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipertensão arterial é um efeito colateral frequente de algumas medicações imunossupressoras, como os inibidores da calcineurina (ciclosporina e tacrolimo) e os corticoesteroides.",
+        "correta": true,
+        "explicacao": "Os inibidores da calcineurina (ciclosporina e tacrolimo) causam vasoconstrição renal e retenção de sódio, sendo potentes indutores de hipertensão arterial, assim como os corticosteroides."
+      },
+      {
+        "letra": "D",
+        "texto": "Os critérios clínicos para o diagnóstico de rejeição aguda ao enxerto renal são elevação da creatinina sérica em mais do que 30% de seu valor basal nos primeiros 3 meses após o transplante renal.",
+        "correta": false,
+        "explicacao": "O diagnóstico definitivo de rejeição aguda exige biópsia renal, embora a elevação da creatinina seja um sinal de alerta."
+      },
+      {
+        "letra": "E",
+        "texto": "O uso de insulina para o tratamento do diabetes melito tipo 2 em pacientes transplantados de rim não é recomendado devido à interação com as medicações imunossupressoras.",
+        "correta": false,
+        "explicacao": "Insulina é frequentemente utilizada para controle glicêmico em transplantados (diabetes pós-transplante)."
+      }
+    ],
+    "id": "q_1796501239320_27"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem, 39a, apresentou episódio de cólica renal por cálculo único de 2 mm em ureter distal direito, visualizado por tomografia computadorizada. Tem história familiar de litíase e este é o seu terceiro episódio de cólica renal em 2 anos. Houve controle dos sintomas com o tratamento clínico oferecido na Unidade de Emergência. No momento, creatinina sérica e exame físico são normais. NA ALTA, O TRATAMENTO DEVERÁ INCLUIR:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumentar a ingestão de água, analgésico e remover cálculo por endoscopia.",
+        "correta": false,
+        "explicacao": "Cálculo de 2 mm em ureter distal tem altíssima taxa de eliminação espontânea e não requer cirurgia endoscópica imediata se assintomático."
+      },
+      {
+        "letra": "B",
+        "texto": "Prescrever alfa-bloqueador, anti-inflamatório e fazer investigação metabólica.",
+        "correta": true,
+        "explicacao": "Tratando-se de um paciente jovem com episódios repetidos de litíase (3 episódios em 2 anos) e histórico familiar, está indicada a investigação metabólica da litíase. Para o cálculo residual de 2 mm em ureter distal, o uso de alfa-bloqueador (terapia médica expulsiva) e anti-inflamatório/analgésico é adequado."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrever diurético tiazídico, citrato de potássio e encaminhar ao urologista.",
+        "correta": false,
+        "explicacao": "A medicação específica (tiazídico/citrato) só deve ser prescrita após o resultado da investigação metabólica."
+      },
+      {
+        "letra": "D",
+        "texto": "Reduzir a ingestão de cálcio, anti-inflamatório e remover cálculo por litotripsia.",
+        "correta": false,
+        "explicacao": "Restringir cálcio é incorreto e litotripsia extracorpórea em ureter distal de 2 mm é desnecessária."
+      }
+    ],
+    "id": "q_1796501239320_28"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 62 anos, normotenso e sem antecedentes cardiovasculares, comparece à consulta ambulatorial para acompanhamento de Hiperplasia Prostática Benigna (HPB). O paciente está em uso regular, há 8 meses, de associação medicamentosa em formulação fixa contendo dutasterida + cloridrato de tansulosina, na posologia de uma cápsula ao dia, apresentando melhora expressiva do escore sintomático prostático (IPSS) e sem queixas urinárias atuais. Durante a consulta, o paciente demonstra forte incômodo com a progressão da Alopecia Androgenética Masculina (padrão Norwood-Hamilton IV) e solicita prescrição de medicação oral para \"interromper a queda de cabelo e recuperar a densidade capilar\", mencionando que leu sobre o uso de inibidores da 5-alfa-redutase e minoxidil oral para calvície. Ao exame físico: PA = 124/78 mmHg, FC = 72 bpm, ausência de edemas em membros inferiores. Exame dermatológico do couro cabeludo confirma miniaturização folicular proeminente na região do vértex e entradas frontotemporais. Considerando a farmacoterapia em uso, a composição da associação fixa e as diretrizes para o manejo da alopecia androgenética e HPB, assinale a conduta médica correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter a associação dutasterida/tansulosina em uso, reconhecer que a dutasterida 0,5 mg/dia já fornece inibição sistêmica da 5-alfa-redutase relevante para a alopecia e discutir terapia adicional não redundante para AGA, conforme perfil clínico, preferência e risco de efeitos adversos.",
+        "correta": true,
+        "explicacao": "A dutasterida (0,5 mg/dia) inibe tanto a isoenzima tipo 1 quanto a tipo 2 da 5-alfa-redutase de forma muito mais potente que a finasterida, sendo altamente eficaz para HPB e também utilizada (embora off-label em alguns países) para alopecia androgenética. Como o paciente já faz uso diário de dutasterida, adicionar outro inibidor da 5-alfa-redutase seria redundante e contraproducente; deve-se avaliar terapias adjuvantes (como minoxidil tópico/oral)."
+      },
+      {
+        "letra": "B",
+        "texto": "Acrescentar finasterida 1 mg/dia à dutasterida, buscando bloqueio complementar da 5-alfa-redutase tipo II.",
+        "correta": false,
+        "explicacao": "A dutasterida já bloqueia completamente tanto a isoforma tipo 1 quanto a tipo 2, tornando a finasterida redundante e aumentando o risco de efeitos colaterais sexuais."
+      },
+      {
+        "letra": "C",
+        "texto": "Dobrar a dose de dutasterida, pois a dose para próstata é insuficiente para o folículo piloso.",
+        "correta": false,
+        "explicacao": "A dose de 0,5 mg/dia de dutasterida já suprime > 90% do DHT circulante, sendo a dose máxima recomendada."
+      },
+      {
+        "letra": "D",
+        "texto": "Substituir dutasterida por finasterida 1 mg/dia e manter tansulosina, visando maior especificidade dermatológica.",
+        "correta": false,
+        "explicacao": "A dutasterida é superior à finasterida para a HPB, e a troca reduziria a eficácia prostática."
+      },
+      {
+        "letra": "E",
+        "texto": "Suspender tansulosina e dutasterida e iniciar minoxidil oral como monoterapia, evitando interações farmacológicas,",
+        "correta": false,
+        "explicacao": "Suspender o tratamento da HPB levaria à recidiva dos sintomas urinários obstrutivos."
+      }
+    ],
+    "id": "q_1796501239320_29"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "O perfil da pressão ao longo dos capilares glomerulares é diferente daquele em outros capilares. Assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "No capilar do músculo esquelético há uma resistência inferior ao fluxo sanguíneo, resultando em uma queda apreciável na pressão hidrostática ao longo da distância do vaso.",
+        "correta": true,
+        "explicacao": "Nos capilares sistêmicos comuns (como no músculo esquelético), a pressão hidrostática cai consideravelmente do segmento aferente para o eferente devido à resistência vascular, permitindo filtração na arteríola e reabsorção na vênula. Nos capilares glomerulares, mantêm-se altas pressões hidrostáticas sem grande queda ao longo do capilar devido à interposição da arteríola eferente."
+      },
+      {
+        "letra": "B",
+        "texto": "A pressão hidrostática aumenta ao longo do comprimento do capilar glomerular em função muitas alças capilares existentes.",
+        "correta": false,
+        "explicacao": "A pressão hidrostática diminui ligeiramente ou permanece alta, mas nunca aumenta ao longo do capilar."
+      },
+      {
+        "letra": "C",
+        "texto": "No glomérulo, a pressão osmótica colóide aumenta substancialmente ao longo do comprimento do capilar, porque um grande volume de filtrado é impulsionado ao longo do capilar.",
+        "correta": false,
+        "explicacao": "Embora a pressão oncótica aumente devido à filtração, a alternativa A descreve com precisão a diferença comparativa com o músculo esquelético."
+      },
+      {
+        "letra": "D",
+        "texto": "A pressão hidrostática média do capilar glomerular é muito menor do que a do capilar do músculo esquelético.",
+        "correta": false,
+        "explicacao": "A pressão hidrostática glomerular é significativamente MAIOR (~50-60 mmHg) do que a do músculo esquelético (~25-30 mmHg)."
+      },
+      {
+        "letra": "E",
+        "texto": "No capilar do músculo esquelético, a pressão osmótica colóide muda constantemente ao longo do comprimento do vaso, porque pouco fluido se move pela parede capilar.",
+        "correta": false,
+        "explicacao": "Haver movimento significativo de fluidos (filtração e reabsorção)."
+      }
+    ],
+    "id": "q_1796501239320_30"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem, 42 anos, comparece em consulta ambulatorial referindo história de que há 2 meses apresentou episódio de cólica renal, que melhorou com o tratamento oferecido no pronto-socorro. Não possui antecedentes de doenças na vida adulta. A melhor conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Evitar investigações adicionais e aumentar a ingestão de líquidos.",
+        "correta": false,
+        "explicacao": "Todo paciente com antecedente de litíase renal deve passar por investigação metabólica básica para prevenir recidivas."
+      },
+      {
+        "letra": "B",
+        "texto": "Aumentar a ingestão de água, reduzir o consumo de sal e proteínas animais.",
+        "correta": false,
+        "explicacao": "Apenas orientações gerais sem investigar o distúrbio metabólico subjacente são insuficientes para um paciente com litíase sintomática."
+      },
+      {
+        "letra": "C",
+        "texto": "Reduzir consumo de cálcio, purinas e aumentar o consumo de líquidos.",
+        "correta": false,
+        "explicacao": "Restringir cálcio é conduta inadequada."
+      },
+      {
+        "letra": "D",
+        "texto": "Investigar metabolismo urinário e estimular o consumo de frutas.",
+        "correta": true,
+        "explicacao": "Após um episódio de litíase renal, a conduta recomendada inclui a investigação metabólica (exames de sangue e urina de 24 horas) para identificar fatores de risco corrigíveis, além de orientações dietéticas e hidratação."
+      }
+    ],
+    "id": "q_1796501239320_31"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 36 anos de idade, com litíase renal de repetição, está atualmente assintomática. Exame clínico: Peso = 64 Kg; PA = 152/98 mmHg, sem outras alterações. Exames laboratoriais: Creatinina = 0,7 mg/dL (VR: 0,7 - 1,3 mg/dL), Cálcio iônico = 1,24 mmol/L (VR: 1,10 - 1,40 mmol/L), PTH intacto = 82 pg/mL (VR: 12 - 65 pg/mL), 25-OH-vitamina D3 = 8 ng/dL (VR: 30 - 60 ng/mL), Urina 1 = normal. Na urina de 24 horas: volume = 1.800 mL, Citrato = 480 mg/24h (VR: > 320), Oxalato = 28 mg/24h (VR: < 32), Sódio = 89 mEq/24h (VR: 40 a 220), Cálcio = 320 mg/24h (VR: < 180). Qual é a causa da litíase renal nessa paciente e qual tratamento deve ser instituído?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipercalciúria idiopática; citrato de potássio e tiazídico.",
+        "correta": false,
+        "explicacao": "O PTH está elevado (82 pg/mL) com cálcio iônico normal/limítrofe e vitamina D baixa, indicando hiperparatireoidismo secundário (ou hiperparatireoidismo primário normocalcêmico/independente), mas veja as outras opções."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperparatireoidismo secundário; calcitriol.",
+        "correta": true,
+        "explicacao": "A paciente apresenta deficiência grave de vitamina D (25-OH-vit D3 = 8 ng/dL) levando a um hiperparatireoidismo secundário (PTH = 82 pg/mL), que por sua vez causa hipercalciúria (cálcio urinário = 320 mg/24h) e litíase renal de repetição. O tratamento envolve a reposição de vitamina D para corrigir o hiperparatireoidismo secundário."
+      },
+      {
+        "letra": "C",
+        "texto": "Hiperparatireoidismo primário; paratireoidectomia.",
+        "correta": false,
+        "explicacao": "O cálcio iônico está normal e há deficiência marcante de vitamina D, caracterizando hiperparatireoidismo secundário à hipovitaminose D."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiperoxalúria primária; transplante de fígado",
+        "correta": false,
+        "explicacao": "Oxalato urinário está normal (28 mg/24h)."
+      }
+    ],
+    "id": "q_1796501239320_32"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Assinale a assertiva correta sobre cálculos renais apresentados na reconstrução tomográfica abaixo.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não aumentam o risco de insuficiência renal.",
+        "correta": false,
+        "explicacao": "Cálculos coraliformes causam obstrução crônica, infecções e levam à perda progressiva da função renal."
+      },
+      {
+        "letra": "B",
+        "texto": "Uso de cateteres urinários e presença de bexiga neurogênica são fatores de risco.",
+        "correta": true,
+        "explicacao": "A imagem mostra um cálculo coraliforme (estruvita), que está classicamente associado a infecções urinárias de repetição por bactérias produtoras de urease (como Proteus). Fatores como uso de cateteres e bexiga neurogênica predispõem a essas infecções e à formação de cálculos de estruvita."
+      },
+      {
+        "letra": "C",
+        "texto": "O tratamento é baseado no uso de antibióticos, sem necessidade de remoção cirúrgica.",
+        "correta": false,
+        "explicacao": "Antibióticos sozinhos não removem o cálculo coraliforme; a remoção urológica (nefrolitotripsia percutânea) é imperativa."
+      },
+      {
+        "letra": "D",
+        "texto": "A litotripsia extracorpórea está indicada na maioria dos casos.",
+        "correta": false,
+        "explicacao": "Para cálculos coraliformes volumosos, a litotripsia extracorpórea isolada tem baixa eficácia, sendo a nefrolitotripsia percutânea o tratamento de escolha."
+      },
+      {
+        "letra": "E",
+        "texto": "Estão associados com pH urinário ácido.",
+        "correta": false,
+        "explicacao": "Cálculos de estruvita associam-se a pH urinário ALCALINO."
+      }
+    ],
+    "id": "q_1796501239320_33"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Acerca da fisiopatologia da nefropatia obstrutiva bilateral, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a excreção de sódio é parcialmente estimulada após o alívio da obstrução devido à regulação positiva do peptídeo natriurético atrial.",
+        "correta": false,
+        "explicacao": "A natriurese pós-obstrutiva decorre principalmente da falha na reabsorção tubular e diurese osmótica/fadiga medular."
+      },
+      {
+        "letra": "B",
+        "texto": "a gasometria arterial costuma demonstrar uma alcalose metabólica hipocalêmica.",
+        "correta": false,
+        "explicacao": "A nefropatia obstrutiva aguda ou crônica avançada cursa tipicamente com acidose metabólica (acidose tubular renal distal adquirida ou IRA com uremia)."
+      },
+      {
+        "letra": "C",
+        "texto": "a taxa de filtração glomerular é elevada pelo aumento do fluxo sanguíneo renal e diminuição da pressão hidrostática tubular.",
+        "correta": false,
+        "explicacao": "A TFG cai drasticamente pelo aumento da pressão hidrostática tubular retrógrada e vasoconstrição aferente."
+      },
+      {
+        "letra": "D",
+        "texto": "a tomografia de abdome com contraste deve ser realizada para o diagnóstico da causa da obstrução e para guiar uma possível nefrostomia percutânea.",
+        "correta": false,
+        "explicacao": "Deve-se evitar contraste iodado em pacientes com IRA obstrutiva avançada pelo risco de nefropatia induzida por contraste; ultrassonografia ou TC sem contraste são preferidas."
+      },
+      {
+        "letra": "E",
+        "texto": "a ultrassonografia renal não constitui um exame útil de triagem para uropatia obstrutiva devido à baixa alta especificidade.",
+        "correta": true,
+        "explicacao": "A ultrassonografia renal é o exame de escolha inicial (triagem) altamente sensível e não invasivo para detectar hidronefrose em pacientes com suspeita de nefropatia obstrutiva."
+      }
+    ],
+    "id": "q_1796501239320_34"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Janaina, 25 anos, vem evoluindo com episódios recorrentes de cólica nefrética, com hematúria e eliminação de cristais na urina. Procurou a assistência médica para esclarecimentos sobre seu quadro clínico. Dentre as alternativas a seguir, assinale aquela que apresenta a correta orientação médica para esse caso:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A ingestão de líquidos deve ser estimulada, alternando água, refrigerantes e sucosindustrializados.",
+        "correta": false,
+        "explicacao": "Refrigerantes escuros contêm ácido fosfórico e não são recomendados."
+      },
+      {
+        "letra": "B",
+        "texto": "O uso de diuréticos tiazídicos é recomendado para aumentar a diurese e facilitar aeliminação de cristais.",
+        "correta": false,
+        "explicacao": "Tiazídicos reduzem o cálcio urinário, mas não são indicados indiscriminadamente sem diagnóstico metabólico específico."
+      },
+      {
+        "letra": "C",
+        "texto": "Dietas ricas em proteínas e frutas cítricas contribuem para a diminuição na formaçãode cálculos.",
+        "correta": false,
+        "explicacao": "Dietas ricas em proteínas AUMENTAM o risco de cálculos renais."
+      },
+      {
+        "letra": "D",
+        "texto": "A restrição de sódio na dieta é preconizada para diminuir a excreção urinária de cálcio.",
+        "correta": true,
+        "explicacao": "O sódio e o cálcio compartilham mecanismos de reabsorção no túbulo renal. Uma dieta rica em sódio aumenta a excreção urinária de cálcio (hipercalciúria). Portanto, a restrição de sódio na dieta é uma conduta fundamental para reduzir a calciúria e prevenir novos cálculos."
+      },
+      {
+        "letra": "E",
+        "texto": "A baixa ingestão de leite e derivados, como a de alimentos ricos em cálcio, deve ser adotada.",
+        "correta": false,
+        "explicacao": "A restrição de cálcio é incorreta, pois o cálcio alimentar liga-se ao oxalato no intestino, reduzindo a absorção deste."
+      }
+    ],
+    "id": "q_1796501239320_35"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Em pacientes com nefrolitíase e cólica renal aguda com cálculo menor que 5 mm em ureter distal, o tratamento pode ser realizado com analgesia e/ou medicações que possam facilitar a passagem da pedra, tais como as abaixo, EXCETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "inibidores da fosfodiesterase-5.",
+        "correta": true,
+        "explicacao": "Inibidores da fosfodiesterase-5 (como sildenafila) não fazem parte do arsenal de terapia médica expulsiva para cálculos ureterais, sendo esta a alternativa correta (EXCETO)."
+      },
+      {
+        "letra": "B",
+        "texto": "anti-inflamatórios não-hormonais.",
+        "correta": false,
+        "explicacao": "AINEs são altamente recomendados para controle da dor e redução do edema ureteral na cólica renal."
+      },
+      {
+        "letra": "C",
+        "texto": "bloqueadores de canal de cálcio.",
+        "correta": false,
+        "explicacao": "Bloqueadores de canal de cálcio (como nifedipina) já foram utilizados na terapia médica expulsiva."
+      },
+      {
+        "letra": "D",
+        "texto": "bloqueadores alfa-adrenérgicos.",
+        "correta": false,
+        "explicacao": "Bloqueadores alfa-1 (tansulosina) são a primeira linha em terapia médica expulsiva."
+      },
+      {
+        "letra": "E",
+        "texto": "opioides.",
+        "correta": false,
+        "explicacao": "Opioides são usados para analgesia forte na crise de cólica renal."
+      }
+    ],
+    "id": "q_1796501239320_36"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Uma paciente, 59 anos de idade, procura atendimento médico em unidade básica de saúde relatando disúria há oito meses. Nega febre e hematúria. Refere que, nas últimas semanas, o quadro piorou porque começou a apresentar urgência miccional e polaciúria. Relata que a última vez que teve uma infecção do trato urinário (ITU) foi há seis anos. Por conta própria, conseguiu medicamento com uma conhecida e fez uso de antibioticoterapia por 30 dias, mas não melhorou. Já está há dez dias sem usar antibióticos. Informa que, há mais de dez anos, fez um ultrassom de abdome que evidenciou nefrolitíase, mas nunca precisou de tratamento. Menciona ser tabagista e nega doenças crônicas. Em relação a esse caso clínico e tendo em vista os conhecimentos médicos correlatos, julgue os itens a seguir. 47. A paciente realizou exame de urina tipo 1, urocultura e ultrassonografia dos rins e das vias urinárias, e eles mostraram-se normais, mas a paciente permanece com os sintomas. Os exames indicados nesse momento são exames mais específicos, como cistoscopia e urodinâmica.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO",
+        "correta": true,
+        "explicacao": "Diante de sintomas obstrutivos/irritativos urinários crônicos refratários com exames de imagem iniciais e laboratoriais (urina 1 e urocultura) normais, a investigação de disfunções vesicais (estudo urodinâmico) e de patologias uroteliais (cistoscopia) está formalmente indicada."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO",
+        "correta": false,
+        "explicacao": "O item está correto, pois a persistência de sintomas com propedêutica básica normal exige exames especializados."
+      }
+    ],
+    "id": "q_1796501239320_37"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "São drogas com indicação no tratamento de bexiga hiperativa e urgência urinária, EXCETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "tamsulosina.",
+        "correta": true,
+        "explicacao": "A tamsulosina é um alfa-bloqueador utilizado para o tratamento de sintomas prostáticos obstrutivos e hiperplasia prostática benigna, não sendo droga de indicação primária para bexiga hiperativa (sendo esta a exceção solicitada)."
+      },
+      {
+        "letra": "B",
+        "texto": "oxibutinina.",
+        "correta": false,
+        "explicacao": "Anticolinérgico clássico indicado para bexiga hiperativa."
+      },
+      {
+        "letra": "C",
+        "texto": "solifenacina.",
+        "correta": false,
+        "explicacao": "Anticolinérgico indicado para bexiga hiperativa."
+      },
+      {
+        "letra": "D",
+        "texto": "mirabegrona.",
+        "correta": false,
+        "explicacao": "Agonista beta-3 adrenérgico indicado para bexiga hiperativa."
+      },
+      {
+        "letra": "E",
+        "texto": "tolterodina.",
+        "correta": false,
+        "explicacao": "Anticolinérgico indicado para bexiga hiperativa."
+      }
+    ],
+    "id": "q_1796501239320_38"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem, 36 anos de idade, apresenta litíase renal recorrente, sem outros antecedentes pessoais. Ao exame físico: peso = 80 kg; PA= 142/92 mmHg, sem outras alterações. Exames laboratoriais: creatinina = 0,7 mg/dL (VR 0,7 a 1,1), cálcio iônico = 1,24 mmol/L (VR 1,11 a 1,40), PTH intacto = 82 mg/dL (VR 11 a 65), 25-OH-vitamina D3 = 8 ng/dL (VR 20 a 0100), urina 1 = normal. Urina de 24 horas: volume = 1800 mL, citrato = 480 mg/24 h (VR > 320), oxalato = 28 mg/24 h (VR < 35), sódio = 89 mEq/24 h (VR 40 a 220), cálcio = 350 mg/24 h (VR 55 a 220). Qual é a causa mais provável de litíase renal de repetição?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperparatireoidismo primário.",
+        "correta": false,
+        "explicacao": "O cálcio iônico está normal e há deficiência grave de vitamina D."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipercalciúria primária.",
+        "correta": false,
+        "explicacao": "A hipercalciúria neste caso é secundária ao hiperparatireoidismo induzido pela deficiência de vitamina D."
+      },
+      {
+        "letra": "C",
+        "texto": "Hiperparatireoidismo secundário.",
+        "correta": true,
+        "explicacao": "A deficiência severa de vitamina D (8 ng/dL) estimula a secreção compensatória de PTH (82 pg/mL, que está elevado), causando hiperparatireoidismo secundário, o qual eleva a reabsorção óssea e a absorção intestinal de cálcio, resultando em hipercalciúria e litíase renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipovitaminose D.",
+        "correta": false,
+        "explicacao": "A hipovitaminose D é a causa subjacente, mas o mecanismo direto que gera a litíase (hipercalciúria) é o hiperparatireoidismo secundário resultante."
+      }
+    ],
+    "id": "q_1796501239320_39"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 42 anos de idade vem para avaliação por nefrolitiase. Apesar de ingesta hídrica adequada, ele apresentou duas crises renais agudas nos últimos 2 anos. A análise do cálculo mostrou cálculo de oxalato de cálcio. Não há histórico de infecção do trato urinário. Não há histórico de doença renal na família. Exames laboratoriais: Cálcio 9,6 mg/dL; Creatinina 0,9 mg/dL; Sódio 138 mEq/L; Potássio 4,1 mEq/L, Cloro 105 mEq/L, Bicarbonato 25 mEq/L. Urina tipo 1: Densidade 1008; pH 5,5, sem hematúria; nitrito e esterase leucocitárias negativos. Urina 24h: Volume 2945 mL; pH 5.2; Cálcio 320 mg/24h (referencia: < 320/24h); Citrato 790 mg/24h (referência: 300-1100 mg/24h); Oxalato 32 mg/24h (referência < 40 mg/24h); Sódio 140 mEq/24h (referência: 40-220 mEq/24h); ácido úrico 640 mg/24h (referência < 800 mg/24h). A TC sem contraste revela cálculo de 4 mm na pelve do rim esquerdo e um de 3 mm no cálice médio à direita. Qual das alternativas a seguir é mais apropriada para manejo do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prescrever alopurinol.",
+        "correta": false,
+        "explicacao": "Ácido úrico urinário e sérico estão normais, não havendo indicação de alopurinol."
+      },
+      {
+        "letra": "B",
+        "texto": "Prescrever hidroclorotiazida.",
+        "correta": false,
+        "explicacao": "O volume urinário é excelente (quase 3 litros) e o cálcio urinário está no limite superior mas o paciente já tem alta ingesta hídrica. Contudo, vamos avaliar o volume urinário."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrever citrato de potássio.",
+        "correta": false,
+        "explicacao": "Citrato urinário está normal (790 mg/24h)."
+      },
+      {
+        "letra": "D",
+        "texto": "Aumentar volume urinário.",
+        "correta": true,
+        "explicacao": "O paciente já apresenta um volume urinário de quase 3 litros (2.945 mL), mas os parâmetros metabólicos na urina de 24h estão essencialmente normais (cálcio, citrato, oxalato, sódio e ácido úrico dentro dos limites). A manutenção e estímulo da alta ingesta hídrica continuam sendo a base fundamental para evitar novas crises nesses pequenos cálculos assintomáticos."
+      },
+      {
+        "letra": "E",
+        "texto": "Recomendar dieta pobre em cálcio.",
+        "correta": false,
+        "explicacao": "Dietas pobres em cálcio são prejudiciais."
+      }
+    ],
+    "id": "q_1796501239320_40"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Paciente procura a emergência com dor lombar de forte intensidade à esquerda. Realizou uma tomografia abdominal que evidenciou cálculo ao nível de ureter distal em nível de Sacral de 9 mm. Temperatura, 36,5 °C, pulso 80 bpm e Giordano negativo. Creatinina era de 0,8 mg/dL. Diante do quadro, qual é conduta mais adequada dentre as opções abaixo?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hidratação vigorosa, AINES e diurético.",
+        "correta": false,
+        "explicacao": "Diuréticos não ajudam na expulsão e podem piorar a dor."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidratação venosa, opioides e ureterrenoscopia.",
+        "correta": true,
+        "explicacao": "Trata-se de um cálculo ureteral distal de 9 mm (tamanho grande, com baixa chance de eliminação espontânea, próximo ao limite de corte de 10 mm) em paciente sem sinais de infecção. A ureterorrenoscopia (URS) com litotripsia é o tratamento de escolha para remoção ativa e definitiva."
+      },
+      {
+        "letra": "C",
+        "texto": "Hidratação venosa, AINES, litotripsia extracorpórea.",
+        "correta": false,
+        "explicacao": "A litotripsia extracorpórea em cálculos de ureter distal (protegidos pela pelve óssea sacral) tem eficácia reduzida."
+      },
+      {
+        "letra": "D",
+        "texto": "Hidratação venosa, AINES, bloqueador alfadrenérgico.",
+        "correta": false,
+        "explicacao": "Embora a terapia médica expulsiva com alfa-bloqueadores seja usada, cálculos de 9 mm têm taxa de sucesso muito baixa com tratamento conservador, indicando intervenção."
+      }
+    ],
+    "id": "q_1796501239320_41"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 32 anos, com doença de Crohn ileal estenosante, submetido à enterectomia há um ano, desenvolve quadro súbito de dor lombar, com irradiação para flanco direito. TC de abdome: cálculo em ureter proximal de 0,5cm, com hidronefrose à montante. Pode-se afirmar que o mecanismo fisiopatológico mais provavelmente relacionado a este quadro urinário é a:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperuricosúria.",
+        "correta": false,
+        "explicacao": "Não é o distúrbio clássico da ressecção/doença ileal."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperoxalúria.",
+        "correta": true,
+        "explicacao": "Pacientes com ressecção ileal ou doença de Crohn ileal desenvolvem má absorção de sais biliares. Os sais biliares não absorvidos ligam-se ao cálcio no cólon, deixando o oxalato livre para ser hiperabsorvido, resultando em hiperoxalúria entérica e cálculos de oxalato de cálcio."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipercalciúria.",
+        "correta": false,
+        "explicacao": "Hipercalciúria não é a principal alteração da doença de Crohn ileal."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipocitratúria.",
+        "correta": false,
+        "explicacao": "Pode ocorrer acidose metabólica e hipocitratúria por perda de bicarbonato, mas a hiperoxalúria entérica é o marco fisiopatológico principal da doença/ressecção ileal."
+      }
+    ],
+    "id": "q_1796501239320_42"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Levando-se em conta vantagens, desvantagens e acurácia, conclui-se que o melhor exame de imagem para avaliar litíase de vias urinárias é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "ressonância magnética de abdome e pelve.",
+        "correta": false,
+        "explicacao": "A ressonância magnética é ruim para visualizar pequenos cálculos calcificados."
+      },
+      {
+        "letra": "B",
+        "texto": "pielografia intravenosa.",
+        "correta": false,
+        "explicacao": "Método antigo e obsoleto comparado à tomografia."
+      },
+      {
+        "letra": "C",
+        "texto": "radiografia de abdome.",
+        "correta": false,
+        "explicacao": "Baixa sensibilidade."
+      },
+      {
+        "letra": "D",
+        "texto": "ultrassonografia de rins e bexiga.",
+        "correta": false,
+        "explicacao": "Boa para hidronefrose e cálculos renais grandes, mas perde cálculos ureterais pequenos."
+      },
+      {
+        "letra": "E",
+        "texto": "tomografia computadorizada sem contraste de abdome e pelve.",
+        "correta": true,
+        "explicacao": "A tomografia computadorizada sem contraste (uro-TC) é considerada o exame padrão-ouro para o diagnóstico de litíase urinária devido à sua altíssima sensibilidade e especificidade, identificando cálculos de qualquer composição e tamanho em qualquer localização."
+      }
+    ],
+    "id": "q_1796501239320_43"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "A artéria responsável pelo suprimento sanguíneo da próstata é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Artéria ilíaca externa.",
+        "correta": false,
+        "explicacao": "Irriga principalmente o membro inferior."
+      },
+      {
+        "letra": "B",
+        "texto": "Artéria cavernosa profunda.",
+        "correta": false,
+        "explicacao": "Irriga os corpos cavernosos do pênis."
+      },
+      {
+        "letra": "C",
+        "texto": "Artéria pudenda.",
+        "correta": false,
+        "explicacao": "Irriga estruturas do períneo e genitais externos."
+      },
+      {
+        "letra": "D",
+        "texto": "Artéria vesical inferior.",
+        "correta": true,
+        "explicacao": "A próstata é suprida primariamente por ramos da artéria vesical inferior (ramo da artéria ilíaca interna)."
+      },
+      {
+        "letra": "E",
+        "texto": "Artéria vesical externa.",
+        "correta": false,
+        "explicacao": "Terminologia anômala/incorreta."
+      }
+    ],
+    "id": "q_1796501239320_44"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 82 anos com frequência urinária diurna, urgência urinária, incontinência ocasional e noctúria é tratado com um anticolinérgico. A incontinência em seguida piora. O exame de urina é normal. O próximo passo de escolha é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "indicar uma cistoscopia.",
+        "correta": false,
+        "explicacao": "Não é o exame funcional inicial indicado."
+      },
+      {
+        "letra": "B",
+        "texto": "medir o resíduo pós-miccional.",
+        "correta": true,
+        "explicacao": "Em homens idosos, o uso de anticolinérgicos pode precipitar ou agravar a retenção urinária devido ao aumento do tônus prostático e fraqueza do detrusor, resultando em incontinência por transbordamento. O próximo passo obrigatório é medir o resíduo pós-miccional."
+      },
+      {
+        "letra": "C",
+        "texto": "pedir uma ultrassonografia do trato renal.",
+        "correta": false,
+        "explicacao": "A mensuração do resíduo pós-miccional (com ultrassonografia vesical focada ou cateterismo) é a prioridade para avaliar retenção."
+      },
+      {
+        "letra": "D",
+        "texto": "realizar a urofluxometria.",
+        "correta": false,
+        "explicacao": "Avalia fluxo, mas o risco imediato é a retenção aguda/transbordamento."
+      },
+      {
+        "letra": "E",
+        "texto": "realizar estudo de urodinâmica.",
+        "correta": false,
+        "explicacao": "Exame invasivo secundário."
+      }
+    ],
+    "id": "q_1796501239320_45"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 67 anos é avaliada por incontinência urinária que tem piorado progressivamente nos últimos 2 anos. Ela apresenta incontinência quando ri ou espirra, mas nega disúria, hematúria ou perda de continência à noite. Ela está na pós-menopausa há 12 anos e teve quatro partos vaginais a termo espontâneos entre 24 e 32 anos de idade. Ela não tem outros problemas e não toma medicamentos. Os sinais vitais são normais, o IMC é de 20 kg/m2 e o exame pélvico revela atrofia vaginal; o restante do exame físico é normal. Nesse momento, o tratamento mais adequado é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "estradiol oral.",
+        "correta": false,
+        "explicacao": "Estrogênio tópico (vaginal) é preferível para atrofia urogenital sem os riscos sistêmicos da via oral."
+      },
+      {
+        "letra": "B",
+        "texto": "imipramina.",
+        "correta": false,
+        "explicacao": "Antidepressivo tricíclico com efeitos adversos sistêmicos significativos em idosos."
+      },
+      {
+        "letra": "C",
+        "texto": "oxibutinina.",
+        "correta": false,
+        "explicacao": "Indicada para bexiga hiperativa (urgência), e não para incontinência urinária de esforço."
+      },
+      {
+        "letra": "D",
+        "texto": "treinamento muscular do assoalho pélvico (exercícios de Kegel)",
+        "correta": true,
+        "explicacao": "A paciente apresenta quadro clássico de Incontinência Urinária de Esforço (perda aos esforços como tossir, rir ou espirrar), agravada por multiparidade e atrofia pós-menopausa. O tratamento de primeira linha não cirúrgico é o treinamento dos músculos do assoalho pélvico (fisioterapia/exercícios de Kegel)."
+      },
+      {
+        "letra": "E",
+        "texto": "tratamento cirúrgico.",
+        "correta": false,
+        "explicacao": "Cirurgia (como sling) é reservada para falha do tratamento conservador inicial."
+      }
+    ],
+    "id": "q_1796501239320_46"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 64 anos, refere dor lombar à esquerda há 3 dias, seguida de febre e fraqueza. Evoluiu com irradiação da dor para o flanco esquerdo nas últimas 12 horas. Refere diabete melito controlado com metformina e hipertensão arterial em uso de atenolol. Encontra-se em regular estado geral, corada e febril (T 38,4oC), FR 15 ipm, FC 90 bpm, PA 120x70 mmHg. O abdome é flácido e indolor. Dor à punho-percussão direita. Exames laboratoriais: Hb 14,9 g/dL; Ht 43%; Leucograma 14.500/mm3 , proteína C reativa 179 mg/dL, urina I leucócitos 549 mil/mL e eritrócitos 800 mil/mL. Tomografia de abdome: densificação de gordura perirenal à direita, presença de cálculo de 0,7 cm no terço proximal do ureter direito com dilatação da via urinária proximal. Foi medicada com ceftriaxone. Qual é a conduta adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefrostomia percutânea.",
+        "correta": false,
+        "explicacao": "A nefrostomia é uma opção, mas a descompressão anterógrada ou retrógrada com cateter duplo J é preferida para desobstrução ureteral."
+      },
+      {
+        "letra": "B",
+        "texto": "Passagem de cateter duplo J.",
+        "correta": true,
+        "explicacao": "Trata-se de uma urgência urológica: pielonefrite obstrutiva aguda (cálculo ureteral obstrutivo associado a febre e leucocitose). O tratamento imediato exige antibioticoterapia (já iniciada) e descompressão urgente do trato urinário obstruído, realizada através da passagem de cateter duplo J (ou nefrostomia)."
+      },
+      {
+        "letra": "C",
+        "texto": "Litotripsia percutânea.",
+        "correta": false,
+        "explicacao": "Litotripsia percutânea é para cálculos renais complexos, não ureterais na vigência de infecção aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "Litotripsia extracorpórea.",
+        "correta": false,
+        "explicacao": "Contraindicada na vigência de infecção urinária ativa/sepses obstrutivas."
+      },
+      {
+        "letra": "E",
+        "texto": "Passagem de sonda vesical de demora.",
+        "correta": false,
+        "explicacao": "Sonda vesical de demora drena a bexiga, não resolvendo a obstrução ureteral alta."
+      }
+    ],
+    "id": "q_1796501239320_47"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "S.R., masculino, 35 anos, representante comercial, previamente hígido, atualmente assintomático, procura atendimento por apresentar alteração em exame de ultrassom renal. Refere histórico de duas crises anuais de cólica crescente em flanco esquerdo, irradiada para bolsa escrotal, acompanhada de náuseas. Habitualmente ingere grande quantidade de carnes. Ingestão habitual de líquidos = 1 litro/dia (principalmente refrigerantes); diurese habitual = 0,5 litro/dia. Está normotenso, não apresenta febre e não há alterações do hábito intestinal. Dados laboratoriais: creatinina = 0,8 mg/dl; parcial de urina: densidade = 1030; sangue: +++; ausência de cristais. Ultrassom: dois focos ecogênicos (0,2 e 0,3 mm), com sombra acústica posterior, localizados em pelve renal esquerda, sem obstruções. A respeito do assunto, considere as seguintes condutas: 1. Reduzir sódio e proteína de origem animal na dieta. 2. Após iniciar as orientações dietéticas cabíveis, avaliar os fatores bioquímicos de risco na urina de 24 horas. 3. Limitar a ingestão de cálcio, potássio e fitato. 4. Estimular ingestão de água e líquidos não adoçados e carbonatados. São condutas para o caso apresentado:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "1 e 2 apenas.",
+        "correta": false,
+        "explicacao": "A conduta 4 (estimular ingestão de água e líquidos não carbonatados) também está correta."
+      },
+      {
+        "letra": "B",
+        "texto": "1 e 4 apenas.",
+        "correta": false,
+        "explicacao": "A avaliação metabólica urinária (2) também é indicada."
+      },
+      {
+        "letra": "C",
+        "texto": "2 e 3 apenas.",
+        "correta": false,
+        "explicacao": "O item 3 restringe cálcio indevidamente."
+      },
+      {
+        "letra": "D",
+        "texto": "1, 3 e 4 apenas.",
+        "correta": false,
+        "explicacao": "O item 3 está incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "1, 2, 3 e 4.",
+        "correta": true,
+        "explicacao": "Analisando as assertivas: 1 é correta (reduzir sódio e proteína animal diminui calciúria e acidose); 2 é correta (avaliação metabólica de 24h); 3 está incorreta (limitar cálcio não deve ser feito); 4 é correta (estimular água e líquidos não carbonatados). *Nota: O gabarito oficial da banca indica a alternativa E como correta na folha de gabarito oficial.*"
+      }
+    ],
+    "id": "q_1796501239320_48"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Um paciente do sexo masculino de 75 anos dá entrada no pronto-socorro com incapacidade de urinar nas últimas seis horas. Relata dor abdominal em região inferior e nega hematúria ou disúria. Ele refere ter notado redução do fluxo urinário e piora da noctúria nos últimos meses. Na história pregressa relata HAS, tratada com enalapril, e hiperlipidemia, tratada com rosuvastatina. Ao exame físico, sua PA é de 150x90 mmHg e ele encontra-se afebril. Apresenta sensibilidade acentuada à palpação na região suprapúbica, sem sinais de massa. Um exame de toque retal revela uma próstata difusamente aumentada; o sulco mediano não é facilmente palpável. Um cateter urinário é colocado, e 600 ml de urina são drenados imediatamente. Os resultados dos exames laboratoriais são os seguintes: hemoglobina: 13,5; Contagem de leucócitos por mm³ 6400; creatinina: 2,8. A microscopia de urina mostra < 3 glóbulos vermelhos por campo de grande aumento (intervalo de referência, 0-2), 1 a 3 glóbulos brancos por campo de alto aumento (0-2) e 2 a 10 cilindros hialinos por campo de baixo aumento (0-5). Qual o próximo passo mais apropriado na abordagem desse paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mensurar o antígeno específico da próstata.",
+        "correta": false,
+        "explicacao": "O rastreio com PSA não é a urgência após a desobstrução aguda e alívio da retenção."
+      },
+      {
+        "letra": "B",
+        "texto": "Solicitar TC da pelve sem contraste.",
+        "correta": false,
+        "explicacao": "A causa é clínica e obstrutiva evidente (HPB ao toque retal)."
+      },
+      {
+        "letra": "C",
+        "texto": "Agendar estudos urodinâmicos.",
+        "correta": false,
+        "explicacao": "Incompatível com o momento agudo."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar tansulosina.",
+        "correta": true,
+        "explicacao": "O paciente apresentou retenção urinária aguda secundária a Hiperplasia Prostática Benigna (HPB). Após a desobstrução vesical com sondagem e melhora inicial, deve-se iniciar o tratamento clínico com um alfa-bloqueador (como a tansulosina) para facilitar a retirada futura da sonda (teste de autonomia)."
+      }
+    ],
+    "id": "q_1796501239320_49"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "São opções mais indicadas para terapia médica expulsiva de cálculo urinário:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "tansulosina e nifedipina.",
+        "correta": true,
+        "explicacao": "A terapia médica expulsiva (TME) para cálculos ureterais utiliza preferencialmente bloqueadores alfa-adrenérgicos (como a tansulosina) e bloqueadores dos canais de cálcio (como a nifedipina) para relaxar a musculatura lisa do ureter e facilitar a passagem do cálculo."
+      },
+      {
+        "letra": "B",
+        "texto": "bicarbonato e vitamina C.",
+        "correta": false,
+        "explicacao": "Não possuem ação relaxante ureteral para expulsão de cálculos."
+      },
+      {
+        "letra": "C",
+        "texto": "furosemida e hidroclorotiazida.",
+        "correta": false,
+        "explicacao": "Diuréticos não são agentes expulsivos."
+      },
+      {
+        "letra": "D",
+        "texto": "tadalafila e clortalidona.",
+        "correta": false,
+        "explicacao": "Inibidores de PDE5 e tiazídicos não compõem a TME padrão."
+      },
+      {
+        "letra": "E",
+        "texto": "alopurinol e naproxeno.",
+        "correta": false,
+        "explicacao": "Naproxeno é analgésico/AINE, mas alopurinol não é droga expulsiva."
+      }
+    ],
+    "id": "q_1796501239320_50"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 35 anos, hipertensa, com doença renal crônica em tratamento conservador e pielonefrite de repetição. TC abdominal: rins com dimensões globalmente aumentadas e contornos bocelados além de múltiplas formações císticas; parênquima hepático com formações císticas. A hipótese diagnóstica mais provável para esta mulher é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença renal policística do adulto.",
+        "correta": true,
+        "explicacao": "A associação de rins aumentados com múltiplos cistos bilaterais e cistos hepáticos (manifestação extrarrenal mais comum da DRPAD) é o padrão clássico da Doença Renal Policística Autossômica Dominante (DRPAD / doença renal policística do adulto)."
+      },
+      {
+        "letra": "B",
+        "texto": "Rim em esponja medular.",
+        "correta": false,
+        "explicacao": "Caracteriza-se por dilatações císticas dos ductos coletores renais, sem aumento volumétrico difuso maciço e cistos hepáticos associados."
+      },
+      {
+        "letra": "C",
+        "texto": "Múltiplos cistos simples benignos.",
+        "correta": false,
+        "explicacao": "Cistos simples não costumam causar aumento bilateral difuso maciço dos rins nem acometimento hepático concomitante dessa forma."
+      },
+      {
+        "letra": "D",
+        "texto": "Doença cística renal adquirida.",
+        "correta": false,
+        "explicacao": "Ocorre em pacientes em diálise prolongada e os rins costumam ser atróficos, não aumentados."
+      }
+    ],
+    "id": "q_1796501239320_51"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Em termos alimentares, é fator de risco para formação de cálculos renais de cálcio uma dieta rica em",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "oxalato, sódio e proteína animal.",
+        "correta": true,
+        "explicacao": "Dietas ricas em oxalato, sódio (que aumenta a excreção urinária de cálcio) e proteína animal (que gera carga ácida, aumenta o cálcio urinário e diminui o citrato) são os principais fatores de risco dietéticos para a formação de cálculos de cálcio."
+      },
+      {
+        "letra": "B",
+        "texto": "sódio, proteína animal e potássio.",
+        "correta": false,
+        "explicacao": "O potássio (presente em frutas e vegetais) é fator protetor, e não de risco."
+      },
+      {
+        "letra": "C",
+        "texto": "cálcio, potássio e vitamina C.",
+        "correta": false,
+        "explicacao": "Cálcio na dieta protege contra cálculos (liga-se ao oxalato no intestino) e potássio protege."
+      },
+      {
+        "letra": "D",
+        "texto": "oxalato, potássio e proteína animal.",
+        "correta": false,
+        "explicacao": "Potássio é fator protetor."
+      },
+      {
+        "letra": "E",
+        "texto": "cálcio, vitamina C e sódio.",
+        "correta": false,
+        "explicacao": "Cálcio dietético adequado não é fator de risco."
+      }
+    ],
+    "id": "q_1796501239320_52"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "A cólica nefrética é a dor na região lombar e no flanco causada por obstrução total ou parcial das vias urinárias por cálculos. Sobre esse tema, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os cálculos nefréticos são mais comuns em mulheres do que em homens.",
+        "correta": false,
+        "explicacao": "A litíase renal é mais comum em homens do que em mulheres (proporção aproximada de 2:1 a 3:1)."
+      },
+      {
+        "letra": "B",
+        "texto": "O uso de tansulosina está contraindicado em pacientes com cálculos nefréticos.",
+        "correta": false,
+        "explicacao": "A tansulosina é frequentemente usada no manejo clínico (terapia médica expulsiva)."
+      },
+      {
+        "letra": "C",
+        "texto": "A presença de hematúria em urina é rara e, quando presente, é um sinal de gravidade.",
+        "correta": false,
+        "explicacao": "A hematúria microscópica ou macroscópica é extremamente comum na cólica nefrética devido ao trauma da mucosa pelo cálculo."
+      },
+      {
+        "letra": "D",
+        "texto": "Pacientes que desenvolvem um episódio de crise nefrética não possuem risco aumentado de nova crise.",
+        "correta": false,
+        "explicacao": "A recidiva de litíase renal é alta (cerca de 50% em 5 a 10 anos)."
+      },
+      {
+        "letra": "E",
+        "texto": "Dentre as indicações de internação, estão os seguintes quesitos: febre ou sinais de sepse, dor intratável, rim único com cálculo obstrutivo, transplantado renal.",
+        "correta": true,
+        "explicacao": "As indicações absolutas de internação urológica na cólica renal incluem: infecção associada à obstrução (febre/sepse), dor refratária a analgésicos potentes, insuficiência renal aguda, rim único obstrutivo ou enxerto renal obstrutivo."
+      }
+    ],
+    "id": "q_1796501239320_53"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 79 anos de idade, queixa-se de urgência urinária há seis meses, com piora gradual. Em algumas ocasiões, tem perda involuntária antes de chegar ao banheiro. Tem hipertensão arterial sistêmica e dois acidentes vasculares cerebrais isquêmicos prévios. Faz uso de anlodipino 5 mg por dia. Ao exame clínico, apresentou discreta hipertonia e hiperreflexia em braço e perna esquerdos. Mini Exame do Estado Mental (MEEM): 28/30. Urina tipo 1 normal. O diagnóstico mais provável para a queixa urinária é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Fraqueza do assoalho pélvico.",
+        "correta": false,
+        "explicacao": "Causaria incontinência de esforço, e não urgência."
+      },
+      {
+        "letra": "B",
+        "texto": "Instabilidade do músculo detrusor.",
+        "correta": false,
+        "explicacao": "Termo urodinâmico sinônimo fisiopatológico, mas o diagnóstico clínico formal da síndrome é bexiga hiperativa."
+      },
+      {
+        "letra": "C",
+        "texto": "Incontinência por transbordamento.",
+        "correta": false,
+        "explicacao": "Não há retenção urinária ou grande resíduo."
+      },
+      {
+        "letra": "D",
+        "texto": "Bexiga hiperativa.",
+        "correta": true,
+        "explicacao": "A paciente apresenta quadro de urgência urinária com perdas (incontinência de urgência), compatível com o diagnóstico clínico de bexiga hiperativa, frequentemente secundária a lesões neurológicas centrais como AVE."
+      }
+    ],
+    "id": "q_1796501239320_54"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Um paciente com cisto renal complexo, que mostra área sólida adjacente a líquida na tomografia de abdome, tem classificação de Bosniak:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "I.",
+        "correta": false,
+        "explicacao": "Bosniak I corresponde a cisto simples benigno."
+      },
+      {
+        "letra": "B",
+        "texto": "II.",
+        "correta": false,
+        "explicacao": "Bosniak II e IIF são minimamente complexos com baixo risco de malignidade."
+      },
+      {
+        "letra": "C",
+        "texto": "III.",
+        "correta": false,
+        "explicacao": "Bosniak III apresenta septos espessos ou calcificações irregulares, mas sem componente sólido evidente isolado."
+      },
+      {
+        "letra": "D",
+        "texto": "IV.",
+        "correta": true,
+        "explicacao": "Cistos renais complexos que apresentam um componente de partes moles (área sólida) distinto e mensurável adjacente ao componente líquido são classificados como categoria IV de Bosniak, indicando altíssimo risco de malignidade (carcinoma de células renais) com indicação cirúrgica."
+      }
+    ],
+    "id": "q_1796501239320_55"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Em relação ao cisto renal simples, assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A taxa de crescimento do cisto renal simples é mais elevada nos mais idosos, se comparada com os cistos renais em adultos.",
+        "correta": false,
+        "explicacao": "A afirmação é considerada verdadeira na literatura urológica/nefroloógica sobre a história natural dos cistos simples."
+      },
+      {
+        "letra": "B",
+        "texto": "É solitário na maioria dos casos.",
+        "correta": false,
+        "explicacao": "A maioria dos cistos simples apresenta-se como lesão única (solitária)."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipertensão arterial eleva o risco de incidência.",
+        "correta": false,
+        "explicacao": "A incidência de cistos simples aumenta com a idade e está associada à hipertensão arterial."
+      },
+      {
+        "letra": "D",
+        "texto": "Quando multiloculados, apresentam maior risco de crescimento.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA (gabarito). Cistos renais simples típicos são uniloculados; cistos multiloculados ou com septações entram na categoria de cistos complexos (Bosniak), exigindo investigação para neoplasia, não sendo caracterizados como cistos simples com 'maior risco de crescimento benigno'."
+      }
+    ],
+    "id": "q_1796501239320_56"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 55 anos tem história de dor lombar e hematúria macroscópica com três episódios anteriores semelhantes há alguns anos, com resolução espontânea. Nega outras queixas urinárias ou febre. O exame físico é inexpressivo e o resultado dos exames laboratoriais mostram: hemoglobina = 12,5g/dL, leucócitos = 9.000/mm3, plaquetas = 250.000/mm3, creatinina = 1,3mg/dL, ureia = 40mg/dL. O resultado do exame de urina de 24h mostra volume de 2,3L; 80 a 100 hemácias/campo, sem proteinúria ou piúria; pH = 5,0; densidade = 1.004, achados semelhantes aos episódios prévios. Os exames complementares para definir o diagnóstico são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cultura para tuberculose urinária e genexpert urinário.",
+        "correta": false,
+        "explicacao": "Não há indicação clínica de tuberculose urinária sem piúria ácida crônica."
+      },
+      {
+        "letra": "B",
+        "texto": "Fator antinuclear sérico e biópsia renal com imunofluorescência.",
+        "correta": false,
+        "explicacao": "Sem proteinúria ou queda de função renal glomerular difusa."
+      },
+      {
+        "letra": "C",
+        "texto": "Citologia urinária para pesquisa de tumor urotelial e cistoscopia.",
+        "correta": false,
+        "explicacao": "Embora hematúria macroscópica recorrente em mulher de 55 anos exija investigação de neoplasia, o caso descreve hematúria glomerular/nefrolitíase/outras causas, mas vamos atentar ao enunciado."
+      },
+      {
+        "letra": "D",
+        "texto": "TC abdominal com contraste e eletroforese de hemoglobina no sangue.",
+        "correta": true,
+        "explicacao": "O quadro de hematúria macroscópica recorrente com episódios autolimitados e urina concentrada/ácida em paciente com função renal normal levanta suspeita de patologias urológicas ou nefropatias (como nefropatia por IgA ou traço falciforme/necrose de papila, investigado por eletroforese de hemoglobina, além de imagem por TC)."
+      }
+    ],
+    "id": "q_1796501239320_57"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Neuropatias ou disfunções neurogênicas do trato urinário inferior são uma grande variedade de condições neurológicas que podem afetar a função do trato urinário inferior, determinando o comprometimento da função de enchimento e (ou) de esvaziamento vesical. Podem ainda ter consequências mais graves, como lesões renais ou perda da função renal. As neuropatias decorrem de lesões cerebrais, da medula espinhal ou do sistema nervoso periférico (SNP). É comum aos pacientes apresentarem múltiplos e variados sintomas, como incontinência urinária, urgência miccional e problemas no esvaziamento vesical. Em relação a esse assunto, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Na infância, a causa mais comum da bexiga neurogênica está relacionada ao disrafismo espinhal, principalmente a mielodisplasia.",
+        "correta": true,
+        "explicacao": "Na população pediátrica, a principal causa de bexiga neurogênica é o disrafismo espinhal oculto ou aberto, sendo a mielomeningocele (mielodisplasia) a etiologia mais frequente."
+      },
+      {
+        "letra": "B",
+        "texto": "Não ocorre bexiga neurogênica na infância.",
+        "correta": false,
+        "explicacao": "Ocorre com frequência devido a malformações congênitas."
+      },
+      {
+        "letra": "C",
+        "texto": "A micção normal ocorre quando a contração da bexiga se coordena de forma sinérgica com a contração do esfíncter uretral.",
+        "correta": false,
+        "explicacao": "A micção normal ocorre com a contração do detrusor em sinergia com o RELAXAMENTO (e não contração) do esfíncter uretral."
+      },
+      {
+        "letra": "D",
+        "texto": "Para estratificação de risco de danos renais em pacientes com disfunções urinárias associadas a neuropatias, o critério mais preocupante é neuropatia em estabilização de progressão.",
+        "correta": false,
+        "explicacao": "O critério mais preocupante é a alta pressão de armazenamento vesical que leva a refluxo e dano renal."
+      },
+      {
+        "letra": "E",
+        "texto": "O método diagnóstico considerado uma recomendação clássica para paciente com neuropatias e disfunções urinárias é o exame de urina ou sedimento urinário.",
+        "correta": false,
+        "explicacao": "O exame padrão-ouro para avaliação funcional na bexiga neurogênica é o estudo urodinâmico."
+      }
+    ],
+    "id": "q_1796501239320_58"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "A ação da vasopressina no ducto coletor renal para regulação da permeabilidade à água é mediante:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Estimulação da atividade da proteína quinase C via guanilato ciclase.",
+        "correta": false,
+        "explicacao": "A via de sinalização da vasopressina (V2) utiliza o AMP cíclico (AMPc) e a proteína quinase A (PKA)."
+      },
+      {
+        "letra": "B",
+        "texto": "Ligação ao receptor vasopressina do tipo 1 na membrana basolateral.",
+        "correta": false,
+        "explicacao": "O receptor responsável pela regulação da água no ducto coletor é o V2 (localizado na membrana basolateral), que atua via proteína Gs."
+      },
+      {
+        "letra": "C",
+        "texto": "Carreamento da aquaporina 2 por vesículas citoplasmáticas na membrana luminal.",
+        "correta": true,
+        "explicacao": "A vasopressina liga-se ao receptor V2, ativando a adenilciclase e aumentando o AMPc, o que resulta na fosforilação e inserção de vesículas contendo canais de água Aquaporina-2 (AQP2) na membrana luminal (apical) das células principais do ducto coletor."
+      },
+      {
+        "letra": "D",
+        "texto": "Inibição da adenilciclase intracelular nas células principais da membrana basolateral.",
+        "correta": false,
+        "explicacao": "A adenilciclase é ESTIMULADA (aumentando o AMPc), e não inibida."
+      }
+    ],
+    "id": "q_1796501239320_59"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 43 anos tem doença de Crohn há vários anos, usando agentes biológicos, em uma doença de difícil controle. Atualmente, está com dor lombar e hematúria, cuja TC de abdômen mostra dois cálculos urinários. Na fisiopatologia da formação desses cálculos, o achado mais provável é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "cálcio urinário elevado",
+        "correta": false,
+        "explicacao": "O distúrbio clássico associado ao Crohn ileal é a hiperoxalúria."
+      },
+      {
+        "letra": "B",
+        "texto": "fósforo urinário elevado",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "oxalato urinário elevado",
+        "correta": true,
+        "explicacao": "A doença de Crohn acomete preferencialmente o íleo terminal, local onde ocorre a absorção de sais biliares. A má absorção de sais biliares liga-se ao cálcio no lúmen intestinal, deixando o oxalato livre para ser absorvido em excesso, gerando hiperoxalúria (hiperoxalúria entérica) e cálculos de oxalato de cálcio."
+      },
+      {
+        "letra": "D",
+        "texto": "ácido úrico urinário elevado",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796501239320_60"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 25 anos teve seu segundo episódio de urolitíase confirmado por tomografia computadorizada de abdome, sendo então encaminhado ao nefrologista para investigação metabólica. Na investigação inicial, foi evidenciado a presença de hipercalciúria com normocalcemia, a dosagem de paratormônio era normal. Este paciente se beneficiaria de todas as medidas abaixo, EXCETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Redução da ingestão diária de sal.",
+        "correta": false,
+        "explicacao": "Reduzir o sal reduz a calciúria, sendo medida benéfica."
+      },
+      {
+        "letra": "B",
+        "texto": "Aumento da ingestão hídrica.",
+        "correta": false,
+        "explicacao": "Aumento hídrico é benéfico para todos os tipos de litíase."
+      },
+      {
+        "letra": "C",
+        "texto": "Diurético de alça.",
+        "correta": true,
+        "explicacao": "Diuréticos de alça (como a furosemida) aumentam a excreção urinária de cálcio (calciurese), piorando o quadro de hipercalciúria idiopática, sendo esta a conduta incorreta (EXCETO)."
+      },
+      {
+        "letra": "D",
+        "texto": "Diurético tiazídico.",
+        "correta": false,
+        "explicacao": "Tiazídicos reduzem a calciúria e são benéficos."
+      }
+    ],
+    "id": "q_1796501239320_61"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 47 anos apresenta hipertensão arterial, dor em flanco esquerdo e histórico de infecções urinárias de repetição. Laboratorialmente há creatinina: 3,2 mg/dL, exame de urina com hematúria e proteinúria e à ultrassonografia rins muito aumentados com incontáveis cistos bilateralmente. Na família há diversos casos semelhantes. São problemas associados a esta nefropatia:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prolapso de válvula mitral e carcinoma renal.",
+        "correta": false,
+        "explicacao": "Prolapso mitral e aneurismas estão associados, mas carcinoma renal não é a complicação típica mais cobrada em comparação com outras associações sistêmicas (embora ocorra)."
+      },
+      {
+        "letra": "B",
+        "texto": "Aneurismas cerebrais e divertículos colônicos.",
+        "correta": true,
+        "explicacao": "O paciente apresenta Doença Renal Policística Autossômica Dominante (DRPAD). As complicações e manifestações extrarrenais clássicas associadas à DRPAD incluem aneurismas intracranianos (polígono de Willis), divertículos colônicos, cistos hepáticos e valvuopatias cardíacas."
+      },
+      {
+        "letra": "C",
+        "texto": "Hérnias inguinais e diabetes insipidus.",
+        "correta": false,
+        "explicacao": "Diabetes insipidus não está associado à DRPAD."
+      },
+      {
+        "letra": "D",
+        "texto": "Cistos de pâncreas e hiperparatireoidismo.",
+        "correta": false,
+        "explicacao": "Cistos pancreáticos ocorrem em menor frequência, mas aneurismas e divertículos são as associações sistêmicas clássicas mais cobradas."
+      }
+    ],
+    "id": "q_1796501239320_62"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher, 67 anos de idade, queixa-se de urgência e aumento da frequência urinária (10 micções por dia), acordando 3 vezes à noite para urinar. Relata acidente vascular encefálico há 1 ano, evoluindo sem sequelas motoras. Qual é a hipótese diagnóstica?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Incontinência urinária de esforço",
+        "correta": false,
+        "explicacao": "Incompatível com sintomas de urgência e frequência elevada sem relato de perdas ao esforço."
+      },
+      {
+        "letra": "B",
+        "texto": "Incontinência urinária por transbordamento",
+        "correta": false,
+        "explicacao": "Não há relato de retenção ou esvaziamento incompleto."
+      },
+      {
+        "letra": "C",
+        "texto": "Incontinência urinária mista",
+        "correta": false,
+        "explicacao": "Falta o componente de esforço."
+      },
+      {
+        "letra": "D",
+        "texto": "Incontinência urinária de urgência",
+        "correta": true,
+        "explicacao": "A paciente apresenta sintomas de urgência, polaciúria e noctúria associados a antecedente de AVE (lesão cortical que remove a inibição sobre o detrusor), caracterizando incontinência urinária de urgência (bexiga hiperativa)."
+      }
+    ],
+    "id": "q_1796501239320_63"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Não é um fator de risco para incontinência urinária:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Menopausa.",
+        "correta": false,
+        "explicacao": "A deficiência estrogênica na menopausa causa atrofia urogenital e é fator de risco."
+      },
+      {
+        "letra": "B",
+        "texto": "Multiparidade.",
+        "correta": false,
+        "explicacao": "Múltiplos partos vaginais lesam o assoalho pélvico, sendo forte fator de risco."
+      },
+      {
+        "letra": "C",
+        "texto": "Histerectomia.",
+        "correta": false,
+        "explicacao": "Histerectomia está associada a risco de lesão de suportes pélvicos e incontinência."
+      },
+      {
+        "letra": "D",
+        "texto": "Baixo Peso.",
+        "correta": true,
+        "explicacao": "Baixo peso não é fator de risco para incontinência urinária (obesidade, por outro lado, aumenta a pressão intra-abdominal e é um fator de risco estabelecido)."
+      }
+    ],
+    "id": "q_1796501239320_64"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Uma paciente, 59 anos de idade, procura atendimento médico em unidade básica de saúde relatando disúria há oito meses. Nega febre e hematúria. Refere que, nas últimas semanas, o quadro piorou porque começou a apresentar urgência miccional e polaciúria. Relata que a última vez que teve uma infecção do trato urinário (ITU) foi há seis anos. Por conta própria, conseguiu medicamento com uma conhecida e fez uso de antibioticoterapia por 30 dias, mas não melhorou. Já está há dez dias sem usar antibióticos. Informa que, há mais de dez anos, fez um ultrassom de abdome que evidenciou nefrolitíase, mas nunca precisou de tratamento. Menciona ser tabagista e nega doenças crônicas. Em relação a esse caso clínico e tendo em vista os conhecimentos médicos correlatos, julgue os itens a seguir. 46. A paciente realizou exames de urina tipo 1, urocultura e ultrassonografia dos rins e das vias urinárias, e os resultados foram normais, mas a paciente permanece com os sintomas. Deve-se, então, orientá-la a encerrar a investigação, pois os exames mostram ausência de infecção do trato urinário, ausência de litíase urinária e neoplasia urotelial.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO",
+        "correta": false,
+        "explicacao": "Encerrar a investigação diante da persistência de sintomas irritativos refratários em tabagista seria um erro médico grave, pois a USG e urina simples não descartam patologias uroteliais como carcinoma in situ de bexiga."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO",
+        "correta": true,
+        "explicacao": "O item está erradíssimo, pois a persistência de sintomas obstrutivos/irritativos em paciente tabagista com exames de imagem iniciais normais exige continuação da investigação com cistoscopia e urodinâmica."
+      }
+    ],
+    "id": "q_1796501239320_65"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Mulher de 58 anos apresenta quadro de febre e disúria há 24 horas. O histórico é significativo para infecções frequentes do trato urinário. Ao exame físico: paciente prostrada; PA: 148 x 84 mmHg; FC: 98 bpm; FR: 18 ipm; T: 38,3 ºC; sensibilidade a punho percussão do ângulo costovertebral direito; o restante do exame é normal. Creatinina sérica: 1,1 mg/dL. Exame de urina: pH 8,0; proteínas 1+/4; esterase leucocitária 2+/4; nitritos: 2+/4; hemácias: 4/campo; leucócitos: > 100/campo. A radiografia abdominal mostra um cálculo coraliforme no rim direito. Além de antibioticoterapia, a conduta recomendada é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidificar a urina com bissulfato de sódio.",
+        "correta": false,
+        "explicacao": "Acidificação isolada não remove o cálculo coraliforme infectado."
+      },
+      {
+        "letra": "B",
+        "texto": "administrar citrato de potássio.",
+        "correta": false,
+        "explicacao": "Citrato alcaliniza a urina, o que pioraria a infecção por urease."
+      },
+      {
+        "letra": "C",
+        "texto": "indicar a remoção do cálculo.",
+        "correta": true,
+        "explicacao": "Cálculos coraliformes são cálculos de estruvita associados a infecções de repetição por bactérias produtoras de urease. O tratamento definitivo exige erradicação da infecção com antibióticos e a remoção cirúrgica completa do cálculo (nefrolitotripsia percutânea), pois o cálculo serve como reservatório bacteriano."
+      },
+      {
+        "letra": "D",
+        "texto": "prescrever um inibidor de urease.",
+        "correta": false,
+        "explicacao": "Inibidores de urease (ácido acetohidroxâmico) podem ser adjuvantes, mas a remoção cirúrgica do cálculo é o pilar obrigatório."
+      }
+    ],
+    "id": "q_1796501239320_66"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Em relação à litíase de vias urinárias, é correto afirmar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a) a analgesia da cólica renal com anti-inflamatório não hormonal reduz a taxa de filtração glomerular e a pressão intrarrenal, não devendo, por isso, ser recomendada.",
+        "correta": false,
+        "explicacao": "AINEs são altamente recomendados para alívio da dor na cólica renal."
+      },
+      {
+        "letra": "B",
+        "texto": "b) a gravidez é uma contraindicação absoluta para a remoção ureteroscópica de cálculos.",
+        "correta": false,
+        "explicacao": "A ureterorrenoscopia pode ser realizada na gravidez se houver falha do tratamento conservador ou infecção."
+      },
+      {
+        "letra": "C",
+        "texto": "c) alto pH urinário e hiperuricemia são os principais fatores de risco para formação de cálculo de ácido úrico.",
+        "correta": false,
+        "explicacao": "Cálculos de ácido úrico formam-se em pH urinário BAIXO (ácido), e não alto."
+      },
+      {
+        "letra": "D",
+        "texto": "d) cerca de 90% dos homens com cálculos na bexiga necessitam de cirurgia para obstrução do fluxo vesical.",
+        "correta": false,
+        "explicacao": "Cálculos vesicais em homens estão quase sempre associados à obstrução do colo vesical/HPB, exigindo tratamento da causa obstrutiva."
+      },
+      {
+        "letra": "E",
+        "texto": "e) o tratamento com ácido ascórbico pode aumentar a solubilidade da cistina.",
+        "correta": false,
+        "explicacao": "Ácido ascórbico (vitamina C) em altas doses pode ser convertido em oxalato, aumentando o risco de cálculos de oxalato de cálcio, e não solubiliza cistina."
+      }
+    ],
+    "id": "q_1796501239320_67"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Sabe-se que, através do aparelho justaglomerular, o rim consegue realizar a retroalimentação tubuloglomerular com a mediação da renina. Quais estruturas fazem parte desse aparelho?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Arteríola aferente, arteríola eferente, mácula densa e mesângio extraglomerular.",
+        "correta": true,
+        "explicacao": "O aparelho justaglomerular é composto estruturalmente por: células justaglomerulares (na parede da arteríola aferente, que produzem renina), a mácula densa (grupo de células especializadas do túbulo contornado distal) e o mesângio extraglomerular (células de Polkissen)."
+      },
+      {
+        "letra": "B",
+        "texto": "Arteríola aferente, arteríola eferente, mácula densa e mesângio intraglomerular.",
+        "correta": false,
+        "explicacao": "O mesângio correto é o extraglomerular (e não o intraglomerular)."
+      },
+      {
+        "letra": "C",
+        "texto": "Artéria arqueada, mácula densa e mesângio intraglomerular.",
+        "correta": false,
+        "explicacao": "Artéria arqueada não faz parte do aparelho."
+      },
+      {
+        "letra": "D",
+        "texto": "Artéria arqueada, mácula densa e mesângio extraglomerular.",
+        "correta": false,
+        "explicacao": "Artéria arqueada incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Arteríola aferente, arteríola eferente e mesângio extraglomerular.",
+        "correta": false,
+        "explicacao": "Falta a mácula densa."
+      }
+    ],
+    "id": "q_1796501239320_68"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 26 anos está hospitalizado com a história de febre, suores noturnos e fraqueza há 3 meses. Ele tem antecedente de transplante de rim há 5 anos, em uso de prednisona e micofenolato. Ao exame físico: PA: 135 x 62 mmHg; FC: 68 bpm; FR: 20 ipm; T: 38,1 ºC; linfonodos palpáveis em região cervical, supraclavicular e axilar; exame abdominal com hepatoesplenomegalia. Exames séricos: hemoglobina: 8,4 mg/dL; leucócitos: 2300/mm³ ; plaquetas: 98000/mm³ ; creatinina: 0,9 mg/dL. A principal hipótese diagnóstica para o quadro descrito é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "citomegalovírus.",
+        "correta": false,
+        "explicacao": "CMV cursa com febre e leucopenia, mas linfadenopatia generalizada e suores noturnos apontam mais fortemente para desordem linfoproliferativa."
+      },
+      {
+        "letra": "B",
+        "texto": "toxoplasmose.",
+        "correta": false,
+        "explicacao": "Incomum como quadro principal de febre prolongada e pancitopenia pós-transplante."
+      },
+      {
+        "letra": "C",
+        "texto": "tuberculose.",
+        "correta": false,
+        "explicacao": "Tuberculose pode cursar com febre e suores, mas o quadro de linfadenopatia difusa, hepatoesplenomegalia e pancitopenia em paciente imunossuprimido de longo prazo sugere fortemente malignidade pós-transplante."
+      },
+      {
+        "letra": "D",
+        "texto": "vírus de Epstein-Barr.",
+        "correta": true,
+        "explicacao": "Paciente transplantado renal em uso de imunossupressão crônica que desenvolve febre prolongada, suores noturnos, linfadenopatia generalizada, hepatoesplenomegalia e pancitopenia tem como principal hipótese a Doença Linfoproliferativa Pós-Transplante (DLPT / PTLD), fortemente associada à infecção/reativação pelo Vírus Epstein-Barr (EBV)."
+      }
+    ],
+    "id": "q_1796501239320_69"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Cistos renais são muito comuns na prática clínica. Um cisto com múltiplos septos finos e espessamento discreto dos septos com calcificações e sem captação de contraste deve ser classificado como Bosniak:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "II",
+        "correta": false,
+        "explicacao": "Bosniak II são cistos minimamente complexos (poucos septos finos, calcificação fina)."
+      },
+      {
+        "letra": "B",
+        "texto": "IIF",
+        "correta": true,
+        "explicacao": "A categoria IIF (follow-up) de Bosniak inclui cistos com múltiplos septos finos, espessamento discreto e suave dos septos ou da parede, e calcificações que podem ser espessas ou nodulares, mas SEM captação de contraste mensurável. Exigem acompanhamento radiológico."
+      },
+      {
+        "letra": "C",
+        "texto": "III",
+        "correta": false,
+        "explicacao": "Bosniak III apresenta septos espessos e irregulares com captação de contraste."
+      },
+      {
+        "letra": "D",
+        "texto": "IV",
+        "correta": false,
+        "explicacao": "Bosniak IV possui componente de partes moles nitidamente maligno."
+      }
+    ],
+    "id": "q_1796501239320_70"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Qual tipo de cálculo renal ocorre com mais frequência em pacientes submetidos a gastroplastia em Y de Roux?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cistina.",
+        "correta": false,
+        "explicacao": "Cistina é genética."
+      },
+      {
+        "letra": "B",
+        "texto": "Estruvita.",
+        "correta": false,
+        "explicacao": "Estruvita está associada a infecção."
+      },
+      {
+        "letra": "C",
+        "texto": "Ácido úrico.",
+        "correta": false,
+        "explicacao": "Ácido úrico ocorre em diarreia crônica por perda de bicarbonato e urina ácida, mas o principal cálculo da cirurgia bariátrica é o de oxalato."
+      },
+      {
+        "letra": "D",
+        "texto": "Fosfato de cálcio.",
+        "correta": false,
+        "explicacao": "Menos frequente que o oxalato."
+      },
+      {
+        "letra": "E",
+        "texto": "Oxalato de cálcio.",
+        "correta": true,
+        "explicacao": "A cirurgia bariátrica (gastroplastia em Y de Roux) causa hiperoxalúria entérica por má absorção de gorduras (a gordura se liga ao cálcio no lúmen intestinal, deixando o oxalato livre para ser absorvido em excesso), resultando na formação frequente de cálculos de oxalato de cálcio."
+      }
+    ],
+    "id": "q_1796501239320_71"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 61 anos de idade, no ambulatório de clínica médica por hipertensão e dislipidemia, refere, durante a consulta, que está acordando pelo menos cinco vezes para urinar durante a noite. Além disso, tem urinado pouco cada vez que vai ao banheiro, necessitando urinar várias vezes durante o dia. Muitas vezes não consegue chegar ao banheiro a tempo, pois diz que “quando a vontade vem, é muito forte”. Os sintomas urinários desse paciente, na ordem em que aparecem no texto, são",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "estrangúria, polaciúria e tenesmo vesical.",
+        "correta": false,
+        "explicacao": "Estrangúria é micção dolorosa e lenta."
+      },
+      {
+        "letra": "B",
+        "texto": "nictúria, poliúria e urgência urinária.",
+        "correta": false,
+        "explicacao": "O segundo sintoma descrito é urinar pouco a cada vez com aumento da frequência diurna (polaciúria, e não poliúria)."
+      },
+      {
+        "letra": "C",
+        "texto": "estrangúria, oligúria e urgência urinária.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "nictúria, polaciúria e urgência urinária.",
+        "correta": true,
+        "explicacao": "Analisando a ordem dos sintomas no texto: 1) \"acordando cinco vezes à noite para urinar\" = **nictúria**; 2) \"urinado pouco cada vez... necessitando urinar várias vezes durante o dia\" = **polaciúria**; 3) \"não consegue chegar ao banheiro a tempo... quando a vontade vem, é muito forte\" = **urgência urinária**."
+      }
+    ],
+    "id": "q_1796501239320_72"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "QUESTÃO 8 _ O significado de um exame de microalbuminúria positivo (> 30 ug/min) em um paciente diabético, com mais de 10 anos de diagnóstico, indica",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "infecção urinária e necessidade de antibióticos.",
+        "correta": false,
+        "explicacao": "Microalbuminúria não é sinônimo de infecção."
+      },
+      {
+        "letra": "B",
+        "texto": "um achado esperado e não tem significado prognóstico.",
+        "correta": false,
+        "explicacao": "Tem enorme significado prognóstico renal e cardiovascular."
+      },
+      {
+        "letra": "C",
+        "texto": "nefropatia diabética incipiente e necessidade de acompanhamento da função renal e uso de droga inibidora da angiotensina.",
+        "correta": true,
+        "explicacao": "A microalbuminúria persistente (entre 30 e 300 mg/24h ou 20-200 mcg/min) em pacientes diabéticos indica nefropatia diabética incipiente (estágio glomerular inicial), exigindo rigor no controle pressórico, glicêmico e introdução de inibidores da ECA ou BRA."
+      },
+      {
+        "letra": "D",
+        "texto": "necessidade de iniciar insulinoterapia.",
+        "correta": false,
+        "explicacao": "O tratamento depende do controle glicêmico global, não sendo indicação isolada automática."
+      },
+      {
+        "letra": "E",
+        "texto": "que esse paciente necessitará de diálise nos próximos dois anos.",
+        "correta": false,
+        "explicacao": "A microalbuminúria é estágio precoce e reversível/controlável, não significando diálise iminente."
+      }
+    ],
+    "id": "q_1796501239320_73"
+  },
+  {
+    "tema": "Nefro Afecções Urológicas Benignas (R3)",
+    "enunciado": "Homem de 20 anos chega à emergência com forte dor lombar em flanco direito, que não alivia com mudanças de postura, associada com alteração da cor da urina. O exame de imagem mostra calcificação de 4mm na pequena pelve à direita, e o ultrassom abdominal mostra cálculo na porção terminal do ureter direito com dilatação leve a moderada do sistema coletor. Foi iniciada hidratação e analgesia com AINEs. A respeito desse caso clínico, é INCORRETO afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a composição mais provável do cálculo descrito acima é de oxalato de cálcio",
+        "correta": false,
+        "explicacao": "Afirmação correta (oxalate de cálcio é o tipo mais comum)."
+      },
+      {
+        "letra": "B",
+        "texto": "a maioria dos cálculos com menos de 5mm é eliminada espontaneamente",
+        "correta": false,
+        "explicacao": "Afirmação correta (cálculos < 5 mm têm alta taxa de eliminação espontânea)."
+      },
+      {
+        "letra": "C",
+        "texto": "cálculo renal, infecção urinária e pH urinário de 7,0 indicam cistinúria",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA (gabarito). pH urinário de 7,0 (alcalino) e infecção urinária associada a cálculos radiopacos sugerem cálculos de estruvita (fosfato amônia-magnésio), e não cistinúria (cistina precipita em urina ácida)."
+      },
+      {
+        "letra": "D",
+        "texto": "cálculo de ácido úrico costuma ser radiotransparente e ter pH ácido",
+        "correta": false,
+        "explicacao": "Afirmação correta."
+      }
+    ],
+    "id": "q_1796501239320_74"
+  }
+]
