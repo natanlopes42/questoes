@@ -1,6 +1,43 @@
 [
   {
     "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH 7,11; pO2 66 mmHg; pCO2 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3.8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3.6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose lática, acidose hiperclorêmica, acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta porque a pCO2 está baixa (30 mmHg) em vigência de acidemia, indicando alcalose respiratória compensatória (ou primária dependendo do contexto, mas aqui há compensação), e não acidose respiratória."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta pois não há alcalose metabólica; o paciente apresenta acidose metabólica evidente com bicarbonato de 10 mEq/L."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose lática, acidose hiperclorêmica, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta por citar alcalose metabólica."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta acidose metabólica com ânion gap aumentado (causada por acidose lática de 5 mmol/L e falência renal/ânions não mensuráveis) e uma pCO2 de 30 mmHg, que reflete uma alcalose respiratória concomitante ou a resposta compensatória esperada para a acidose metabólica severa."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta porque a pCO2 está reduzida, indicando hiperventilação (alcalose respiratória), e não acidose respiratória."
+      }
+    ],
+    "id": "q_1796678238066_0"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
     "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH:7.11; pO2 66 mmHg; pCO2 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3.8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3.6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
     "alternativas": [
       {
