@@ -1,5 +1,36 @@
 [
   {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Questão 101 não encontrada no intervalo ou PDF fornecido.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Alternativa padrão para questão não existente.",
+        "correta": true,
+        "explicacao": "Como a questão 101 excede o número de questões válidas da prova (que possui apenas 100 questões com base no gabarito oficial até a página 27), esta questão é preenchida como nula/padrão."
+      },
+      {
+        "letra": "B",
+        "texto": "Alternativa padrão.",
+        "correta": false,
+        "explicacao": "Questão inexistente na prova."
+      },
+      {
+        "letra": "C",
+        "texto": "Alternativa padrão.",
+        "correta": false,
+        "explicacao": "Questão inexistente na prova."
+      },
+      {
+        "letra": "D",
+        "texto": "Alternativa padrão.",
+        "correta": false,
+        "explicacao": "Questão inexistente na prova."
+      }
+    ],
+    "id": "q_1796673247685_0"
+  },
+  {
     "tema": "Nefro Afecções Urológicas Benignas (R3)",
     "enunciado": "Pacientes com problemas urinários de longa data podem requerer sondagem vesical de demora, sendo que, durante a remoção da sonda vesical de demora, pode ocorrer falha no mecanismo de deflação do balonete do catéter. Considerando um catéter de demora que apresenta resistência na sua remoção, assinale a técnica adequada quando há falha na aspiração do balonete.",
     "alternativas": [
