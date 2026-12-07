@@ -7,6 +7,43 @@
         "letra": "A",
         "texto": "A",
         "correta": false,
+        "explicacao": "Incorreta. Os valores de potássio e pH não correspondem ao perfil esperado de acidose metabólica hipercalêmica."
+      },
+      {
+        "letra": "B",
+        "texto": "B",
+        "correta": false,
+        "explicacao": "Incorreta. Embora o potássio esteja elevado, o pH está alcalino, o que não condiz com a acidose metabólica hipercalêmica."
+      },
+      {
+        "letra": "C",
+        "texto": "C",
+        "correta": false,
+        "explicacao": "Incorreta. Apresenta hipocalemia e alcalose, perfil oposto ao induzido pela espironolactona."
+      },
+      {
+        "letra": "D",
+        "texto": "D",
+        "correta": true,
+        "explicacao": "Correta. A espironolactona é um diurético polpador de potássio que antagoniza a aldosterona, podendo causar hipercalemia (K = 5,6 mEq/L) e acidose metabólica hiperclorêmica (pH = 7,30)."
+      },
+      {
+        "letra": "E",
+        "texto": "E",
+        "correta": false,
+        "explicacao": "Incorreta. Apresenta hipocalemia associada, o que contradiz o efeito poupador de potássio da espironolactona."
+      }
+    ],
+    "id": "q_1796673892651_0"
+  },
+  {
+    "tema": "Nefro DHE 1",
+    "enunciado": "Mulher de 35 anos apresenta síndrome dos ovários policísticos, caracterizada por infertilidade e hirsutismo. Passa a usar 250 mg/dia de espironolactona. Se como efeito adverso surgirem distúrbios eletrolíticos e ácido-básicos, dos abaixo, os mais prováveis serão:?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A",
+        "correta": false,
         "explicacao": "Incorreto. A tabela da alternativa A não corresponde aos distúrbios da espironolactona."
       },
       {
