@@ -7,6 +7,25 @@
         "letra": "A",
         "texto": "CERTO.",
         "correta": false,
+        "explicacao": "O enunciado descreve um quadro claro de hiponatremia (sódio de 120 mEq/L), e não de hipernatremia."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hiponatremia (120 mEq/L) decorrente do uso de diuréticos tiazídicos, e não hipernatremia. Portanto, a afirmação está incorreta."
+      }
+    ],
+    "id": "q_1796675005552_0"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "Uma paciente de 52 anos de idade, que faz uso de diuréticos tiazídicos para fins estéticos por conta própria, vem se queixando de adinamia, câimbras, hipotermia, náuseas e mal-estar. Durante os exames, descobre-se sódio sérico = 120 mEq/L (VR 135 = 145 mEq) e osmolalidade > 200 mOsm/kg. Considerando esse caso clínico e os conhecimentos médicos correlatos, julgue os itens a seguir. Esse pode ser um exemplo de hiperglicemia, com hipernatremia cursando com aumento da osmolalidade sérica.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO.",
+        "correta": false,
         "explicacao": "O enunciado descreve um quadro de hiponatremia (sódio sérico de 120 mEq/L), e não de hipernatremia. Além disso, a osmolalidade plasmática é baixa (< 275-295 mOsm/kg) na hiponatremia hipotônica, portanto a afirmação de que se trata de hipernatremia cursando com aumento da osmolalidade sérica é falsa."
       },
       {
