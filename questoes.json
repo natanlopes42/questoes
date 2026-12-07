@@ -1,36 +1,5 @@
 [
   {
-    "tema": "Nefro dç tubuloinstersticiais",
-    "enunciado": "Qual é o exame mais indicado para avaliação de necrose de papila renal em paciente com anemia falciforme?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "Cintilografia renal estática (DMSA).",
-        "correta": false,
-        "explicacao": "A cintilografia com DMSA é utilizada para avaliar cicatrizes corticais e funcionalidade renal cortical, não sendo o exame de escolha para necrose de papila."
-      },
-      {
-        "letra": "B",
-        "texto": "Ultrassom de rins e vias urinárias.",
-        "correta": false,
-        "explicacao": "O ultrassom pode mostrar algumas alterações renais, mas tem baixa sensibilidade para o diagnóstico precoce e detalhado de necrose de papila."
-      },
-      {
-        "letra": "C",
-        "texto": "Cintilografia Renal Dinâmica (DTPA).",
-        "correta": false,
-        "explicacao": "A cintilografia com DTPA avalia a filtração glomerular e a excreção, sendo inadequada para a visualização de arquitetura papilar."
-      },
-      {
-        "letra": "D",
-        "texto": "Urografia excretora.",
-        "correta": true,
-        "explicacao": "A urografia excretora (ou tomografia computadorizada com contraste) é o método clássico de imagem para demonstrar os achados anatômicos da necrose de papila renal, como o 'sinal do anel' ou cavidades calicinais irregulares, embora a tomografia seja amplamente usada hoje. Tradicionalmente em exames de múltipla escolha, a urografia excretora é a resposta padrão para o estudo do sistema coletor e papilas."
-      }
-    ],
-    "id": "q_1796673312348_0"
-  },
-  {
     "tema": "Nefro Afecções Urológicas Benignas (R3)",
     "enunciado": "Pacientes com problemas urinários de longa data podem requerer sondagem vesical de demora, sendo que, durante a remoção da sonda vesical de demora, pode ocorrer falha no mecanismo de deflação do balonete do catéter. Considerando um catéter de demora que apresenta resistência na sua remoção, assinale a técnica adequada quando há falha na aspiração do balonete.",
     "alternativas": [
