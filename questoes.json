@@ -7,6 +7,111 @@
         "letra": "A",
         "texto": "A",
         "correta": false,
+        "explicacao": "Incorreto. A tabela da alternativa A não corresponde aos distúrbios da espironolactona."
+      },
+      {
+        "letra": "B",
+        "texto": "B",
+        "correta": false,
+        "explicacao": "Incorreto. A espironolactona causa hipercalemia e acidose metabólica, não alcalose."
+      },
+      {
+        "letra": "C",
+        "texto": "C",
+        "correta": false,
+        "explicacao": "Incorreto. A espironolactona causa retenção de potássio (hipercalemia), e não hipocalemia."
+      },
+      {
+        "letra": "D",
+        "texto": "D",
+        "correta": true,
+        "explicacao": "Correto. A espironolactona é um diurético polpador de potássio, podendo causar hipercalemia (K = 5,6 mEq/L) e acidose metabólica (pH = 7,30 devido ao antagonismo da aldosterona nos túbulos coletores)."
+      },
+      {
+        "letra": "E",
+        "texto": "E",
+        "correta": false,
+        "explicacao": "Incorreto. O potássio estaria baixo nesta alternativa, o que contradiz o efeito da espironolactona."
+      }
+    ],
+    "id": "q_1796673876759_0"
+  },
+  {
+    "tema": "Nefro DHE 1",
+    "enunciado": "Homem, 63a, internado há 3 dias para tratamento de pneumonia comunitária. Antecedentes pessoais: hipertensão arterial e insuficiência cardíaca com fração de ejeção reduzida secundária a miocardiopatia isquêmica. Na entrada apresentava K= 5,2 mEq/L. Exames de hoje evidenciam K= 6,2 mEq/L. QUAIS MEDICAMENTOS QUE CONSTAM NA PRESCRIÇÃO ESTÃO ASSOCIADOS À HIPERCALEMIA?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "AAS, levofloxacino e espironolactona.",
+        "correta": false,
+        "explicacao": "Incorreto. AAS e levofloxacino não são causas clássicas de hipercalemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Espironolactona, heparina e enalapril.",
+        "correta": true,
+        "explicacao": "Correto. A espironolactona (poupador de potássio), a heparina (inibe a produção de aldosterona) e o enalapril (IECA que reduz a aldosterona) estão fortemente associados à hipercalemia."
+      },
+      {
+        "letra": "C",
+        "texto": "AAS, espironolactona e enalapril.",
+        "correta": false,
+        "explicacao": "Incorreto. O AAS não está relacionado à hipercalemia."
+      },
+      {
+        "letra": "D",
+        "texto": "Levofloxacino, enalapril e heparina.",
+        "correta": false,
+        "explicacao": "Incorreto. O levofloxacino não causa hipercalemia."
+      }
+    ],
+    "id": "q_1796673876759_1"
+  },
+  {
+    "tema": "Nefro DHE 1",
+    "enunciado": "Em pacientes com doença renal detectou-se potássio sérico variando de 6,5 a 7,5 mEq/L. Dos abaixo, o medicamento com MENOR probabilidade de ser prescrito para tratamento desse distúrbio é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Gluconato de cálcio.",
+        "correta": false,
+        "explicacao": "Incorreto. Utilizado para estabilização de membrana miocárdica na hipercalemia grave."
+      },
+      {
+        "letra": "B",
+        "texto": "Sulfato de magnésio.",
+        "correta": true,
+        "explicacao": "Correto. O sulfato de magnésio não faz parte do tratamento de emergência da hipercalemia."
+      },
+      {
+        "letra": "C",
+        "texto": "Bicarbonato de sódio.",
+        "correta": false,
+        "explicacao": "Incorreto. Utilizado para redistribuição de potássio para o meio intracelular."
+      },
+      {
+        "letra": "D",
+        "texto": "Insulina regular.",
+        "correta": false,
+        "explicacao": "Incorreto. Utilizado juntamente com glicose para promover o shift intracelular de potássio."
+      },
+      {
+        "letra": "E",
+        "texto": "Fenoterol.",
+        "correta": false,
+        "explicacao": "Incorreto. Agonista beta-2 inalatório que promove a entrada de potássio nas células."
+      }
+    ],
+    "id": "q_1796673876759_2"
+  },
+  {
+    "tema": "Nefro DHE 1",
+    "enunciado": "Mulher de 35 anos apresenta síndrome dos ovários policísticos, caracterizada por infertilidade e hirsutismo. Passa a usar 250 mg/dia de espironolactona. Se como efeito adverso surgirem distúrbios eletrolíticos e ácido-básicos, dos abaixo, os mais prováveis serão:?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A",
+        "correta": false,
         "explicacao": "Incorreta. Os valores apresentados nesta alternativa não condizem com o perfil de hipercalemia e acidose metabólica causado pelo uso de espironolactona."
       },
       {
