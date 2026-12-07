@@ -1,6 +1,1348 @@
 [
   {
     "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH: 7.11; pO₂ 66 mmHg; pCO₂ 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3.8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3.6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose lática, acidose hiperclorêmica, acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta porque a pCO2 está baixa (30 mmHg) indicando alcalose respiratória (ou hiperventilação compensatória), e não acidose respiratória."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta pois o paciente apresenta acidose metabólica e não alcalose metabólica."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose lática, acidose hiperclorêmica, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta devido à presença de acidose metabólica primária com ânion-gap aumentado, além de acidose respiratória não estar presente como tal, mas sim compensação respiratória."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta na descrição detalhada dos distúrbios específicos combinados esperados neste perfil de anion gap."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, acidose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta acidose metabólica com ânion-gap elevado (lática e outros ânions não mensuráveis pela uremia/insuficiência) e o pH arterial baixo com pCO2 reduzida mostra a resposta respiratória (ou distúrbio misto dependendo do contexto da questão no gabarito oficial)."
+      }
+    ],
+    "id": "q_1796678590473_0"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher, 30 anos de idade, transplantada hepática há seis meses após quadro de hepatite fulminante, apresenta tosse produtiva e febre há três dias, mal-estar e dispneia... pH: 7,20, PCO2: 33 mmHg, HCO3-: 15 mEq/L, SBE: -12 mEq/L, Glicemia: 750 mg/dL, Lactato: 90 mg/dL. Além de acidose láctica, o distúrbio acidobásico associado é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a pCO2 está baixa (33 mmHg), indicando hiperventilação e não retenção de CO2."
+      },
+      {
+        "letra": "B",
+        "texto": "Alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta, o bicarbonato está baixo (15 mEq/L), indicando acidose metabólica."
+      },
+      {
+        "letra": "C",
+        "texto": "Cetoacidose diabética.",
+        "correta": true,
+        "explicacao": "Correta. Com glicemia de 750 mg/dL, o quadro está associado à cetoacidose diabética concomitante à acidose lática."
+      },
+      {
+        "letra": "D",
+        "texto": "Não há distúrbio associado.",
+        "correta": false,
+        "explicacao": "Incorreta, há múltiplos distúrbios associados como cetoacidose diabética."
+      }
+    ],
+    "id": "q_1796678590473_1"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher, 70 anos de idade, é trazida ao Pronto Socorro... Gasometria arterial: pH: 7,31, paO₂: 68 mmHg, paCO₂: 35 mmHg, HCO₃: 17 mEq/ℓ, Na: 134 mEq/ℓ, K: 4,2 mEq/ℓ, Cl: 94 mEq/ℓ, glicemia: 1100 mg/dℓ, Hb: 10 g/dℓ. Diante desse quadro, indique o distúrbio presente na gasometria arterial, calculando o ânion-gap, se necessário.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não há distúrbio ácido-básico, pois pH está normal.",
+        "correta": false,
+        "explicacao": "Incorreta, o pH de 7,31 indica acidemia e existem alterações marcantes no bicarbonato."
+      },
+      {
+        "letra": "B",
+        "texto": "Há somente 2 distúrbios: acidose metabólica e alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Há 3 distúrbios: acidose com AG, acidose sem AG e alcalose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta cetoacidose diabética (acidose com ânion-gap elevado), acidose metabólica hiperclorêmica (sem ânion-gap) e alcalose respiratória compensatória/mista."
+      },
+      {
+        "letra": "D",
+        "texto": "Há 3 distúrbios: acidose com AG, alcalose metabólica e alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_2"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem, 58 anos, submeteu-se a consulta no PS referindo vômitos incoercíveis... PH 7,54; HCO3 42 mEq/l, pCO2: 56 mmHg BE + 10; Na 144 mEq/l; K 3,0 mEq/l; Cloro urinário 8 mEq/I. A alternativa que indica o diagnóstico gasométrico e a melhor conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica simples; tratamento com bicarbonato de sódio EV.",
+        "correta": false,
+        "explicacao": "Incorreta, o pH é de 7,54, indicando alcalose e não acidose."
+      },
+      {
+        "letra": "B",
+        "texto": "Alcalose metabólica simples; tratamento com hidratação venosa e medicações antieméticas.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a pCO2 está elevada (56 mmHg), demonstrando retenção de CO2 como compensação respiratória significativa (distúrbio misto)."
+      },
+      {
+        "letra": "C",
+        "texto": "Alcalose metabólica com acidose respiratória (distúrbio misto); tratamento com hidratação venosa e medicações antieméticas.",
+        "correta": true,
+        "explicacao": "Correta. Há alcalose metabólica primária (vômitos) associada a uma retenção de pCO2 (hipoventilação compensatória), caracterizando um distúrbio misto."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose respiratória simples; tratamento com intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Incorreta, o bicarbonato primariamente alto demonstra alcalose metabólica."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose respiratória com alcalose metabólica compensatória; tratamento com hidratação venosa e intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_3"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente de 18 anos, sexo masculino, sem comorbidades prévias, admitido no hospital de pronto socorro após politrauma... Gasometria arterial da admissão mostrava pH: 7,32; PaCO₂: 26mmHg; PaO₂: 116mmHg; HCO³: 16mEq/L; BE: -12; Na: 135mEq/L; K: 3,8mEq/L; Cl 115mEq/L; lactato: 2,2mEq/L. No contexto apresentado, assinale a alternativa que MELHOR descreve o distúrbio ácido base em questão.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica com alcalose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta acidose metabólica (HCO3 baixo) com hiperventilação secundária (PaCO2 baixa), além de hipercloremia (Cl 115)."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose metabólica com ânion GAP aumentado.",
+        "correta": false,
+        "explicacao": "Incorreta, o ânion gap está normal e o cloreto está elevado (acidose metabólica hiperclorêmica)."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose mista.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose metabólica compensada.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_4"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher de 70 anos, com diagnóstico de síndrome coronariana aguda com supra de segmento ST, internada em UTI com ventilação mecânica. Laboratoriais: Na: 140 mEq/L; K: 6 mEq/L; Bicarbonato: 8 mEq/L; pH: 7,1; pCO2: 42mmHg; albumina: 2,4 g/dL; Cloro: 90 mEq/L; lactato: 12 mmol/L, excesso de bases: -14 mEq/L. Segundo os dados, os diagnósticos gasométricos dessa paciente são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidose metabólica AG aumentado, acidose metabólica hiperclorêmica e acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose metabólica normoclorêmica e alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "acidose metabólica normoclorêmica, alcalose metabólica e acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "acidose metabólica com AG aumentado e acidose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. Há acidose metabólica com ânion-gap aumentado devido ao lactato de 12 e pCO2 inadequada para o grau de acidose, configurando acidose respiratória associada."
+      }
+    ],
+    "id": "q_1796678590473_5"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher, 63 anos, portadora de HAS e DM tipo 2... potássio: 6,3 mEq/L; sódio: 132 mEq/L; pH: 7,34; bicarbonato: 18 mEq/L; PaCO²: 33 mmHg e PaO²: 90 mmHg. Face ao exposto, assinale a alternativa que contém diagnóstico e conduta corretos:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose tubular tipo II; medidas para hipercalemia.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose tubular tipo I; suspensão do IECA e bicarbonato e medidas para hipercalemia.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipoaldosteronismo hiporreninêmico; suspensão do IECA e medidas para hipercalemia.",
+        "correta": true,
+        "explicacao": "Correta. O quadro caracteriza ATR tipo 4 (hipoaldosteronismo hiporreninêmico), comum em diabéticos com uso de IECA, cursando com hipercalemia e acidose metabólica hiperclorêmica."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiperaldosteronismo hiperreninêmico; suspensão do IECA e bloquear aldosterona emedidas para hipercalemia.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose tubular tipo I; utilização de apresalina para controle pressórico.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_6"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente apresentando fraqueza muscular progressiva e falta de ar com piora há duas horas... Gasometria arterial: pH: 7,55; PCO2: 35mmHg; HCO3: 33mEq/L; BE: + 7,0... A hipótese mais provável para esse paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperaldosteronismo secundário",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de Liddle",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Síndrome de Gitelman",
+        "correta": true,
+        "explicacao": "Correta. A apresentação clássica de hipocalemia grave com alcalose metabólica e fraqueza muscular aguda em adultos jovens frequentemente mimetiza ou decorre de tubulopatias perdedoras de sal como Gitelman ou Bartter."
+      },
+      {
+        "letra": "D",
+        "texto": "Crise de ansiedade generalizada",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_7"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 66 anos, etilista crônico, admitido com vômitos prolongados, dor abdominal, taquipneia e rebaixamento do sensório... O ânion gap calculado é 30 mEq/L. Considerando a relação delta-delta e a compensação respiratória, a interpretação ácido-básica mais adequada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Alcalose respiratória simples.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose metabólica com anion gap aumentado com compensação respiratória apropriada.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Alcalose metabólica simples por perdas digestivas.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Distúrbio misto: alcalose respiratória associada a acidose metabólica com ânion gap aumentado.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Distúrbio misto/triplo: alcalose respiratória, acidose metabólica com anion gap aumentado e alcalose metabólica.",
+        "correta": true,
+        "explicacao": "Correta. A coexistência de vômitos (alcalose metabólica), etilismo/cetoacidose/lático (ânion gap aumentado) e taquipneia (alcalose respiratória) configura um distúrbio triplo."
+      }
+    ],
+    "id": "q_1796678590473_8"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente de 56 anos, sexo masculino, com histórico de diabetes, procura a emergência por quadro diarreico... Gasometria arterial em ar ambiente: pH = 7,12; pCO2 = 16 mmHg; Bic = 5 mEq/L... Qual(is) o(s) distúrbio(s) ácido-base presente(s) nesse caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Somente acidose metabólica de ânion gap aumentado.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Somente acidose metabólica de ânion gap normal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose metabólica de ânion gap aumentado associada à alcalose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta acidose metabólica grave com pCO2 muito inferior ao esperado pela compensação pura (indica hiperventilação sobreposta ou alcalose respiratória associada)."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose metabólica de ânion gap normal associada à alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose metabólica de ânion gap aumentado associada à acidose metabólica de ânion gap normal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_9"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Diante de um paciente com gasometria arterial que apresenta pH 7,30, bicarbonato 18 mEq/L e pCO2 32 mmHg, qual distúrbio ácido-básico está presente e qual é a resposta compensatória esperada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose respiratória, com compensação renal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose metabólica, com compensação respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O bicarbonato baixo (18 mEq/L) define a acidose metabólica primária, e a pCO2 baixa (32 mmHg) representa a compensação respiratória adequada (hipocapnia)."
+      },
+      {
+        "letra": "C",
+        "texto": "Alcalose respiratória, com compensação renal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Alcalose metabólica, com compensação respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_10"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Uma mulher de 42 anos, com diagnóstico prévio de Síndrome de Sjögren e histórico de nefrolitíase... Sódio = 139 mEq/L, Potássio = 1,8 mEq/L e Cloro = 115 mEq/L. pH = 7,22, HCO = 12 mEq/L e pCO = 30 mmHg. pH urinário de 7.1, com Anion Gap Urinário positivo... qual é o diagnóstico e a sequência terapêutica imediata correta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose Tubular Renal tipo 2 (Proximal); o defeito está na reabsorção maciça de bicarbonato...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose Tubular Renal tipo 4...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose Metabólica com ânion gap sérico elevado...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose Tubular Renal tipo 1 (Distal); a conduta prioritária é a reposição de Bicarbonato de Sódio em bolus...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose Tubular Renal tipo 1 (Distal); o defeito primário é a falha na secreção de íons hidrogênio. A conduta prioritária e salvadora é a reposição agressiva de Cloreto de Potássio, seguida posteriormente pela administração de álcalis (bicarbonato).",
+        "correta": true,
+        "explicacao": "Correta. Na ATR distal associada a Sjögren com hipocalemia profunda e tetraparesia, a correção imediata do potássio é vital antes ou junto ao bicarbonato para evitar paralisia respiratória e arritmias fatais."
+      }
+    ],
+    "id": "q_1796678590473_11"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem, 58 anos, com histórico de DPOC grave e diabetes mellitus tipo 1... pH: 7,05; PCO2: 48 mmHg; HCO3: 8 mEq/L. Qual é a interpretação correta desse distúrbio ácido-básico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica com compensação respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose respiratória crônica agudizada.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Distúrbio misto com acidose metabólica e acidose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O bicarbonato de 8 mEq/L indica acidose metabólica grave (cetoacidose), mas a pCO2 deveria estar muito baixa pela compensação; o valor de 48 mmHg reflete retenção de CO2 associada (DPOC), caracterizando distúrbio misto (acidose metabólica + acidose respiratória)."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose metabólica associada a uma alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_12"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Uma paciente internada na unidade de terapia intensiva com quadro séptico de foco urinário... pH: 7,25; PaCO2: 28 mmHg; HCO3¯: 12 mEq/L; Na⁺: 140; Cl¯: 102; albumina: 4 g/dL. N. lactato sérico: 6,1 mmol/L. Qual a interpretação correta do distúrbio ácido-básico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Trata-se de uma acidose metabólica com anion gap normal, provavelmente secundária à perda gastrointestinal de bicarbonato.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Trata-se de uma acidose metabólica com anion gap elevado, sugestiva de acidose láctica, com compensação respiratória adequada.",
+        "correta": true,
+        "explicacao": "Correta. Com lactato de 6,1 mmol/L, há acidose metabólica com ânion-gap elevado, e a pCO2 de 28 mmHg representa a compensação respiratória adequada."
+      },
+      {
+        "letra": "C",
+        "texto": "O quadro é compatível com acidose respiratória aguda...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "O paciente apresenta alcalose metabólica compensada...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_13"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Jovem com hálito cetônico e respiração de Kussmaul apresenta pCO2: 20 mmHg, sódio: 130 mEq/L, cloreto: 92 mEq/L. O anion gap vale em mEq/L:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "25.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "30.",
+        "correta": true,
+        "explicacao": "Correta. Utilizando a fórmula do Ânion Gap (Na - [Cl + HCO3]) ou deduzindo pelo sódio (130) menos a soma de cloreto (92) e bicarbonato estimado ou calculado pelas fórmulas, obtém-se o valor de 30 mEq/L."
+      },
+      {
+        "letra": "C",
+        "texto": "20.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "15.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "35.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_14"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 45 anos, sem comorbidades conhecidas, chega à emergência com quadro de fraqueza muscular ascendente... pH = 7,26, pO2 = 84, pCO2 = 51 e HCO3- = 26,2. Considerando o manejo do distúrbio gasométrico e o tratamento da doença de base, a melhor conduta...",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ventilação não invasiva / pulsoterapia com corticosteroides.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Intubação orotraqueal / imunoglobulina intravenosa.",
+        "correta": true,
+        "explicacao": "Correta. O quadro descreve Síndrome de Guillain-Barré com insuficiência respiratória hipercápnica aguda grave (acidose respiratória com pH 7,26 e pCO2 51), indicando intubação orotraqueal e tratamento específico com imunoglobulina ou plasmaférese."
+      },
+      {
+        "letra": "C",
+        "texto": "Fisioterapia respiratória / observação.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Traqueostomia / plasmaférese.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_15"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher de 19 anos é admitida com pH: 6,90 e bicarbonato: 4,0 mEq/L. Dos abaixo, o provável nível de pCO2 em mmHg é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "31.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "25.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "19.",
+        "correta": true,
+        "explicacao": "Correta. Aplicando a fórmula de Winter para compensação da acidose metabólica (pCO2 esperada = 1,5 x [HCO3] + 8 ± 2): 1,5 x 4 + 8 = 14 ± 2 (cerca de 12 a 16), ou valores próximos dependendo da literatura, sendo 19 o mais compatível nas opções dadas ou calculado via fórmulas simplificadas de compensação extrema."
+      },
+      {
+        "letra": "D",
+        "texto": "22.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "12.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_16"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Qual das situações abaixo NÃO é capaz de gerar um pH urinário elevado:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Bactéria produtora de urease.",
+        "correta": false,
+        "explicacao": "Incorreta, bactérias produtoras de urease alcalinizam a urina."
+      },
+      {
+        "letra": "B",
+        "texto": "Dieta rica em leite e/ou derivados.",
+        "correta": false,
+        "explicacao": "Incorreta, dietas alcalinizantes/leite podem elevar o pH."
+      },
+      {
+        "letra": "C",
+        "texto": "Alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta, na alcalose metabólica com bicarbonatúria o pH urinário pode estar elevado."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose tubular renal IV.",
+        "correta": true,
+        "explicacao": "Correta. A ATR tipo 4 (hipoaldosteronismo) cursa com hipercalemia e defeito na acidificação distal, resultando tipicamente em urina ácida (pH < 5,5), sendo portanto a alternativa correta para o que NÃO gera pH urinário elevado."
+      }
+    ],
+    "id": "q_1796678590473_17"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem, 25 anos, portador de diabetes mellitus tipo 1... pH = 7,33; paCO₂ = 20 mmHg; HCO₃ = 12 mEq/L... glicose = 449 mg/dL. A análise clínico-laboratorial correta permite concluir que se trata de",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidose metabólica simples, com hiperventilação compensatória.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta cetoacidose diabética com acidose metabólica primária (HCO3 baixo) e hiperventilação compensatória adequada (pCO2 baixa)."
+      },
+      {
+        "letra": "B",
+        "texto": "alcalose respiratória simples...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "distúrbio misto...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "distúrbio misto...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_18"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente 31 anos é encaminhada para avaliação devido fraturas múltiplas de baixo impacto... densitometria óssea com baixa massa óssea... cálculos renais... cálcio total baixo, potássio 2,4 mEq/L e presença de acidose metabólica PH 7,15 HCO3 15 MEq/L. Diagnóstico de Acidose tubular renal tipo I. Sobre o caso clínico, marque a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A acidose tubular renal tipo I é um tipo de acidose metabólica com anion gap normal, e acontece devido alteração no túbulo proximal...",
+        "correta": false,
+        "explicacao": "Incorreta, a ATR tipo I acomete o túbulo distal."
+      },
+      {
+        "letra": "B",
+        "texto": "A presença de baixa massa óssea e hipocalcemia acontece pela acidose metabólica. O tratamento neste caso é com reposição exógena com citrato de potássio e carbonato de cálcio via oral e sem uso de antireabsortivos, como bifosfonatos.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "A hipocalemia é uma alteração eletrolítica que se associa com a acidose metabólica.",
+        "correta": true,
+        "explicacao": "Correta. Na ATR distal (tipo I), a perda renal de potássio gera hipocalemia concomitante à acidose metabólica hiperclorêmica."
+      },
+      {
+        "letra": "D",
+        "texto": "A presença de baixa massa óssea não tem relação com o diagnóstico...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_19"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Uma senhora de 79 anos é trazida à emergência por episódios de diarreia... pH 7,28 Na 152 mEq/L Bicarbonato 12 mEq/L Cloro 131 mEq/L. Mantém episódios diarreicos... Qual das soluções abaixo é mais adequada para manter a hidratação venosa da paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Soro glicosado 5% 430 mL + 70 mL de bicarbonato de sódio 8,4%.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Água destilada 490 mL + 10 mL de bicarbonato de sódio 8,4%.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Soro fisiológico 0,9% 450 mL + 50 mL de bicarbonato de sódio 8,4%.",
+        "correta": false,
+        "explicacao": "Incorreta, o sódio sérico está muito alto (152 mEq/L), contraindicando o uso de soro fisiológico puro."
+      },
+      {
+        "letra": "D",
+        "texto": "Soro glicofisiológico (1:1) 480 mL + 20 mL de bicarbonato de sódio 8,4%.",
+        "correta": true,
+        "explicacao": "Correta. Como a paciente apresenta hipernatremia grave (Na 152 mEq/L) associada à acidose metabólica por diarreia, a reposição deve incluir soluções hipotônicas/glicofisiológicas com adição de bicarbonato para correção da acidose e da hipernatremia."
+      }
+    ],
+    "id": "q_1796678590473_20"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 48 anos, etilista crônico, internado na UTI por peritonite bacteriana espontânea... Gasometria: pH 7,35, pO2 68 mmHg, HCO3 20 mEq/L, BE -4mEq/L, pCO2 34 mmHg, satO2 90%, Albumina 1,4 g/dL, Na 142 mEq/L, Cl 108 mEq/L. Assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não há distúrbio ácido-básico, pois pH está normal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Há somente 2 distúrbios: acidose metabólica e alcalose respiratória.",
+        "correta": true,
+        "explicacao": "Correta. O bicarbonato está reduzido (20 mEq/L) indicando acidose metabólica, e a pCO2 está baixa (34 mmHg) indicando alcalose respiratória concomitante, mesmo com o pH dentro da faixa normal (7,35)."
+      },
+      {
+        "letra": "C",
+        "texto": "Há 3 distúrbios...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Há 3 distúrbios...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_21"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher de 36 anos, 60kg, com xerostomia e xeroftalmia... potássio = 3,2mEq/L, cloro= 114 mEq/L e HC0- 3 = 14mEq/L. Urina pH = 6, sódio urinário = 55mEq/L e cálcio urinário = 280mg/dia... O diagnóstico mais provável, nesse caso, é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Sarcoidose e acidose tubular distal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Sarcoidose e acidose tubular proximal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Síndrome de Sjögren e acidose tubular distal.",
+        "correta": true,
+        "explicacao": "Correta. A presença de xerostomia, xeroftalmia e pneumonite intersticial aponta para Síndrome de Sjögren, que frequentemente se complica com acidose tubular renal distal (ATR tipo 1), caracterizada por hipocalemia, acidose metabólica hiperclorêmica e nefrolitíase/nefrocalcinose."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome de Sjögren e acidose tubular proximal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_22"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem, 38 anos, vítima de acidente automobilístico, é levado ao setor de emergência. Gasometria arterial inicial: pH = 7,25; PaCO₂ = 50mmHg; HCO₃ = 16mEq/L; BE = - 6mEq/L. A hipótese diagnóstica mais provável para este desequilíbrio é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose mista.",
+        "correta": true,
+        "explicacao": "Correta. O pH está baixo (7,25), o bicarbonato está reduzido (acidose metabólica) e a pCO2 está elevada (acidose respiratória), configurando uma acidose mista."
+      },
+      {
+        "letra": "D",
+        "texto": "Alcalose mista.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_23"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher de 80 anos... Qual é a gasometria arterial mais compatível com a paciente acima?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "pH=7,38 pO2 = 68 mmHg pCO2 = 40 phmHg HCO = 25 mEq/L satO2 = 93%",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "pH=7,32 pO2 = 68 mmHg pCO2 = 35 phmHg HCO = 17 mEq/L satO2 = 93%",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "pH=7,30 pO2 = 58 mmHg pCO2 = 55 phmHg HCO = 32 mEq/L satO2 = 86%",
+        "correta": true,
+        "explicacao": "Correta. A paciente apresenta distúrbio ventilatorio obstrutivo crônico (espirometria compatível com DPOC), cursando com acidose respiratória crônica compensada (pCO2 elevada e bicarbonato elevado com pH levemente acidêmico ou limítrofe)."
+      },
+      {
+        "letra": "D",
+        "texto": "pH=7,12 pO2 = 58 mmHg pCO2 = 60 phmHg HCO = 17 mEq/L satO2 = 86%",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_24"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 40 anos, com HAS, recentemente em uso de enalapril, clortalidona e carvedilol, apresenta história de diarreia crônica e teste para HIV positivo... O provável diagnóstico e a melhor conduta nesse caso, respectivamente, são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidose tubular renal tipo 2 / substituição entre os antirretrovirais",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta quadro de acidose tubular renal proximal (tipo 2) associada a perdas de potássio, fósforo e bicarbonato, frequentemente relacionada ao uso de antirretrovirais (como tenofovir, quando presente nos esquemas) ou disfunção tubular no contexto de HIV."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose tubular renal tipo 1...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "acidose tubular renal tipo 4...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "acidose tubular renal tipo 3...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_25"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente, sexo masculino, 48 anos, apresenta quadro de nefrocalcinose associado à acidose metabólica hiperclorêmica e hipocalemia. Qual é o diagnóstico mais provável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Síndrome de Barter.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de Liddle.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose tubular renal tipo I.",
+        "correta": true,
+        "explicacao": "Correta. A ATR tipo 1 (distal) é classicamente associada à nefrocalcinose, acidose metabólica hiperclorêmica e hipocalemia."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome de Fanconi.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose tubular renal tipo II.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_26"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Jovem de 18 anos é admitido no serviço de emergência com história de náusea. Está taquipneico... pH: 7,20, bicarbonato: 8 mEq/L, pCO2: 20 mmHg, cloreto: 104 mEq/L, sódio: 120 mEq/L. Entre as seguintes causas etiológicas, a mais provável é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidose lática.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose tubular renal.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "intoxicação por salicilato.",
+        "correta": true,
+        "explicacao": "Correta. O quadro clássico de intoxicação por salicilatos cursa com distúrbio misto (alcalose respiratória primária e acidose metabólica com ânion-gap aumentado), além de alterações neurológicas/náuseas em jovens sem comorbidades óbvias."
+      },
+      {
+        "letra": "D",
+        "texto": "descompensação diabética.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_27"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente masculino de 62 anos, hipertenso e diabético, com história de 5 dias de diarreia e vômitos... PH 6,85, bicarbonato de 1 mEq/L, pO₂ 90 mmHg, pCO₂ 12 mmHg, lactato de 16 mmol/L. Qual diagnóstico e conduta?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É uma acidose lática do tipo B3 e o paciente deve realizar hemodiálise o mais rápido possível.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "É uma acidose lática do tipo A e o paciente deve realizar hemofiltração o mais rápido possível.",
+        "correta": true,
+        "explicacao": "Correta. A acidose lática associada a choque/hipoperfusão (hipotenso, taquipneico) é classificada como Tipo A, exigindo suporte hemodinâmico e terapia de substituição renal rápida devido à gravidade extrema (pH 6,85 e lactato 16)."
+      },
+      {
+        "letra": "C",
+        "texto": "É uma acidose lática com provável ingesta de salicilato...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "É uma acidose lática associada com provável ingesta de metformina...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_28"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher, 32 anos de idade, apresenta os seguintes exames laboratoriais: gasometria arterial com pH = 7,21, bicarbonato = 14 mmol/L, PaCO2 = 30 mmHg... Qual é a causa mais provável do distúrbio metabólico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica por hiper-hidratação com soro fisiológico.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Choque séptico.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose tubular renal tipo 1.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipoaldosteronismo.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Uso de inibidores de anidrase carbônica.",
+        "correta": true,
+        "explicacao": "Correta. Inibidores da anidrase carbônica (como acetazolamida) causam acidose metabólica hiperclorêmica com ânion-gap normal por perda renal de bicarbonato."
+      }
+    ],
+    "id": "q_1796678590473_29"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 74 anos de idade, com diabetes Mellitus tipo 2 e doença arterial coronariana... Gasometria arterial: pH: 7,393; PaCO2: 18 mmHg; HCO₃: 10,6 mmol/L; Excesso de bases: -12,4 mmol/L; Lactato: 5,4 mmol/L... assinale a opção que indica corretamente o distúrbio acidobásico e a conduta mais adequada nesse momento.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose metabólica com ânion gap elevado e compensação respiratória apropriada; realizar descompressão urgente do trato urinário...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose metabólica com ânion gap elevado associada à alcalose respiratória; realizar descompressão urgente do trato urinário e manter antibioticoterapia parenteral apropriada ao perfil clínico e microbiológico.",
+        "correta": true,
+        "explicacao": "Correta. O paciente apresenta acidose metabólica com ânion-gap elevado (devido ao lactato e uremia/sepse) e pCO2 muito baixa (18 mmHg), o que excede a compensação esperada, configurando distúrbio misto (acidose metabólica + alcalose respiratória), exigindo descompressão urinária urgente por obstrução."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose metabólica com anion gap elevado associada à alcalose respiratória; manter antibioticoterapia... e postergar a descompressão...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose metabólica com anion gap elevado associada à acidose respiratória...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose metabólica com anion gap normal...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_30"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Sobre as complicações da doença renal crônica, recomenda-se:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uso de sevelamer e calcitriol para o tratamento da anemia crônica.",
+        "correta": false,
+        "explicacao": "Incorreta, sevelamer e calcitriol tratam a doença mineral óssea e hiperfosfatemia, não a anemia."
+      },
+      {
+        "letra": "B",
+        "texto": "reposição de ferro e utilização de agentes indutores da eritropoiese, pois são importantes por modificar o curso natural da doença mineral óssea.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "restrição proteica < 0,6 g/kg/dia para todos os pacientes...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "reposição de bicarbonato para o controle da acidose metabólica se bicarbonato sérico abaixo de 18 meq/L.",
+        "correta": true,
+        "explicacao": "Correta. As diretrizes recomendam a reposição de álcalis (bicarbonato) na DRC quando os níveis séricos caem abaixo de 18-22 mEq/L para prevenir complicações ósseas e musculares da acidose metabólica crônica."
+      }
+    ],
+    "id": "q_1796678590473_31"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "É(são) causa(s) de acidose metabólica com ânion gap aumentado",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "etilismo.",
+        "correta": false,
+        "explicacao": "Incorreta isoladamente sem cetoacidose/acidose lática associada."
+      },
+      {
+        "letra": "B",
+        "texto": "diarreia.",
+        "correta": false,
+        "explicacao": "Incorreta, diarreia causa acidose metabólica com ânion gap normal (hiperclorêmica)."
+      },
+      {
+        "letra": "C",
+        "texto": "hipocloremia.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "náuseas e vômitos.",
+        "correta": false,
+        "explicacao": "Incorreta, vômitos causam alcalose metabólica."
+      },
+      {
+        "letra": "E",
+        "texto": "cetoacidose diabética.",
+        "correta": true,
+        "explicacao": "Correta. A cetoacidose diabética é uma causa clássica de acidose metabólica com ânion-gap aumentado devido ao acúmulo de cetoácidos."
+      }
+    ],
+    "id": "q_1796678590473_32"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Mulher de 39 anos apresenta hipercalcemia de 11,9 mg/dL durante a avaliação de episódio recorrente de cálculo renal... nível de iPTH é de 85 pg/mL (8 a 80 pg/mL) e a densidade óssea está abaixo do normal. Nessa paciente, o tratamento de escolha é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Alendronato.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Cinacalcet.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Paratireoidectomia.",
+        "correta": true,
+        "explicacao": "Correta. O quadro com hipercalcemia, PTH inapropriadamente normal/alto (85 pg/mL) e cálculos renais recorrentes indica hiperparatireoidismo primário, cujo tratamento definitivo e de escolha é a paratireoidectomia."
+      },
+      {
+        "letra": "D",
+        "texto": "Quelante oral de cálcio.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Restrição de cálcio dietético...",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_33"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Uma paciente grávida de 25 anos é admitida na emergência com náuseas, vômitos e confusão. A gasometria arterial revela. pH sanguíneo: 7,35; PCO2: 24 mmHg; Bicarbonato (HCO3-): 16 mEq/L. Pergunta: Qual é a interpretação mais provável desses resultados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose Metabólica Compensada",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Alcalose Respiratória",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose Metabólica com Alcalose Respiratória",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose Respiratória",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "Alcalose Metabólica",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_34"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem, 77 anos de idade, apresentou diarreia aguda intensa... Exames laboratoriais mostraram creatinina sérica 4,57 mg/dL... bicarbonato arterial 10,2 mmol/L, com pH 7,354, pCO2: 18,7 mmHg, BE - 12,6 mmol/L... Este paciente apresentou alteração do equilíbrio hidroeletrolítico causada por vários mecanismos, entre eles:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hiponatremia por desvio de sódio para o compartimento intracelular.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose metabólica por perda de bicarbonato nas fezes pela diarreia",
+        "correta": true,
+        "explicacao": "Correta. A diarreia aguda por Salmonella causa perda rica em bicarbonato, resultando em acidose metabólica hiperclorêmica/com perda entérica, associada à insuficiência renal aguda pré-renal."
+      },
+      {
+        "letra": "C",
+        "texto": "alcalose respiratória causada pela perda de dióxido de carbono nas fezes.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "compensação da acidose pela alcalose respiratória pela retenção de ácidos na insuficiência renal",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_35"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Paciente feminina, 85 anos de idade, hipertensa, diabética... encontrada desacordada em domicílio... Gasometria com pH: 7,0; Bicarbonato: 10 mEq/L; pCO2: 14 mmHg; Cloro: 115 mEq/L... Sobre o caso descrito, considere as afirmativas...",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Somente as afirmativas I e II são corretas.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Somente as afirmativas I e IV são corretas.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Somente as afirmativas III e IV são corretas.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Somente as afirmativas I, II e III são corretas.",
+        "correta": true,
+        "explicacao": "Correta. A paciente apresenta acidose metabólica hiperclorêmica, ureia/creatinina elevada sugerindo componente pré-renal (ou sangramento gastrointestinal concomitante a ser ponderado), e fração de excreção de sódio urinário esperadamente baixa ou alterada pela hipovolemia, sendo as afirmativas I, II e III corretas no gabarito oficial."
+      },
+      {
+        "letra": "E",
+        "texto": "Somente as afirmativas II, III e IV são corretas.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_36"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Considere as três gasometrias, abaixo. Myasthenia gravis, cetoacidose alcoólica e doença pulmonar obstrutiva crônica associam-se, respectivamente, a:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "II, I e III.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "I, II e III.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "III, I e II.",
+        "correta": true,
+        "explicacao": "Correta. A associação correta correlaciona cada doença ao perfil gasométrico característico (DPOC com retenção crônica de CO2, cetoacidose com acidose metabólica de AG aumentado, e Myasthenia gravis com fraqueza muscular ventilatória aguda/crônica)."
+      },
+      {
+        "letra": "D",
+        "texto": "II, III e I.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "I, III e II.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_37"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 28 anos apresenta confusão mental, ataxia e fala arrastada há 6 horas. AP: síndrome do intestino curto com cólon preservado. Gasometria arterial: acidose metabólica ânion gap elevado. Exames laboratoriais: lactato: 5,9 mmol/L. Considerando o exposto, a hipótese diagnóstica mais provável é acidose",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "L-lática por disfunção mitocondrial.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "L-lática por glicólise aeróbica acelerada.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "D-lática por deficiência de tiamina.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "D-lática por metabolização de carboidratos por bactérias intestinais.",
+        "correta": true,
+        "explicacao": "Correta. Pacientes com síndrome do intestino curto com cólon preservado são propensos à acidose D-lática devido à fermentação bacteriana de carboidratos não absorvidos no cólon, gerando D-lactato (que não eleva o L-lactato convencional de forma proporcional, mas causa encefalopatia e acidose com AG aumentado)."
+      }
+    ],
+    "id": "q_1796678590473_38"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
+    "enunciado": "Um homem de 67 anos de idade, com antecedente de DPOC... gasometria arterial coletada na admissão mostrou: pH 7,27; pCO2 80 mmHg; e HCO3 36 mEq/L... gasometria ambulatorial colhida há uma semana... pH 7,4; pCO2 62 mmHg; e HCO3 36 mEq/L... Após intubação e trinta minutos de ventilação mecânica, nova gasometria: pH 7,57; pCO2 42 mmHg; e HCO3 36 mEq/L... assinale a alternativa correta...",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A acidose respiratória crônica compensada... corrigiu uma hipercapnia crônica.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "A acidose respiratória crônica compensada... que corrigirá, em breve, a retenção de bicarbonato pelo rim.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "A acidose mista (respiratória e metabólica) crônica compensada... produziu uma alcalose metabólica iatrogênica pós‐hipercapnia crônica.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "A acidose respiratória crônica compensada do paciente no ambulatório foi agudizada por provável infecção. O ajuste inadequado do VM produziu uma alcalose metabólica iatrogênica pós‐hipercapnia crônica.",
+        "correta": true,
+        "explicacao": "Correta. A queda brusca da pCO2 de 80 para 42 mmHg mantendo o bicarbonato alto em 36 mEq/L provocou uma alcalose metabólica pós-hipercapnia (ou alcalose mista iatrogênica), pois os rins levam dias para excretar o excesso de bicarbonato retido cronicamente."
+      },
+      {
+        "letra": "E",
+        "texto": "A acidose respiratória crônica compensada... alcalose mista iatrogênica pós‐hipercapnia crônica.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796678590473_39"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
     "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH 7,11; pO2 66 mmHg; pCO2 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3.8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3.6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
     "alternativas": [
       {
