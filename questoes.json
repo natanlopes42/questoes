@@ -1,42 +1,5 @@
 [
   {
-    "tema": "Nefro DHE 1",
-    "enunciado": "Mulher de 35 anos apresenta síndrome dos ovários policísticos, caracterizada por infertilidade e hirsutismo. Passa a usar 250 mg/dia de espironolactona. Se como efeito adverso surgirem distúrbios eletrolíticos e ácido-básicos, dos abaixo, os mais prováveis serão:?",
-    "alternativas": [
-      {
-        "letra": "A",
-        "texto": "A",
-        "correta": false,
-        "explicacao": "Incorreta porque os valores de potássio e pH descritos não correspondem ao perfil clássico induzido pela espironolactona."
-      },
-      {
-        "letra": "B",
-        "texto": "B",
-        "correta": false,
-        "explicacao": "Incorreta pois a alteração do potássio e do pH não reflete adequadamente o quadro de hipercalemia e acidose metabólica."
-      },
-      {
-        "letra": "C",
-        "texto": "C",
-        "correta": false,
-        "explicacao": "Incorreta pois a espironolactona causa retenção de potássio (hipercalemia), e não hipocalemia."
-      },
-      {
-        "letra": "D",
-        "texto": "D",
-        "correta": true,
-        "explicacao": "Correta porque a espironolactona é um diurético poupador de potássio que antagoniza a aldosterona, levando à hipercalemia (K = 5,6 mEq/L) e acidose metabólica hiperclorêmica (pH = 7,30)."
-      },
-      {
-        "letra": "E",
-        "texto": "E",
-        "correta": false,
-        "explicacao": "Incorreta pois o potássio estaria diminuído, o que contradiz o efeito farmacológico da espironolactona."
-      }
-    ],
-    "id": "q_1796673685232_0"
-  },
-  {
     "tema": "Nefro dç vascular rim",
     "enunciado": "A vascularização arterial renal apresenta divisões segmentares com territórios de irrigação específicos. Após penetrar no hilo renal, a artéria renal principal divide-se caracteristicamente em dois ramos principais. Identifique esses ramos e suas características:",
     "alternativas": [
