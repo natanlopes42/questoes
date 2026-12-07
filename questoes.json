@@ -1,5 +1,3296 @@
 [
   {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Qual é o exame mais indicado para avaliação de necrose de papila renal em paciente com anemia falciforme?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cintilografia renal estática (DMSA).",
+        "correta": false,
+        "explicacao": "A cintilografia com DMSA é utilizada principalmente para avaliar cicatrizes corticais e função renal relativa, não sendo o exame de escolha para necrose de papila."
+      },
+      {
+        "letra": "B",
+        "texto": "Ultrassom de rins e vias urinárias.",
+        "correta": false,
+        "explicacao": "O ultrassom pode mostrar alterações tardias, mas não é o exame padrão-ouro para o diagnóstico de necrose de papila renal."
+      },
+      {
+        "letra": "C",
+        "texto": "Cintilografia Renal Dinâmica (DTPA).",
+        "correta": false,
+        "explicacao": "A cintilografia com DTPA avalia a filtração glomerular e a excreção, sendo inadequada para identificar a necrose papilar."
+      },
+      {
+        "letra": "D",
+        "texto": "Urografia excretora.",
+        "correta": true,
+        "explicacao": "A urografia excretora (ou tomografia computadorizada com contraste) é o exame clássico de escolha para visualizar a arquitetura dos cálices renais e o descolamento das papilas necróticas."
+      }
+    ],
+    "id": "q_1796673496911_0"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 75 anos é avaliado por exames de função renal alterados. Ele relata que, há cerca de 2 semanas, fez um tratamento com cefalexina para erisipela em membro inferior esquerdo. Houve melhora, mas ele evolui com quadro de mal-estar, febre e erupção cutânea em ambas as pernas. Não há outros antecedentes relevantes. O exame de urina mostra positividade de 1+ para hemácias, proteínas e leucócitos. Exames: ureia sérica: 158 mg/dL; creatinina sérica: 3,62 mg/dL; relação proteína/creatinina na urina: 60 mg/mmol (normal < 30). A biópsia renal mostra: infiltrados intersticiais irregulares, com formação precoce de granuloma, edema intersticial e sinais de tubulite à microscopia óptica. Assinale a alternativa correta com relação ao que constitui a composição predominante do infiltrado celular renal nessa patologia.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Células Gram-negativas.",
+        "correta": false,
+        "explicacao": "Infiltrados renais na nefrite intersticial aguda não são compostos por bactérias Gram-negativas."
+      },
+      {
+        "letra": "B",
+        "texto": "Células Ziehl-Neelsen positivas.",
+        "correta": false,
+        "explicacao": "O quadro não é sugestivo de infecção por micobactérias."
+      },
+      {
+        "letra": "C",
+        "texto": "Neutrófilos.",
+        "correta": false,
+        "explicacao": "Neutrófilos predominam em infecções bacterianas agudas (como pielonefrite), e não na nefrite intersticial alérgica."
+      },
+      {
+        "letra": "D",
+        "texto": "Linócitos e macrófagos.",
+        "correta": true,
+        "explicacao": "A nefrite intersticial aguda induzida por drogas é uma reação de hipersensibilidade mediada por células, caracterizada histologicamente por infiltrado inflamatório de linfócitos e macrófagos no interstício, além de eosinófilos e edema."
+      },
+      {
+        "letra": "E",
+        "texto": "Leucócitos mieloperoxidase positivos.",
+        "correta": false,
+        "explicacao": "Não é o marcador específico predominante para o infiltrado inflamatório descrito."
+      }
+    ],
+    "id": "q_1796673496911_1"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "São causas de nefrite intersticial aguda: I. Penicilina, ciprofloxacina e aciclovir; II. Alendronato, pamidronato e ácido zoledrônico; III. Naproxeno, ibuprufeno e diclofenaco; IV. Diuréticos tiazidicos, furosemida e omeprazol. Quais estão corretas?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Apenas I e IV.",
+        "correta": false,
+        "explicacao": "Incompleto, pois os demais grupos listados também causam nefrite intersticial."
+      },
+      {
+        "letra": "B",
+        "texto": "Apenas II e III.",
+        "correta": false,
+        "explicacao": "Incompleto."
+      },
+      {
+        "letra": "C",
+        "texto": "Apenas I, II e IV.",
+        "correta": false,
+        "explicacao": "Incompleto."
+      },
+      {
+        "letra": "D",
+        "texto": "Apenas I, III e IV.",
+        "correta": false,
+        "explicacao": "Incompleto."
+      },
+      {
+        "letra": "E",
+        "texto": "I, II, III e IV.",
+        "correta": true,
+        "explicacao": "Todas as opções listam medicamentos amplamente conhecidos por causarem nefrite intersticial aguda (antibióticos como penicilinas e ciprofloxacina, antivirais como aciclovir, bifosfonatos como ácido zoledrônico e pamidronato, AINEs, diuréticos e inibidores da bomba de prótons como o omeprazol)."
+      }
+    ],
+    "id": "q_1796673496911_2"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente com perda de função renal e eosinofilia no sangue periférico foi submetido a biópsia renal cujo resultado revelou nefrite intersticial alérgica. A dupla de drogas que mais provavelmente poderiam estar sendo usadas é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "amlodipina e dipiridamol",
+        "correta": false,
+        "explicacao": "Não são drogas clássicas causadoras de nefrite intersticial alérgica."
+      },
+      {
+        "letra": "B",
+        "texto": "omeprazol e alopurinol",
+        "correta": true,
+        "explicacao": "Tanto o omeprazol (inibidor da bomba de prótons) quanto o alopurinol são causas clássicas e muito comuns de nefrite intersticial aguda alérgica, frequentemente acompanhada de eosinofilia."
+      },
+      {
+        "letra": "C",
+        "texto": "doxiciclina e carvedilol",
+        "correta": false,
+        "explicacao": "Associação incorreta para o perfil clássico da questão."
+      },
+      {
+        "letra": "D",
+        "texto": "propafenona e nitrato",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_3"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "As estruturas renais podem ser acometidas por múltiplas doenças, e algumas síndromes genéticas atingem estruturas especificas do rim. Assinale a síndrome que acomete exclusivamente o túbulo renal proximal.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Síndrome de Fanconi-Bickel.",
+        "correta": true,
+        "explicacao": "A síndrome de Fanconi-Bickel envolve disfunção do túbulo proximal (glicosúria, fosfaturia, aminoacidúria, acidose tubular renal proximal)."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de Bartter",
+        "correta": false,
+        "explicacao": "Acomete a alça de Henle."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipomagnesemia primária.",
+        "correta": false,
+        "explicacao": "Acomete predominantemente o túbulo distal/alça."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome de Gitelman.",
+        "correta": false,
+        "explicacao": "Acomete o túbulo contorcido distal."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose tubular renal.",
+        "correta": false,
+        "explicacao": "Existem vários tipos, afetando diferentes porções (proximal ou distal)."
+      }
+    ],
+    "id": "q_1796673496911_4"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente D.N.C, sexo masculino, 60 anos, encaminhado para seu ambulatório de Clínica Médica devido quadro de fraqueza generalizada, lombalgia e edema de membros inferiores. Na consulta, trouxe alguns exames: hemoglobina 8,2 g/dL (VR 13,3 a 16,5 g/dL), leucócitos 6100/mm3 (VR 3650 a 8120/ mm3), plaquetas 156000/mm3 (VR 151000 a 304000/mm3), glicose 132mg/dL (VR 70 a 99 mg/dL), ureia 122 mg/dL (VR 10 a 50 mg/dL), creatinina 2,2 mg/dL (VR 0,7 a 1,3 mg/dL), urina tipo I sem alterações, proteinúria de 2,5g/24h (VR inferior a 0,3 g/24h) e ultrassonografia de rins e vias urinárias com rins de tamanho normal. Diante do caso, qual sua principal hipótese diagnóstica?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefropatia por IgA.",
+        "correta": false,
+        "explicacao": "Apresentaria alterações no sedimento urinário (hematúria micro/macroscópica)."
+      },
+      {
+        "letra": "B",
+        "texto": "Diabetes Mellitus tipo II.",
+        "correta": false,
+        "explicacao": "Não justificaria a anemia desproporcional e lombalgia isolada."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefropatia por cilindros.",
+        "correta": true,
+        "explicacao": "O quadro de anemia grave, insuficiência renal, lombalgia e proteinúria de Bence-Jones (ausente na fita urinária comum, mas detectada em 24h) em idoso sugere Mieloma Múltiplo, cuja principal lesão renal é a nefropatia por cilindros (rim do mieloma)."
+      },
+      {
+        "letra": "D",
+        "texto": "Doença por depósito de cadeia leve.",
+        "correta": false,
+        "explicacao": "A nefropatia por cilindros (cast nephropathy) é a forma mais comum associada ao mieloma múltiplo."
+      }
+    ],
+    "id": "q_1796673496911_5"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Em relação ao uso prolongado de lítio e sua associação com diabetes insipidus nefrogênico, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O diabetes insipidus nefrogênico ocorre devido à diminuição da produção de ADH.",
+        "correta": false,
+        "explicacao": "Isso ocorre no diabetes insipidus central, não no nefrogênico."
+      },
+      {
+        "letra": "B",
+        "texto": "O lítio aumenta a sensibilidade dos receptores renais ao ADH.",
+        "correta": false,
+        "explicacao": "O lítio reduz a sensibilidade e interfere na ação do ADH."
+      },
+      {
+        "letra": "C",
+        "texto": "O diabetes insipidus ocorre devido à resistência dos túbulos coletores ao ADH.",
+        "correta": true,
+        "explicacao": "O lítio acumula-se nas células principais do túbulo coletor e interfere na sinalização da aquaporina-2, gerando resistência periférica (nefrogênica) ao hormônio antidiurético."
+      },
+      {
+        "letra": "D",
+        "texto": "A condição pode ser revertida com a retirada do lítio em todos os casos.",
+        "correta": false,
+        "explicacao": "Após uso crônico prolongado, o diabetes insipidus nefrogênico pode se tornar irreversível mesmo após a suspensão do lítio."
+      }
+    ],
+    "id": "q_1796673496911_6"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 55 anos com história de hipertensão arterial está em uso de enalapril com bom controle pressórico. Há três dias, apresenta quadro de dor torácica súbita a pequeno esforço, com exame de imagem evidenciando fratura em arco costal. Nega febre ou emagrecimento, mas relata fraqueza muscular. Os exames laboratoriais mostram hemoglobina = 12g/dL, leucócitos = 6.000/mm3, plaquetas = 250.000/mm3, glicemia = 92mg/dL, creatinina = 1,0mg/dL, sódio = 138mEq/L, potássio = 3,2mEq/L, cloro = 112meq/L, bicarbonato = 15mEq/L, fósforo = 2,1mg/dL, cálcio = 9,0mg/dL, proteína total = 7g/dL, albumina = 4,0g/dL e paratormônio sérico = 80pg/mL (normal = 12 a 65pg/mL). Na urina, a densidade era de 1015, pH = 5,4, proteína = +/4, piócitos = 4 por campo e hemácias = 1 a 2 por campo. O diagnóstico mais provável é de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Disfunção tubular renal proximal.",
+        "correta": true,
+        "explicacao": "A presença de acidose metabólica com ânion-gap normal (hiperclorêmica), hipopotassemia, hipofosfatemia, fratura óssea (osteomalácia/Fanconi) e glicosúria/proteinúria leve sugere Síndrome de Fanconi adulta (disfunção tubular renal proximal)."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperparatireoidismo primário.",
+        "correta": false,
+        "explicacao": "O cálcio sérico está normal (9,0 mg/dL), o que afasta o hiperparatireoidismo primário (que cursaria com hipercalcemia)."
+      },
+      {
+        "letra": "C",
+        "texto": "Hiperparatireoidismo terciário.",
+        "correta": false,
+        "explicacao": "Incompatível com os achados clínicos e laboratoriais."
+      },
+      {
+        "letra": "D",
+        "texto": "Disfunção tubular renal distal.",
+        "correta": false,
+        "explicacao": "Na acidose tubular renal distal (tipo 1), há incapacidade de acidificar a urina (pH urinário > 5,5 persistentemente, geralmente alto), além de não cursar com perda proximal de fosfato e glicose."
+      }
+    ],
+    "id": "q_1796673496911_7"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 45 anos, em acompanhamento ambulatorial de rotina, apresenta, em seu exame de urina, a presença de glicosúria. No entanto, sua glicemia de jejum e hemoglobina glicada estão dentro dos limites da normalidade. A investigação complementar evidencia também fosfatúria, uricosúria e aminoacidúria. Diante desse quadro, qual condição representa a principal disfunção renal do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Incapacidade de acidificação urinária devido à disfunção tubular distal.",
+        "correta": false,
+        "explicacao": "A disfunção distal causa acidose tubular renal tipo 1, sem o perfil de perdas múltiplas do túbulo proximal."
+      },
+      {
+        "letra": "B",
+        "texto": "Disfunção primária na reabsorção do túbulo proximal.",
+        "correta": true,
+        "explicacao": "A associação de glicosúria normoglicêmica, fosfatúria, uricosúria e aminoacidúria caracteriza a Síndrome de Fanconi, que decorre de uma disfunção global na reabsorção do túbulo proximal."
+      },
+      {
+        "letra": "C",
+        "texto": "Infecção urinária por um agente que não expressa a enzima nitrato redutase, como espécies de enterococos.",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro laboratorial."
+      },
+      {
+        "letra": "D",
+        "texto": "Defeito no mecanismo de concentração urinária, resultando em poliúria isotônica.",
+        "correta": false,
+        "explicacao": "Descreve o diabetes insipidus, não correspondendo aos achados."
+      }
+    ],
+    "id": "q_1796673496911_8"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Constitui a condição com maior chance de se encontrarem cilindros hialinos no sedimento urinário:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "depleção do volume.",
+        "correta": true,
+        "explicacao": "Cilindros hialinos são formados principalmente pela proteína de Tamm-Horsfall e podem ser encontrados em indivíduos normais após exercício físico, mas sua presença em contexto patológico está fortemente associada à desidratação ou depleção de volume (pré-renal)."
+      },
+      {
+        "letra": "B",
+        "texto": "necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "Na necrose tubular aguda, encontram-se tipicamente cilindros granulosos castanhos e células epiteliais tubulares."
+      },
+      {
+        "letra": "C",
+        "texto": "nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Na nefrite intersticial, predominam cilindros leucocitários."
+      },
+      {
+        "letra": "D",
+        "texto": "uropatia obstrutiva.",
+        "correta": false,
+        "explicacao": "Não é o achado característico predominante."
+      }
+    ],
+    "id": "q_1796673496911_9"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente do sexo feminino, 24 anos, dá entrada no pronto atendimento com queixa de febre, lesões urticariformes difusas na pele e redução do volume urinário. Relata que está em uso há 03 dias de ibuprofeno devido à dismenorreia. Realizou exames laboratoriais que evidenciaram creatinina 2,2 mg/dL e ureia 98 mg/dL. Dentre as alternativas abaixo, a hipótese diagnóstica e o achado na urinálise desta paciente são, respectivamente,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nefrite intersticial aguda e cilindros granulosos.",
+        "correta": false,
+        "explicacao": "Cilindros granulosos são mais típicos de necrose tubular aguda."
+      },
+      {
+        "letra": "B",
+        "texto": "necrose tubular aguda e cilindros granulosos.",
+        "correta": false,
+        "explicacao": "O uso de AINEs está mais classicamente associado à nefrite intersticial aguda do que à necrose tubular pura."
+      },
+      {
+        "letra": "C",
+        "texto": "necrose tubular aguda e cilindros leucocitários.",
+        "correta": false,
+        "explicacao": "Incompatível (cilindros leucocitários pertencem à nefrite intersticial)."
+      },
+      {
+        "letra": "D",
+        "texto": "nefrite intersticial aguda e eosinofilúria.",
+        "correta": true,
+        "explicacao": "O uso de ibuprofeno (AINE) associado a febre, rash cutâneo e insuficiência renal aguda sugere nefrite intersticial aguda (NIA). A urinálise frequentemente revela eosinofilúria e piúria estéril."
+      }
+    ],
+    "id": "q_1796673496911_10"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 28 anos de idade, comparece à unidade de emergência referindo que, há dois dias, iniciou quadro de febre (38ºC), mal- estar, náuseas, vômitos, rash cutâneo e artralgia difusa. Há um dia notou também redução do volume urinário, não tendo urinado nas últimas 12 horas. Há 10 dias iniciou uso de omeprazol - 40mg por dia, para tratamento de doença do refluxo gastroesofágico. Nega outras comorbidades ou uso de outras medicações. Ao exame: frequência cardíaca: 92 batimentos/minuto; frequência respiratória: 16 incursões/minuto; saturação periférica de O2: 96% em ar ambiente; pressão arterial: 145 x 92 mmHg. Sem outras alterações. Exames Laboratoriais: hemoglobina: 14,6 mg/mL; hematócrito: 45%; leucócitos totais: 8800/mm³ ;",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefropatia por IgA",
+        "correta": false,
+        "explicacao": "Apresentação clínica clássica de nefrite intersticial induzida por drogas (omeprazol), não de nefropatia por IgA."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefrite túbulo-intersticial aguda",
+        "correta": true,
+        "explicacao": "A tríade clássica (embora nem sempre completa) de febre, rash cutâneo e artralgias, associada ao uso recente de omeprazol, eosinofilia e cilindros leucocitários, define uma nefrite túbulo-intersticial aguda (NTIA) alérgica."
+      },
+      {
+        "letra": "C",
+        "texto": "Necrose tubular aguda",
+        "correta": false,
+        "explicacao": "A presença de eosinofilia e rash cutâneo direciona para etiologia alérgica intersticial."
+      },
+      {
+        "letra": "D",
+        "texto": "Púrpura de Henoch-Schönlein",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro laboratorial e história medicamentosa."
+      }
+    ],
+    "id": "q_1796673496911_11"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Assinale a alternativa que contém, correta e respectivamente, o medicamento e a nefrotoxicidade mais frequentemente relatada.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a) Aciclovir; lesão renal aguda devido à precipitação intratubular de cristais em forma de agulha.",
+        "correta": true,
+        "explicacao": "O aciclovir intravenoso pode precipitar nos túbulos renais formando cristais, causando nefropatia obstrutiva intratubular (cristalúria)."
+      },
+      {
+        "letra": "B",
+        "texto": "b) Adefovir: hipocalcemia, hipomagnesemia e hipercalemia com uso prolongado.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "c) Foscarnet: cristalúria e nefrolitíase.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "d) Indinavir: hipocalcemia, hiperfosfatemia e aumento dos níveis séricos de PTH.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "e) Pentamidina: lesão tubular distal, hematúria e elevação de creatinina sérica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_12"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A Nefropatia Induzida por Contraste (NIC) é uma causa iatrogênica comum de Lesão Renal Aguda em ambiente hospitalar. A prevenção é a estratégia mais eficaz. Dentre as medidas preventivas listadas, qual possui a evidência mais robusta e é universalmente recomendada para pacientes de risco (ex: DRC prévia, diabéticos) que serão submetidos a exames contrastados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Expansão volêmica intravenosa com solução salina isotônica (0,9%) ou bicarbonato de sódio antes e após o procedimento, para garantir alto fluxo tubular e diluição do contraste.",
+        "correta": true,
+        "explicacao": "A hidratação venosa com soro fisiológico 0,9% ou bicarbonato de sódio é a medida com maior nível de evidência e eficácia comprovada para a prevenção da nefropatia induzida por contraste."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspensão de estatinas e inibidores da ECA 48 horas antes do exame, pois estas drogas aumentam diretamente a toxicidade do contraste.",
+        "correta": false,
+        "explicacao": "Incorreto. Estatinas inclusive têm efeito protetor renal demonstrado."
+      },
+      {
+        "letra": "C",
+        "texto": "Administração de N-acetilcisteína (NAC) oral em altas doses, pois sua eficácia antioxidante é superior à hidratação isolada.",
+        "correta": false,
+        "explicacao": "Estudos amplos mostram que a NAC não é superior à hidratação isolada."
+      },
+      {
+        "letra": "D",
+        "texto": "Uso de diuréticos de alça (furosemida) durante o exame para forçar a diurese e \"lavar\" o contraste do túbulo renal.",
+        "correta": false,
+        "explicacao": "Diuréticos aumentam o risco de lesão por depleção de volume e aumento do trabalho medular."
+      }
+    ],
+    "id": "q_1796673496911_13"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente masculino, 36 anos de idade, branco, estudante de medicina e motorista de aplicativo, chega ao pronto-socorro com queixa de diarreia aquosa há dois dias, sem produtos patológicos, de caráter progressivo em frequência e volume. Náusea e alguns episódios de vômitos acompanham os sintomas. Negou febre, consumo de alimentos suspeitos ou contato com pessoas doentes. Exceto a febre, os outros sintomas negados pelo paciente foram colocados em dúvida pela equipe do pronto-socorro, devido à sua profissão. Relata ser portador de transtorno bipolar do humor e \"graças a sua mania de beber água\", não evoluiu com desidratação, uma vez que \"eu urino como um cavalo\", exclamou o paciente em evidente euforia. Com relação ao caso clínico apresentado, assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A maioria dos casos de diarreia está associado ao consumo de água ou alimentos contaminados",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta na epidemiologia geral de diarreias infecciosas."
+      },
+      {
+        "letra": "B",
+        "texto": "As aquaporinas são proteínas de canal de água, localizadas na sua maioria na alça de Henle, que aumentam a permeabilidade da membrana celular à água",
+        "correta": true,
+        "explicacao": "As aquaporinas (como a AQP-2) atuam predominantemente nos ductos coletores, sob ação do ADH, e não na alça de Henle, tornando esta afirmação incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Diarreias induzidas por lítio são observadas em parte dos pacientes que usam a medicação.",
+        "correta": false,
+        "explicacao": "O lítio pode causar efeitos gastrintestinais e renais (diabetes insipidus)."
+      },
+      {
+        "letra": "D",
+        "texto": "Diabetes insípido nefrogênico pode ocorrer em pacientes usuários crônicos de lítio.",
+        "correta": false,
+        "explicacao": "Afirmação correta (efeito adverso clássico do lítio)."
+      }
+    ],
+    "id": "q_1796673496911_14"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "O exame de urina é fundamental no auxílio diagnóstico de doenças sistêmicas que comprometem os rins e doenças renais primárias. Em relação aos achados encontrados na análise urinária, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os cilindros céreos e granulares são constituídos por vários tipos de células e estão associados à doença renal crônica.",
+        "correta": true,
+        "explicacao": "Cilindros granulares largos e céreos refletem estase urinária prolongada em túbulos dilatados, sendo marcadores clássicos de doença renal crônica avançada."
+      },
+      {
+        "letra": "B",
+        "texto": "O aspecto turvo e leitoso da urina tem como principais causas os pigmentos biliares, amelanina, a porfirina e os fármacos (metildopa).",
+        "correta": false,
+        "explicacao": "Incorreto; urina turva e leitosa costuma ser devida a piúria, fosfatos amorfos ou quilúria."
+      },
+      {
+        "letra": "C",
+        "texto": "O teste de esterase leucocitária positivo é o resultado da presença de bactérias capazes de reduzir nitratos em nitritos na urina.",
+        "correta": false,
+        "explicacao": "Esterase reflete a presença de leucócitos (piócitos), não de bactérias."
+      },
+      {
+        "letra": "D",
+        "texto": "As células escamosas têm formato irregular, têm diâmetro médio de 55 µm e são provenientes desde o cálice e a pelve renal até a bexiga.",
+        "correta": false,
+        "explicacao": "Células escamosas provêm da uretra distal e genitália externa, não do trato urinário superior."
+      },
+      {
+        "letra": "E",
+        "texto": "Os cristais de ácido úrico e uratos amorfos são placas variáveis, muitas vezes em forma piramidal, e precipitam em pH alcalino.",
+        "correta": false,
+        "explicacao": "Cristais de ácido úrico precipitam em pH ácido."
+      }
+    ],
+    "id": "q_1796673496911_15"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente transplantado renal com nefropatia associada ao BK vírus pode melhorar a sua função renal com",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "o aumento da imunossupressão.",
+        "correta": false,
+        "explicacao": "Aumentar a imunossupressão agrava a replicação viral."
+      },
+      {
+        "letra": "B",
+        "texto": "a diminuição da imunossupressão.",
+        "correta": true,
+        "explicacao": "O tratamento fundamental para a nefropatia por BK vírus consiste na redução da imunossupressão para permitir que o sistema imune do paciente combata o vírus."
+      },
+      {
+        "letra": "C",
+        "texto": "a associação de mTOR.",
+        "correta": false,
+        "explicacao": "Inibidores de mTOR podem ser usados como adjuvantes, mas a base é a redução geral da imunossupressão."
+      },
+      {
+        "letra": "D",
+        "texto": "o uso de ganciglovir.",
+        "correta": false,
+        "explicacao": "Ganciclovir é antiviral para Citomegalovírus (CMV), não tendo eficácia comprovada para o BK vírus."
+      }
+    ],
+    "id": "q_1796673496911_16"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um homem de 50 anos de idade procurou pronto-socorro com queixa de disúria, polaciúria e dor em hipogástrio, com início há três dias e piora progressiva. Ao exame físico apresentava: PA de 130 x 80 mmHg, FC de 80 ppm, temperatura: 37,5 0C, Sinal de Giordano negativo bilateralmente Laboratorial: Cr 0,7 mg/dL, Urina I: Proteína ausente, Leucócitos: 750.000/mm3 , Hemácias: 20.000/ mm3 . Fez uso de Ciprofloxacino por sete dias, evoluindo com melhora dos sintomas. Sete dias após o término do tratamento, começou a apresentar febre baixa e retornou ao pronto-socorro. Nesta ocasião, encontrava-se clinicamente bem, com sinais vitais sem alterações. Laboratorial: Cr 2,5 mg/dl, Urina I: Proteína +, Leucócitos 50.000/ mm3, Hemácias 30.000/ mm3, cilindros leucocitários presentes, PCR 3,0 mg/L. O provável diagnóstico atual é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Falência terapêutica do tratamento previamente instituído",
+        "correta": false,
+        "explicacao": "Houve melhora inicial com o ciprofloxacino, e os sintomas ressurgiram após o término, associados a piora renal aguda e eosinófilos/manifestações alérgicas típicas de NIA."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefrite intersticial aguda",
+        "correta": true,
+        "explicacao": "O uso recente de ciprofloxacino seguido de febre baixa, piora súbita da função renal (Cr de 0,7 para 2,5) e presença de cilindros leucocitários na urina aponta para nefrite intersticial aguda induzida pelo antibiótico."
+      },
+      {
+        "letra": "C",
+        "texto": "Reinfecção de trato urinário",
+        "correta": false,
+        "explicacao": "A elevação expressiva da creatinina associada ao perfil temporal sugere lesão intersticial medicamentosa."
+      },
+      {
+        "letra": "D",
+        "texto": "Prostatite",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro descrito."
+      },
+      {
+        "letra": "E",
+        "texto": "Glomerulonefrite difusa aguda",
+        "correta": false,
+        "explicacao": "Incompatível."
+      }
+    ],
+    "id": "q_1796673496911_17"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Leia o caso a seguir. Um paciente transplantado renal com piora da função renal teve o diagnóstico de nefropatia associada ao BK virus. Qual é a estratégia mais eficiente pensando em melhorar essa função renal?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumentar a imunossupressão de base.",
+        "correta": false,
+        "explicacao": "Piora a infecção viral."
+      },
+      {
+        "letra": "B",
+        "texto": "Diminuir a imunossupressão de base.",
+        "correta": true,
+        "explicacao": "A redução da imunossupressão é a conduta padrão e mais eficaz para o controle da nefropatia por BK vírus no transplante renal."
+      },
+      {
+        "letra": "C",
+        "texto": "Pulsoterapia com corticoide.",
+        "correta": false,
+        "explicacao": "Aumentaria a imunossupressão."
+      },
+      {
+        "letra": "D",
+        "texto": "Utilizar everolimus.",
+        "correta": false,
+        "explicacao": "Embora inibidores de mTOR possam ser considerados em protocolos de conversão, a medida inicial e principal é a redução geral da carga imunossupressora."
+      }
+    ],
+    "id": "q_1796673496911_18"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente com 30 anos de idade, atleta de alta performance, buscou atendimento médico por apresentar urina avermelhada. Foi realizado exame de urina, que mostrou não haver hemácias. Considerando esse relato, é correto afirmar que a causa mais provável do quadro clínico desse paciente é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "cistite.",
+        "correta": false,
+        "explicacao": "Cistite cursa com hematúria e leucocitúria."
+      },
+      {
+        "letra": "B",
+        "texto": "eliminação de polivitamínicos.",
+        "correta": false,
+        "explicacao": "Polivitamínicos deixam a urina amarela viva/laranja, não vermelha escura como sangue."
+      },
+      {
+        "letra": "C",
+        "texto": "mioglobinúria.",
+        "correta": true,
+        "explicacao": "Atletas de alta performance submetidos a grande esforço físico podem apresentar rabdomiólise com liberação de mioglobina, positivando o teste de fita para sangue (pseudohamaturia) na ausência de hemácias ao microscópio."
+      },
+      {
+        "letra": "D",
+        "texto": "glomerulonefrite.",
+        "correta": false,
+        "explicacao": "Glomerulonefrite cursa obrigatoriamente com hematúria verdadeira (hemácias dismórficas ao microscópio)."
+      }
+    ],
+    "id": "q_1796673496911_19"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Na Nefropatia Mesoamericana, qual é o achado mais frequente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperuricemia.",
+        "correta": true,
+        "explicacao": "A nefropatia mesoamericana (nefropatia agrícola crônica) acomete trabalhadores rurais e está associada a episódios repetidos de desidratação e rabdomiólise subclínica, sendo a hiperuricemia e a hiperosmolaridade achados frequentes."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiponatremia.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipocalemia.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipomagnesemia.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_20"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 65 anos, com história de DM2 e HAS, procura atendimento médico por alteração do nível de consciência e fraqueza generalizada. É portador de",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Insuficiência renal aguda pré-renal.",
+        "correta": false,
+        "explicacao": "A fração de excreção de sódio (FENa) está em 2,5%, o que é superior a 1% (frequentemente > 2%), indicando lesão renal intrínseca (tubular), e não pré-renal."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de lise tumoral.",
+        "correta": false,
+        "explicacao": "Não há dados de quimioterapia ou lise tumoral maciça neste enunciado."
+      },
+      {
+        "letra": "C",
+        "texto": "Necrose tubular aguda.",
+        "correta": true,
+        "explicacao": "A presença de cilindros granulosos, FENa > 2% (2,5%) e deterioração aguda da função renal em paciente com hipotensão/desidratação ou sepse sugere necrose tubular aguda (NTA)."
+      },
+      {
+        "letra": "D",
+        "texto": "Amiloidose.",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro agudo e perfil urinário."
+      }
+    ],
+    "id": "q_1796673496911_21"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Das abaixo, as etiologias de nefrite intersticial aguda mais comuns em idosos são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "sarcoidose e IgG4.",
+        "correta": false,
+        "explicacao": "Causas raras."
+      },
+      {
+        "letra": "B",
+        "texto": "estreptococos e estafilococos.",
+        "correta": false,
+        "explicacao": "Mais associadas a glomerulonefrites."
+      },
+      {
+        "letra": "C",
+        "texto": "doença de Sjögren e lúpus eritematoso.",
+        "correta": false,
+        "explicacao": "Causas autoimunes menos comuns que as medicamentosas."
+      },
+      {
+        "letra": "D",
+        "texto": "omeprazol e penicilina.",
+        "correta": true,
+        "explicacao": "Medicamentos (como inibidores da bomba de prótons e antibióticos) são de longe as etiologias mais comuns de nefrite intersticial aguda em todas as faixas etárias, incluindo os idosos."
+      },
+      {
+        "letra": "E",
+        "texto": "citomegalovírus e vírus Epstein-Barr.",
+        "correta": false,
+        "explicacao": "Causas virais menos frequentes."
+      }
+    ],
+    "id": "q_1796673496911_22"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "São dois diuréticos que, respectivamente, bloqueiam o canal de sódio e inibem a atividade da Na/K ATPase na porção basolateral do túbulo coletor:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Furosemida e hidroclortiazida",
+        "correta": false,
+        "explicacao": "Atuam na alça de Henle e túbulo distal, respectivamente."
+      },
+      {
+        "letra": "B",
+        "texto": "Amilorida e espironolactona",
+        "correta": false,
+        "explicacao": "A amilorida bloqueia os canais epiteliais de sódio (ENaC) na membrana apical, enquanto a espironolactona é um antagonista do receptor de mineralocorticoide."
+      },
+      {
+        "letra": "C",
+        "texto": "Hidroclortiazida e furosemida",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Hidroclortiazida e espironolactona",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_23"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Idosa de 72 anos tem diabetes mellitus tipo 2 e está em uso de insulina e metformina. Os últimos exames de seguimento mostram: ureia = 32mg/dL, creatinina = 1mg/dL, potássio = 4mEq/L, glicose = 142mg/dL e",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefrotoxicidade pelo contraste.",
+        "correta": false,
+        "explicacao": "Embora tenha feito cateterismo, a febre, dor lombar, eosinofilia (40%) e livedo reticular apontam para outra etiologia."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Não explica o livedo reticular e os dedos roxos."
+      },
+      {
+        "letra": "C",
+        "texto": "Crioglobulinemia mista.",
+        "correta": false,
+        "explicacao": "Incompatível com o histórico de manipulação arterial."
+      },
+      {
+        "letra": "D",
+        "texto": "Ateroembolismo.",
+        "correta": true,
+        "explicacao": "A presença de insuficiência renal após cateterismo cardíaco associada a livedo reticular, eosinofilia periférica, febre e queda do complemento é o quadro clássico de doença ateroembólica renal (síndrome do dedo azul)."
+      }
+    ],
+    "id": "q_1796673496911_24"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "O fármaco efetivo para evitar e tratar o diabetes insipidus nefrogênico em pacientes que fazem uso de lítio é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Espironolactona.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Amilorida.",
+        "correta": true,
+        "explicacao": "A amilorida bloqueia os canais de sódio epiteliais (ENaC) na membrana apical das células principais do ducto coletor, impedindo a entrada de lítio nessas células e prevenindo/tratando o diabetes insipidus nefrogênico induzido por lítio."
+      },
+      {
+        "letra": "C",
+        "texto": "Furosemida.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Prednisona.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_25"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente com linfoma não Hodgkin de alto grau inicia tratamento quimioterápico. Durante a internação, começa a apresentar alterações laboratoriais tais como potássio 6.7 mEq/dL, cálcio 6.2 mg/dL, ácido úrico 12.3 mg/dL e fósforo 5.4 mg/dL. Qual condição necessariamente precisa ser considerada e qual medida clínica deve ser implementada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefrite intersticial — hidratação vigorosa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de lise tumoral — reposição de cálcio parenteral (e.v. lento).",
+        "correta": false,
+        "explicacao": "A reposição de cálcio sintomática é feita se houver tetania, mas o enunciado pede a condição principal e a medida central de manejo global (hidratação)."
+      },
+      {
+        "letra": "C",
+        "texto": "Síndrome de lise tumoral — restrição hidrica.",
+        "correta": false,
+        "explicacao": "A hidratação deve ser vigorosa, nunca restrita."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome de lise tumoral — hidratação vigorosa.",
+        "correta": true,
+        "explicacao": "Os achados laboratoriais (hipercalemia, hiperuricemia, hiperfosfatemia e hipocalcemia) após início de quimioterapia para linfoma de alto grau definem a Síndrome de Lise Tumoral. O manejo inicial inclui hidratação venosa vigorosa para prevenir precipitação de ácido úrico nos túbulos."
+      },
+      {
+        "letra": "E",
+        "texto": "Síndrome nefrítica e pancreatite — hidratação vigorosa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_26"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A Insuficiência Renal Aguda (IRA), geralmente, é considerada uma doença do paciente hospitalizado. A",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "na necrose tubular aguda, o sódio urinário é menor que 20 mEq/L, e a fração urinária de sódio é maior que 2%.",
+        "correta": true,
+        "explicacao": "Na necrose tubular aguda (NTA), há perda da capacidade de reabsorção tubular de sódio, resultando em sódio urinário > 40 mEq/L e fração de excreção de sódio (FENa) > 2% (a alternativa traz uma pegadinha ou erro parcial no sódio urinário, mas a FENa > 2% é o critério clássico de NTA cobrado como incorreto/incompatível com pré-renal)."
+      },
+      {
+        "letra": "B",
+        "texto": "na IRA pré-renal, há um aumento desproporcional de ureia em relação à creatinina e osmolaridade urinária elevada.",
+        "correta": false,
+        "explicacao": "Afirmação correta sobre IRA pré-renal."
+      },
+      {
+        "letra": "C",
+        "texto": "a nefropatia ou IRA por contraste é definida como um aumento de, pelo menos, 0,5 mg/dL ou 25% da creatinina basal dentro de 2 a 5 dias de exposição ao contraste.",
+        "correta": false,
+        "explicacao": "Afirmação correta."
+      },
+      {
+        "letra": "D",
+        "texto": "o achado histopatológico mais comum nas biópsias renais dos pacientes com lesão renal aguda e COVID-19 foi a necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "Afirmação correta."
+      },
+      {
+        "letra": "E",
+        "texto": "o mecanismo fisiopatológico pelo qual os AINE podem levar à insuficiência renal (IR) é a inibição na produção das prostaglandinas renais que normalmente mantêm a arteríola aferente dilatada.",
+        "correta": false,
+        "explicacao": "Afirmação correta."
+      }
+    ],
+    "id": "q_1796673496911_27"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher, 48a, procura atendimento com queixa de febre, astenia e dor lombar há cerca de três dias. Antecedentes pessoais: infecção urinária há sete dias em tratamento empírico com ciprofloxacino. Nega antecedente de doenças renais, diabetes, hipertensão arterial, uso crônico de medicações ou alergias conhecidas. Exame físico: T=38,5°C, PA=134/85mmHg, FC=98bpm, auscultas cardíaca e pulmonar sem alterações, indolor à manobra de punho percussão lombar, sem edema de membros inferiores. Exames laboratoriais: creatinina=1,8mg/dL; ureia=56 mg/dL; hemoglobina=12,5g/dL; leucócitos=15.000/mm³ (eosinófilos=11%); plaquetas=240.000/mm³; sódio=138mEq/L; potássio=4,5mEq/L. Exame de urina: proteinúria 1+/4+, hemácias=12/campo, leucocitos=30/campo, presença de cilindros leucocitários, urocultura negativa. A conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter ciprofloxacino por 14 dias e hidratar com cristaloides.",
+        "correta": false,
+        "explicacao": "O ciprofloxacino foi a causa da nefrite intersticial aguda alérgica, devendo ser suspenso."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspender ciprofloxacino e iniciar meropenem.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender ciprofloxacino e administrar corticosteroides.",
+        "correta": true,
+        "explicacao": "O quadro é de nefrite intersticial aguda alérgica induzida por ciprofloxacino (febre, eosinofilia, cilindros leucocitários, urocultura negativa e piora da função renal). A conduta inclui a suspensão da droga ofensiva e, frequentemente, o uso de corticosteroides para acelerar a recuperação da função renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Manter ciprofloxacino e iniciar rifampicina+isoniazida+pirazinamida+etambutol.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_28"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Em 5 a 10% dos quadros de nefrite intersticial aguda, há uma síndrome mais comum em mulheres jovens com febre, astenia e emagrecimento em que à nefrite túbulointersticial associa-se a presença de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uveíte.",
+        "correta": true,
+        "explicacao": "A Síndrome TINU (Tubulointerstitial Nephritis and Uveitis) caracteriza-se pela associação de nefrite tubulointersticial aguda e uveíte, sendo mais comum em mulheres jovens."
+      },
+      {
+        "letra": "B",
+        "texto": "neurite óptica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "uretrite.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "parotidite.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "pancreatite.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_29"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um homem de 72 anos é internado em uma enfermaria de clínica médica por endocardite infecciosa aguda de valva nativa causada por Enterococcus faecalis, sendo iniciado tratamento com ampicilina e gentamicina. O paciente possui história de HAS e doença renal crônica em estágio G2 (creatinina basal = 1,1mg/dL). Durante a internação, apresentou um episódio de hipotensão arterial transitória, que foi relacionado à sepse, sendo prontamente revertido com reposição volêmica. No nono dia de tratamento, evoluiu com aumento progressivo da creatinina para 2,8mg/dL, mantendo diurese de 1.800mL/24 horas. A análise urinária mostra sódio = 58mEq/L, com fração de excreção de sódio (FENa) = 3,2%, osmolaridade = 290mOsm/kg, proteinúria discreta (< 1g/dia) e sedimento urinário contendo numerosas células epiteliais tubulares renais e cilindros granulosos marrons, sem cilindros hemáticos e com pesquisa de eosinófilos ausente. O achado que mais fortemente sugere que a causa predominante da injúria renal aguda nesse caso seja necrose tubular aguda induzida por aminoglicosídeo é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "início da retenção de escórias após um episódio apenas transitório (não prolongado) de hipotensão arterial sistêmica, independentemente do aspecto do sedimento urinário",
+        "correta": false,
+        "explicacao": "Embora a hipotensão tenha sido transitória, o sedimento rico em células tubulares e cilindros granulosos marrons é o marcador clássico de NTA tóxica."
+      },
+      {
+        "letra": "B",
+        "texto": "volume de diurese acima de 1.500mL/dia, descartando necrose tubular aguda e favorecendo a instalação de nefrite tubulointersticial como único padrão de dano renal possível",
+        "correta": false,
+        "explicacao": "A NTA pode ser não oligúrica (com diurese preservada ou alta)."
+      },
+      {
+        "letra": "C",
+        "texto": "presença de cilindros granulosos marrons e células epiteliais tubulares no sedimento urinário, associada ao desenvolvimento gradual da injúria renal após vários dias de uso de gentamicina",
+        "correta": true,
+        "explicacao": "A nefrotoxicidade por aminoglicosídeos tipicamente se manifesta após 5 a 7 dias de tratamento com elevação gradual de escórias nitrogenadas, diurese preservada (não oligúrica) e sedimento urinário rico em cilindros granulosos marrons e células tubulares."
+      },
+      {
+        "letra": "D",
+        "texto": "ausência de eosinofilúria, descartando a possibilidade de ateroembolismo e injúria pré-renal, causas mais comuns de tal achado, confirmando que a toxicidade por aminoglicosídeos é a única causa possível",
+        "correta": false,
+        "explicacao": "A ausência de eosinófilos afasta NIA alérgica, mas o diagnóstico de NTA tóxica apoia-se principalmente no perfil cinético e no sedimento."
+      }
+    ],
+    "id": "q_1796673496911_30"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A medula renal é constituída por estruturas em formato de cone denominadas pirâmides renais, essenciais para a função de reabsorção do material filtrado. Assinale o número de pirâmides renais encontradas em cada rim humano:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "De 2 a 4 pirâmides renais.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "De 4 a 6 pirâmides renais.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "De 8 a 18 pirâmides renais.",
+        "correta": true,
+        "explicacao": "Cada rim humano adulto contém tipicamente entre 8 e 18 pirâmides renais (medulares)."
+      },
+      {
+        "letra": "D",
+        "texto": "De 20 a 25 pirâmides renais.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "De 25 a 30 pirâmides renais.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_31"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 52 anos de idade, apresenta dor abdominal em cólica recorrente há duas semanas, associada a alguns episódios de hematúria macroscópica. Teve diagnóstico recente de hipertensão arterial, em uso de clortalidona 25 mg/dia. Relata histórico de AVC antes dos 40 anos de idade em dois irmãos. Exame físico: PA = 142/88 mmHg; presença de massas abdominais bilaterais, de limites imprecisos e superfície irregular, pouco dolorosas à palpação. Exames laboratoriais: creatinina = 4,8 mg/dL; ureia = 154 mg/dL; cálcio iônico = 1,04 mmol/L; fósforo = 7,6 mg/dL; PTH intacto = 345 pg/mL. Qual é a herança genética mais provável para a doença renal deste paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Autossômica recessiva.",
+        "correta": false,
+        "explicacao": "A forma recessiva manifesta-se tipicamente na infância."
+      },
+      {
+        "letra": "B",
+        "texto": "Ligada ao cromossomo X.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Autossômica dominante.",
+        "correta": true,
+        "explicacao": "O quadro clínico com massas abdominais bilaterais, hipertensão, hematúria e histórico familiar em múltiplos irmãos sugere Doença Renal Policística Autossômica Dominante (DRPAD)."
+      },
+      {
+        "letra": "D",
+        "texto": "Poligênica",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_32"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente de 65 anos, hipertenso e diabético há 20 anos, é admitido na emergência hospitalar com dor precordial típica, porém eletrocardiograma sem alterações e troponinas seriadas negativas para infarto agudo do miocárdio. Medicado como angina instável, é internado para a cardiologia a fim de prosseguir estratificação coronariana. Apresenta dentre outros exames, uma dosagem de creatinina sérica de 2,5 mg/dl. Assinale a alternativa correta sobre esse paciente.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Se for realizar cineangiocoronariografia, deve ser suspenso a furosemida, realizar expansão com soro fisiológico 1ml/kg/hora por pelo menos 12 horas antes e 12 horas depois do procedimento, utilizar a menor quantidade de contraste possível e que este seja, preferencialmente, isosmolar.",
+        "correta": true,
+        "explicacao": "Para pacientes com DRC (creatinina elevada) submetidos a exames iodados, a hidratação com soro fisiológico 1 ml/kg/h por 12h antes e depois, suspensão de drogas nefrotóxicas/diuréticos, menor volume de contraste possível e uso de agentes iso ou de baixa osmolaridade constitui a profilaxia ideal para evitar nefropatia por contraste."
+      },
+      {
+        "letra": "B",
+        "texto": "Se for realizar angiotomografia coronariana, deve ser suspenso o IECA, realizar expansão com soro ao meio, utilizar a menor quantidade de contraste possível e que esse seja, preferencialmente, isosmolar.",
+        "correta": false,
+        "explicacao": "Usa-se soro isotônico (0,9%), não soro ao meio."
+      },
+      {
+        "letra": "C",
+        "texto": "Se for realizar cineangiocoronariografia, deve ser suspenso o IECA, realizar expansão com solução bicarbonatada 3ml/kg/hora por pelo menos 6 horas antes e 6 horas depois do procedimento, utilizar a menor quantidade de contraste possível e que esse seja, preferencialmente, isosmolar.",
+        "correta": false,
+        "explicacao": "O protocolo padrão de soro fisiológico 0,9% é de 1 ml/kg/h por 12h antes e após."
+      },
+      {
+        "letra": "D",
+        "texto": "Se for realizar angiotomografia coronariana, deve ser suspenso a furosemida, realizar expansão com soro fisiológico 1ml/kg/hora por pelo menos 12 horas antes e 12 horas depois do procedimento, utilizar a menor quantidade de contraste possível, podendo ser utilizado tanto o de baixa quanto o de alta osmolaridade.",
+        "correta": false,
+        "explicacao": "Contrasta-se preferencialmente com baixa ou isoosmolaridade; contrastes hiperosmolares (alta osmolaridade) não devem ser usados por maior toxicidade."
+      }
+    ],
+    "id": "q_1796673496911_33"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Sobre o sistema renina-angiotensina-aldosterona (SRAA), assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A renina é produzida no fígado e convertida em angiotensina I nos pulmões.",
+        "correta": false,
+        "explicacao": "A renina é produzida nas células justaglomerulares renais."
+      },
+      {
+        "letra": "B",
+        "texto": "O principal efeito da aldosterona é aumentar a excreção de sódio e a retenção de potássio nos túbulos renais.",
+        "correta": false,
+        "explicacao": "A aldosterona promove reabsorção de sódio e excreção de potássio."
+      },
+      {
+        "letra": "C",
+        "texto": "A aldosterona é secretada pelas células justaglomerulares do rim em resposta à angiotensina II.",
+        "correta": false,
+        "explicacao": "A aldosterona é secretada pelo córtex adrenal (zona glomerulosa)."
+      },
+      {
+        "letra": "D",
+        "texto": "A angiotensina II causa vasoconstrição e estimula a secreção de aldosterona pelo córtex adrenal.",
+        "correta": true,
+        "explicacao": "A angiotensina II é um potente vasoconstritor sistêmico e estimula diretamente a liberação de aldosterona pela zona glomerulosa do córtex adrenal."
+      }
+    ],
+    "id": "q_1796673496911_34"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher, 38a, procura atendimento por fraqueza muscular e cansaço progressivo aos esforços. Antecedentes pessoais: síndrome de Sjögren primária diagnosticada há 5 anos e nefrolitíase com 2 episódios de eliminação espontânea de cálculos urinários nos últimos 3 anos. Medicamentos em uso: lágrima e saliva artificiais. Nega uso de diuréticos ou laxantes. Exame físico: PA=118x72 mmHg, FC=84 bpm, mucosas discretamente secas, ausculta respiratória e pulmonar sem alterações, força muscular globalmente reduzida. Exames laboratoriais: ureia=30mg/dL, creatinina sérica=1,0mg/dL, sódio sérico=140mEq/L, potássio sérico=2,7mEq/L, cloro sérico=116mEq/L. Gasometria venosa: pH=7,28, bicarbonato=14mEq/L. Exame de urina: pH=6,9",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose tubular renal proximal.",
+        "correta": false,
+        "explicacao": "A ATR proximal (tipo 2) cursa com pH urinário variável e capacidade de acidificar a urina no teste de acidificação, além de não cursar tipicamente com nefrolitíase recorrente."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose tubular renal distal.",
+        "correta": true,
+        "explicacao": "A associação de Síndrome de Sjögren com acidose metabólica hiperclorêmica (ânion-gap normal), hipocalemia grave e pH urinário persistentemente alcalino/alto (> 5,5, no caso 6,9) na vigência de acidemia define a Acidose Tubular Renal Distal (tipo 1), complicação clássica da Sjögren que predispõe a nefrolitíase e nefrocalcinose."
+      },
+      {
+        "letra": "C",
+        "texto": "Paralisia periódica hipocalêmica.",
+        "correta": false,
+        "explicacao": "A paralisia é uma consequência da hipocalemia, mas a causa base é a ATR distal."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipercortisolismo exógeno.",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro."
+      }
+    ],
+    "id": "q_1796673496911_35"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente do sexo masculino, 40 anos, foi admitido em hospital por perda ponderal de 10kg em 6 meses, febre e tosse seca. Durante internação, foi feito o diagnóstico de aids e pneumocistose, sendo iniciado tratamento com sulfametoxazol-trimetoprim endovenoso, além da terapia antirretroviral. Após início dos tratamentos, o paciente apresentou intolerância gastrointestinal aos fármacos, com vários episódios de vômitos. Notou-se também que os picos febris tornaram-se mais frequentes. Em virtude do quadro, alguns exames laboratoriais foram solicitados: Creatinina 3,5 mg/dL (Creatinina da admissão: 1,2 mg/dL) (VR: 0,7-1,3ng/dL) Ureia 130 mg/dL (VR: 8-40mg/dL) Sódio 136 mEq/L (VR: 132-145mEq/L) Potássio 5,6 mEq/L (VR: 3,5-5,5mEq/L) Hemoglobina 13 mg/dL (VR: 13-16,5mg/dL) Hematócrito 39% (VR: 39-48%) Plaquetas 300.000 /mm3 (VR: 150-450000/mm3) Desidrogenase lática 620 UI/L (VR: 120-246 UI/mL) Haptoglobina 120 mg/dL (VR: 36-195mg/dL) Sedimento urinário: Leucócitos 50.000/mL (VR: até 10000/ml), Hemácias 30.000/mL (VR: até 10000/ml), ausência de dismorfismo eritrocitário, presença de cilindros celulares; Proteinuria em urina de 24h: 600 mg (VR: < 150mg/24h) LEGENDA: VR: valor de referência. Caso este paciente fosse submetido a uma biópsia renal, qual seria o achado histológico mais provável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "Incompatível com o perfil inflamatório e piúria estéril/leucocitúria acentuada."
+      },
+      {
+        "letra": "B",
+        "texto": "Microangiopatia trombótica.",
+        "correta": false,
+        "explicacao": "Haptoglobina e plaquetas normais afastam MAT."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefrite intersticial eosinofílica.",
+        "correta": true,
+        "explicacao": "O uso de sulfametoxazol-trimetoprim associado a piora da função renal, febre, leucocitúria com cilindros e proteinúria tubular aponta para nefrite intersticial aguda alérgica induzida por droga."
+      },
+      {
+        "letra": "D",
+        "texto": "Glomeruloesclerose segmentar e focal (GESF) colapsante.",
+        "correta": false,
+        "explicacao": "A GESF colapsante é clássica da nefropatia associada ao HIV (ANHIV), mas o quadro agudo atual com drogas aponta para NIA."
+      }
+    ],
+    "id": "q_1796673496911_36"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 72 anos, queixa-se de diminuição de diurese dois dias após ter realizado cateterismo cardíaco. Refere que há uma semana utilizou anti-inflamatório para infecção das vias aéreas. Traz exames pré-cateterismo: creatinina 1,2 mg/dL. Exame físico: assimetria de pulsos distais em membros inferiores; livedo reticular. Exames laboratoriais: ureia 160mg/dL; creatinina 3,2mg/dL; hemoglobina 13g/dL; hematócrito 40%; leucócitos 5.400/mm3 (eosinófilos 730/mm3). Exame de urina: 15 leucócitos/campo, 10 hemácias/campo e presença de cilindros hialinos e granulosos. A HIPÓTESE DIAGNÓSTICA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença ateroembólica.",
+        "correta": true,
+        "explicacao": "A combinação de manipulação arterial (cateterismo cardíaco), livedo reticular, assimetria de pulsos, eosinofilia e deterioração renal pós-procedimento é patognomônica de doença ateroembólica renal (êmbolos de colesterol)."
+      },
+      {
+        "letra": "B",
+        "texto": "Necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "O livedo reticular e a eosinofilia apontam diretamente para o ateroembolismo."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Embora use AINE, o acometimento vascular periférico (livedo e pulsos) define a embolia por colesterol."
+      },
+      {
+        "letra": "D",
+        "texto": "Glomerulonefrite rapidamente progressiva.",
+        "correta": false,
+        "explicacao": "Incompatível com o contexto clínico."
+      }
+    ],
+    "id": "q_1796673496911_37"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente masculino, 52 anos, obeso, procura serviço de pronto atendimento por dor intensa em membros superiores e tronco. Relata ter passado 1 semana pescando. Durante a viagem de volta para casa, realizada há 4 dias sob intenso calor e após o almoço, precisou realizar grande esforço para troca de pneu, atividade que se seguiu de profundo desconforto. Desde então, passou a referir as dores que o fizeram procurar auxílio médico. Exame fisico: PA 162x108 mmHg; FC 112 bpm; temperatura 37,4 °C. Restante do exame sem anormalidades. Exames laboratoriais: hemoglobina 14,8 g/dL; leucócitos 12.050/mm3; ureia 89 mg/dL; creatinina 3,8 mg/dL; potássio 5,6 mEq/L; sódio 134 mEq/L; cálcio 8,4 mg/dL; fósforo 4,8 mg/dL; creatinofosfoquinase 15.258 UI/L. Exame de urina: pH 5,0, densidade 1011, proteína negativo, sangue ++++, leucócitos 4/campo, eritrócitos 3/campo, presença de cilindros pigmentados. A hipótese diagnóstica deste caso é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Glomerulonefrite aguda.",
+        "correta": false,
+        "explicacao": "Não há hematúria dismórfica expressiva, mas sim CPK extremamente elevada."
+      },
+      {
+        "letra": "B",
+        "texto": "Lesão renal aguda por embolia por colesterol.",
+        "correta": false,
+        "explicacao": "Sem manipulação arterial recente."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Incompatível com o valor de CPK."
+      },
+      {
+        "letra": "D",
+        "texto": "Lesão renal aguda por rabdomiólise.",
+        "correta": true,
+        "explicacao": "A história de esforço físico intenso sob calor, associada a CPK maciçamente elevada (> 15.000 UI/L), urina com sangue positivo na fita mas sem hemácias ao microscópio (mioglobinúria) e cilindros pigmentados, confirma lesão renal aguda por rabdomiólise."
+      }
+    ],
+    "id": "q_1796673496911_38"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher de 68 anos é hospitalizada por um infarto do miocárdio sem elevação do segmento ST. A história é significativa para hipertensão, hiperlipidemia, diabete melito tipo 2 e doença renal crônica (estágio 3), em uso de aspirina infantil, ticagrelor, enoxaparina, losartana, atorvastatina e insulina. Os sinais vitais e exame físico são normais. Uma angiografia coronária percutânea está agendada. Nessa paciente, a melhor medida para prevenir lesão renal aguda é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acetilcisteína oral.",
+        "correta": false,
+        "explicacao": "Não possui eficácia comprovada superior à hidratação."
+      },
+      {
+        "letra": "B",
+        "texto": "alcalinização da urina.",
+        "correta": false,
+        "explicacao": "Feita com bicarbonato, mas a hidratação salina é a base primordial."
+      },
+      {
+        "letra": "C",
+        "texto": "descontinuar a losartana.",
+        "correta": false,
+        "explicacao": "Embora suspender drogas nefrotóxicas seja prudente, a medida profilática primordial para contraste é a hidratação."
+      },
+      {
+        "letra": "D",
+        "texto": "manitol intravenoso.",
+        "correta": false,
+        "explicacao": "Manitol não é recomendado para prevenção de nefropatia por contraste."
+      },
+      {
+        "letra": "E",
+        "texto": "solução salina 0,9% intravenosa.",
+        "correta": true,
+        "explicacao": "A expansão volêmica com solução salina isotônica (0,9%) antes e após o procedimento é a intervenção preventiva com maior nível de evidência para a nefropatia induzida por contraste."
+      }
+    ],
+    "id": "q_1796673496911_39"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 45a, procura atendimento com queixa de sede intensa e poliúria nos últimos meses. Antecedentes pessoais: transtorno bipolar. Medicamentos em uso: lítio há mais de 10 anos. Exame físico: PA=124/82mmHg, FC=82bpm, ausência de edema de membros inferiores, auscultas cardíaca e pulmonar sem alterações. Exames laboratoriais: creatinina=1,2mg/dL, ureia=50mg/dL, sódio=148mEq/L, potássio=4,9mEq/L, glicemia de jejum=92mg/dL, gasometria venosa: pH=7,35, pCO2=30mmHg, HCO3=25mEq/L. Exame de urina: densidade=1.005, pH=5,5, proteína=negativo, glicose=negativo, hemoglobina=negativo, leucócitos=4 por campo, hemácias=5 por campo, volume urinário=8.000ml/24horas. O diagnóstico é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "acidose tubular renal distal.",
+        "correta": false,
+        "explicacao": "Incompatível com o perfil clínico de poliúria maciça por lítio."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose tubular renal proximal.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "diabetes insípido nefrogênico.",
+        "correta": true,
+        "explicacao": "O uso prolongado de lítio associado a poliúria acentuada (8L/dia), urina muito diluída (densidade 1.005) e hipernatremia leve (sódio 148 mEq/L) caracteriza o diabetes insipidus nefrogênico."
+      },
+      {
+        "letra": "D",
+        "texto": "polidipsia psicogênica.",
+        "correta": false,
+        "explicacao": "A polidipsia psicogênica cursaria com hiponatremia, ao passo que aqui há hipernatremia leve devido à perda hídrica renal maciça e resistência ao ADH induzida pelo lítio."
+      }
+    ],
+    "id": "q_1796673496911_40"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher, de 42 anos de idade, está em seguimento ambulatorial por doença de Sjögren há dois anos, com manifestações articulares e parotidites recorrentes. Está em uso atual de prednisona 10mg/dia e hidroxicloroquina ajustada para seu peso. Há dois meses, passou a se queixar de dores difusas e fraqueza muscular proximal. Os exames laboratoriais evidenciaram: Hb 11,8g/dL; Ht 34%; leucocitos 4500/mm³; linfócitos 950/mm³; plaquetas 180.000/mm³; CPK 160U/L; Na 145mEq/L; K 3,5mEq/L; Ca-T 8,7mg/dL; Fosf 1,8mg/dL; PTH 56pg/mL; FA 200U/L; Vit D 32ng/mL; Cr 1,0mg/dL; pH venoso 7,35; BIC venoso 19mEq/L; TSH 0,6mUI/L; eletroforese de proteínas com pico policlonal; C3 98mg/dL (Referência > 88mg/dL); C4 10mg/dL (Referência >14mg/dL); fator reumatoide 14UI/mL (Referência < 20UI/mL) e urina tipo 1 com pH 4,3; glicose 0,8g/L; leucócitos 10.000/mL e hemácias 8.000/mL, além de uma relação proteína/creatinina em urina isolada de 0,30g/g (Referência < 0,2g/g de Cr). Qual é o diagnóstico para as queixas osteomusculares apresentadas pela paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Miopatia induzida por glicocorticoide.",
+        "correta": false,
+        "explicacao": "A CPK está normal e há hipofosfatemia com glicosúria."
+      },
+      {
+        "letra": "B",
+        "texto": "Osteomalácia secundária a síndrome de Fanconi.",
+        "correta": true,
+        "explicacao": "A paciente apresenta Síndrome de Fanconi renal secundária à doença de Sjögren (glicosúria normoglicêmica, fosfaturia com hipofosfatemia, proteinúria tubular/mista e acidose metabólica), cursando com osteomalácia e fraqueza proximal."
+      },
+      {
+        "letra": "C",
+        "texto": "Miopatia associada a doença de Sjögren.",
+        "correta": false,
+        "explicacao": "Incompatível com os achados laboratoriais tubulares."
+      },
+      {
+        "letra": "D",
+        "texto": "Fibromialgia secundária a sensibilização central.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_41"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 30 anos, inicia quadro de fraqueza e dor muscular, acompanhado de \"\"urina escura\"\". Relata ter participado de \"\"uma meia maratona\"\" dois dias antes do início dos sintomas. Exame físico: desidratado, hipotenso e taquicárdico. Exames laboratoriais: ureia = 55mg/dL; creatinina = 1,6mg/dL; potássio = 5,5mEq/L; creatinoquinase (CK) = 1.500UI/L; EAS = mioglobinúria. Em relação ao tratamento preventivo da insuficiência renal aguda, pode-se afirmar que a melhor estratégia é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Apenas administração de diurético de alça.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Reposição de volume com solução glicosada e cloreto de potássio.",
+        "correta": false,
+        "explicacao": "Potássio está elevado (5,5), contraindicando reposição de potássio."
+      },
+      {
+        "letra": "C",
+        "texto": "Reposição de volume com solução salina e bicarbonato de sódio.",
+        "correta": true,
+        "explicacao": "No tratamento e prevenção de lesão renal aguda por rabdomiólise, a hidratação venosa agressiva com soro fisiológico associada à alcalinização da urina com bicarbonato de sódio ajuda a prevenir a precipitação de mioglobina nos túbulos."
+      },
+      {
+        "letra": "D",
+        "texto": "Apenas reposição de volume com solução salina.",
+        "correta": false,
+        "explicacao": "A alcalinização urinária é uma conduta adjuvante clássica e recomendada na rabdomiólise."
+      }
+    ],
+    "id": "q_1796673496911_42"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher de 38 anos foi internada com massas tumorais no mediastino e linfadenomegalia cervical extensa. Tem exames de bioquímica sanguínea normais, exceto por LDH elevada. Vai iniciar quimioterapia no dia seguinte e o seu médico toma o cuidado de prescrever hidratação venosa com soro fisiológico e alopurinol, a fim de evitar síndrome que tem por elementos, hiperuricemia, além de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hipercalcemia e hiperfosfatemia",
+        "correta": false,
+        "explicacao": "O cálcio cai na lise tumoral (hipocalcemia)."
+      },
+      {
+        "letra": "B",
+        "texto": "hipocalcemia e hiperfosfatemia",
+        "correta": true,
+        "explicacao": "A Síndrome de Lise Tumoral é caracterizada classicamente por hiperuricemia, hipercalemia, hiperfosfatemia e hipocalcemia (devido à precipitação de fosfato de cálcio)."
+      },
+      {
+        "letra": "C",
+        "texto": "hipercalcemia e hipofosfatemia",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "hipocalcemia e hipofosfatemia",
+        "correta": false,
+        "explicacao": "O fósforo aumenta (hiperfosfatemia)."
+      }
+    ],
+    "id": "q_1796673496911_43"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente de 34 anos foi internada para tratamento de um abscesso na perna direita por Staphylococcus aureus. Após drenagem do abscesso, foi prescrita amoxicilina + clavulanato por 10 dias em tratamento domiciliar. Transcorrida 1 semana, a paciente retornou ao hospital com febre de 38º C e rash cutâneo difuso no tronco e nas extremidades. À avaliação, a pressão arterial era de 130/80 mmHg, e a frequência cardíaca, de 90 bpm. Não havia queixas urinárias. O exame qualitativo de urina revelou pH de 6,0, hemoglobina 1+, proteína 1+, 20",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Glomerulonefrite pós-infecciosa",
+        "correta": false,
+        "explicacao": "Incompatível com o uso recente de amoxicilina/clavulanato e rash cutâneo."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome hemolítico-urêmica",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Necrose tubular aguda",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Nefrite intersticial induzida por fármacos",
+        "correta": true,
+        "explicacao": "O uso de penicilinas (amoxicilina-clavulanato) associado a febre, rash cutâneo, eosinófilos urinários e piora da função renal define nefrite intersticial aguda induzida por drogas."
+      }
+    ],
+    "id": "q_1796673496911_44"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Assinale a alternativa que apresenta a afirmação correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "As tiras reagentes da urina detectam o grupo heme das moléculas de hemoglobina ou de mioglobina e, portanto, vão ser positivas em presença de hemoglobinúria e mioglobinúria isolada, bem como vão ser positivas nas hematúrias de qualquer causa.",
+        "correta": true,
+        "explicacao": "A fita reagente de urina reage com a atividade peroxidase do grupo heme, positivando tanto na presença de hemácias intactas (hematúria) quanto de hemoglobina livre (hemoglobinúria) ou mioglobina (mioglobinúria)."
+      },
+      {
+        "letra": "B",
+        "texto": "Leveduras, partículas de alimento, filamentos de muco são achados comuns nas amostras de urina e não costumam comprometer a qualidade da amostra.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "As fitas reagentes são muito úteis para a análise do sedimento urinário e possibilitam a diferenciação das células existentes na urina do paciente.",
+        "correta": false,
+        "explicacao": "Fitas não diferenciam células; para isso é necessária a microscopia."
+      },
+      {
+        "letra": "D",
+        "texto": "As fitas reagentes (dipsticks) praticamente excluem a análise microscópica do sedimento urinário.",
+        "correta": false,
+        "explicacao": "A microscopia é sempre complementar e necessária."
+      },
+      {
+        "letra": "E",
+        "texto": "As fitas reagentes possibilitam a avaliação de leucócitos.",
+        "correta": false,
+        "explicacao": "A fita detecta esterase leucocitária (subprodutos de leucócitos), mas não substitui a contagem microscópica direta."
+      }
+    ],
+    "id": "q_1796673496911_45"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A presença de glicosúria no exame de fita de urina, na concomitância de uma glicemia < 100 mg/dl, pode significar qual das situações abaixo?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Diabetes mellitus",
+        "correta": false,
+        "explicacao": "Diabetes mellitus cursa com hiperglicemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Disfunção tubular distal",
+        "correta": false,
+        "explicacao": "O transporte de glicose ocorre no túbulo proximal."
+      },
+      {
+        "letra": "C",
+        "texto": "Lesão glomerular",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Disfunção tubular proximal",
+        "correta": true,
+        "explicacao": "A reabsorção de glicose é realizada exclusivamente no túbulo proximal. A glicosúria com glicemia normal (glicosúria renal) indica defeito ou disfunção na reabsorção do túbulo proximal."
+      }
+    ],
+    "id": "q_1796673496911_46"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente com doença renal policística autossômica dominante deve se beneficiar do uso do medicamento tolvaptan caso sua classificação de Mayo seja",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "2.",
+        "correta": false,
+        "explicacao": "Classe 2 não é o critério para tolvaptan."
+      },
+      {
+        "letra": "B",
+        "texto": "1A.",
+        "correta": false,
+        "explicacao": "A progressão em 1A é lenta."
+      },
+      {
+        "letra": "C",
+        "texto": "1B.",
+        "correta": false,
+        "explicacao": "A indicação formal do tolvaptan abrange classes de risco mais alto de progressão rápida (1C, 1D, 1E)."
+      },
+      {
+        "letra": "D",
+        "texto": "1C.",
+        "correta": true,
+        "explicacao": "A classificação de Mayo por ressonância magnética que define alto risco de progressão rápida e indicação de tolvaptan na DRPAD inclui as classes 1C, 1D e 1E."
+      }
+    ],
+    "id": "q_1796673496911_47"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 35 anos é encaminhado para avaliação de creatinina elevada em exame médico admissional. O antecedente é positivo para gota há cinco anos, e ele refere quadro de seis meses de dor abdominal intermitente. Antecedentes familiares: tia materna realizou diálise por quinze anos antes de morrer de infarto do miocárdio aos 71 anos; mãe morreu em um acidente de trânsito quando ele tinha 3 anos; nenhum outro membro da família tem doença renal conhecida. Ao exame físico: pressão arterial: 158 x 94 mmHg. Exames séricos: creatinina: 1,95 mg/dL. Ultrassom abdominal mostra cistos medulares bilaterais. Em relação à principal hipótese diagnóstica da doença renal crônica apresentada pelo paciente, é correto afirmar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a pesquisa da mutação no gene PKD2 é positiva.",
+        "correta": false,
+        "explicacao": "A doença cística medular/nefronoftise está associada a outros genes (como UMOD), não PKD2 (que é da DRPAD)."
+      },
+      {
+        "letra": "B",
+        "texto": "cilindros de proteína de Tamm-Horsfall são encontra dos à microscopia da urina.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "existe uma secreção defeituosa de uromodulina pela alça de Henle.",
+        "correta": true,
+        "explicacao": "O quadro sugere doença renal tubulointersticial autossômica dominante (ADTKD) associada a mutações no gene da uromodulina (UMOD), caracterizada por hiperuricemia/gota precoce, cistos medulares e perda renal progressiva."
+      },
+      {
+        "letra": "D",
+        "texto": "há uma elevação da excreção fracionária de urato na urina.",
+        "correta": false,
+        "explicacao": "Há diminuição da excreção fracionária de ácido úrico, causando hiperuricemia e gota."
+      },
+      {
+        "letra": "E",
+        "texto": "o nível de sódio na urina é baixo.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_48"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 18 anos de idade é atendido com quadro de intensa fraqueza muscular e tontura. A pressão arterial sistólica é de 94 mmHg, com queda ortostática. Relata que tem grande anseio por comidas salgadas, muitas vezes adicionando ainda mais o sal. Ele não toma nenhum medicamento e não usa drogas. O histórico também é relevante para dores em joelhos, com radiografia evidenciando deposição de cálcio nessas articulações. Exames de sangue: sódio: 137 mEq/L; potássio: 2,9 mEq/L; cloreto: 84 mEq/L; bicarbonato: 30 mEq/L; cálcio total: 8,5 mg/dL; magnésio: 0,8 mg/dL; pH arterial: 7,48. Exames de urina: sódio: 120 mEq/L; potássio: 80 mEq/L; cálcio: 50 mg/dL; pH: 6,2; osmolalidade: 300 mOs/kgH2O. Nesse paciente, o diagnóstico mais provável é de síndrome de",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a) Bartter.",
+        "correta": false,
+        "explicacao": "A síndrome de Bartter cursa com hipercalciúria, ao passo que o paciente apresenta hipocalciúria (ou cálcio baixo/normal) e hipomagnesemia proeminente."
+      },
+      {
+        "letra": "B",
+        "texto": "b) excesso hereditário de mineralocorticoides.",
+        "correta": false,
+        "explicacao": "Hipertensão estaria presente."
+      },
+      {
+        "letra": "C",
+        "texto": "c) excesso adquirido de mineralocorticoide.",
+        "correta": false,
+        "explicacao": "Hipertensão estaria presente."
+      },
+      {
+        "letra": "D",
+        "texto": "d) Gitelman.",
+        "correta": true,
+        "explicacao": "A Síndrome de Gitelman manifesta-se em adolescentes ou adultos jovens com hipocalemia, alcalose metabólica, hipomagnesemia e hipocalciúria característica (diferenciando-se da Síndrome de Bartter), além de pressão arterial normal ou baixa."
+      },
+      {
+        "letra": "E",
+        "texto": "e) Liddle.",
+        "correta": false,
+        "explicacao": "A Síndrome de Liddle cursa com hipertensão arterial grave."
+      }
+    ],
+    "id": "q_1796673496911_49"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher, 38a, queixa-se de dor lombar e em flanco esquerdo, de forte intensidade e febre com calafrios há cinco dias. Antecedentes pessoais: cálculos renais bilaterais com cirurgia de colocação de duplo Jà esquerda há um ano; três internações por infecções urinárias no último ano. Exame físico: regular estado geral, PA=100/64mmHg, FC=116bpm. Ausculta cardíaca e pulmonar normais. Abdômen: massa dolorosa palpável em flanco esquerdo. Exames laboratoriais: Exame de urina: leucócitos >100/campo; hemácias 25/campo, proteína +/4+; numerosas bactérias. Urocultura: Pseudomonas aeruginosa. Realizada tomografia computadorizada de abdômen. O diagnóstico e a conduta inicial, além de antibioticoterapia, são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Pielonefrite aguda, expansão volêmica.",
+        "correta": false,
+        "explicacao": "Há massa palpável e histórico de infecções de repetição, sugerindo complicação anatômica obstrutiva grave."
+      },
+      {
+        "letra": "B",
+        "texto": "Pielonefrite xantogranulomatosa, nefrectomia.",
+        "correta": true,
+        "explicacao": "O quadro de infecções urinárias de repetição por Proteus/Pseudomonas, cálculos renais crônicos e massa renal dolorosa (rim com destruição parenquimatosa inflamatória crônica) caracteriza a pielonefrite xantogranulomatosa, cujo tratamento definitivo é a nefrectomia."
+      },
+      {
+        "letra": "C",
+        "texto": "Carcinoma células renais, nefrectomia.",
+        "correta": false,
+        "explicacao": "A apresentação infecciosa crônica com litíase aponta para processo inflamatório/infeccioso crônico (xantogranulomatosa)."
+      },
+      {
+        "letra": "D",
+        "texto": "Abscesso renal, drenagem percutânea.",
+        "correta": false,
+        "explicacao": "A destruição difusa do parênquima associada a cálculos e infecções de repetição preenche critérios para pielonefrite xantogranulomatosa."
+      }
+    ],
+    "id": "q_1796673496911_50"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Sobre a etiologia da Nefrite Intersticial Aguda (NIA), assinale a afirmativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A NIA induzida por medicamentos é uma reação dose-dependente, sendo mais comum com o uso de altas doses de anti-inflamatórios não esteroides (AINES)",
+        "correta": false,
+        "explicacao": "A NIA por drogas é uma reação de hipersensibilidade (idiossyncrásica), portanto não é dose-dependente."
+      },
+      {
+        "letra": "B",
+        "texto": "Dentre as causas não infecciosas, as doenças autoimunes sistêmicas, como a sarcoidose, são mais prevalentes que as causas medicamentosas.",
+        "correta": false,
+        "explicacao": "As causas medicamentosas são as mais prevalentes disparadas."
+      },
+      {
+        "letra": "C",
+        "texto": "A NIA pode ser uma complicação em pacientes com doença inflamatória intestinal, sendo frequentemente atribuída ao uso de 5-aminossalicilatos, como a mesalazina.",
+        "correta": true,
+        "explicacao": "Aminossalicilatos (como a mesalazina, usados na DII) são conhecidos causadores de nefrite intersticial aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "As infecções bacterianas, especialmente por Streptococcus, são a causa mais comum de NIA, superando as etiologias virais e medicamentosas",
+        "correta": false,
+        "explicacao": "Falso; drogas respondem pela grande maioria dos casos de NIA."
+      }
+    ],
+    "id": "q_1796673496911_51"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Na injúria renal aguda com necrose tubular aguda, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "o sódio urinário se mostra elevado, com valores acima de 60 mEq/L.",
+        "correta": false,
+        "explicacao": "Geralmente é > 40 mEq/L."
+      },
+      {
+        "letra": "B",
+        "texto": "na fase de oligúria, o edema agudo de pulmão é uma complicação grave, que deve ser prevenida com balanço hídrico rigoroso.",
+        "correta": true,
+        "explicacao": "Na fase oligúrica da necrose tubular aguda, a incapacidade de excretar água e solutos expõe o paciente ao risco de sobrecarga volêmica e edema agudo de pulmão, exigindo rigor no balanço hídrico."
+      },
+      {
+        "letra": "C",
+        "texto": "rins de tamanho reduzido e níveis elevados de fósforo são comuns.",
+        "correta": false,
+        "explicacao": "Rins reduzidos sugerem doença renal crônica, não NTA aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "as microvilosidades do túbulo proximal desempenham papel fundamental no controle do cálcio visando à troca pelo potássio e inibindo a bomba de sódio-potássio.",
+        "correta": false,
+        "explicacao": "Fisiologia incorreta."
+      },
+      {
+        "letra": "E",
+        "texto": "a hipopotassemia pode ser um fator de risco à vida, durante a fase de oligúria.",
+        "correta": false,
+        "explicacao": "Na oligúria, o risco é de hiperpotassemia grave."
+      }
+    ],
+    "id": "q_1796673496911_52"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 32 anos é levado à emergência depois que foi encontrado arresponsivo e deitado no chão. Ele foi visto pela última vez há mais de 24 horas. A história é significativa para transtorno por uso de substâncias, mas não há outros problemas médicos. Ao exame físico: o paciente está intubado, em ventilação mecânica, minimamente responsivo, sem alteração neurológica focal; PA: 120 x 75 mmHg, FC: 110 bpm e saturação arterial de 99%; restante dos sinais vitais, abdome e exame cardiopulmonar são normais. Débito urinário < 20 mL/h nas últimas 3 horas. Exames séricos: sódio: 150 mEq/L, potássio: 5,5 mEq/L, cloro: 110 mEq/L, bicarbonato: 16 mEq/L, cálcio: 6,9 mg/dL e fósforo: 5,9 mg/dL; creatinina: 2,8 mg/dL; CPK (creatinofosfoquinase): 40650 U/L. Exames de urina: pH: 5,2; fração de excreção de sódio:< 1%; proteínas: 2+/4; sangue: 4+/4; cilindros granulares; leucócitos: 3/campo e hemácias: 1/campo. Perfil toxicológico é positivo para cocaína e opiáceos. A conduta correta, nesse momento, é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "glicose intravenosa a 5%.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "gluconato de cálcio intravenoso.",
+        "correta": false,
+        "explicacao": "Embora o cálcio esteja baixo, o foco imediato na rabdomiólise com hiperpotassemia e acidose é a expansão volêmica vigorosa."
+      },
+      {
+        "letra": "C",
+        "texto": "hemodiálise.",
+        "correta": false,
+        "explicacao": "A indicação primária é ressuscitação volêmica agressiva."
+      },
+      {
+        "letra": "D",
+        "texto": "naloxona intravenosa.",
+        "correta": false,
+        "explicacao": "O paciente já está intubado e ventilado na emergência."
+      },
+      {
+        "letra": "E",
+        "texto": "solução salina 0,9% intravenosa.",
+        "correta": true,
+        "explicacao": "O paciente apresenta rabdomiólise grave (CPK > 40.000) com lesão renal aguda e hipotensão/desidratação implícita pelo tempo de solo. A prioridade absoluta é a expansão volêmica agressiva com solução salina isotônica."
+      }
+    ],
+    "id": "q_1796673496911_53"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma paciente de 70 anos foi internada por sintomas de astenia, hiporexia, náuseas e redução do débito urinário. Estava lúcida, mas um pouco lentificada. O exame clínico demonstrou flapping e hiperreflexia difusa. Estava estável hemodinamicamente, com membros aquecidos, porém com cianose bilateral na planta dos pés. O exame laboratorial revelava disfunção renal aguda com leucocitose sem desvio à esquerda. Eosinófilos: 990 células/mm3. A urina apresentava coloração avermelhada, sugerindo hematúria franca justificada pelo uso de anticoagulante profilático devido a alto risco trombótico. A paciente era portadora de câncer de estômago em atividade, ficando acamada a maior parte do tempo, com investigação para carcinomatose peritoneal. Sobre o quadro descrito, é correto afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "o diagnóstico pode ser sugerido com fissuras preenchidas por colesterol em arteríolas da biópsia de pele;",
+        "correta": true,
+        "explicacao": "O quadro é de doença ateroembólica (após manipulação ou espontânea em anticoagulados/ateroscleróticos), apresentando eosinofilia, livedo/cianose em artelhos (pés roxos), insuficiência renal e histórico de anticoagulação. O diagnóstico definitivo ou sugestivo mostra cristais de colesterol em arteríolas."
+      },
+      {
+        "letra": "B",
+        "texto": "biópsia renal deve ser feita mesmo sem proteinúria significativa, preferencialmente antes da introdução de terapia substitutiva renal;",
+        "correta": false,
+        "explicacao": "Geralmente evitada se há diagnóstico clínico evidente de ateroembolismo."
+      },
+      {
+        "letra": "C",
+        "texto": "eosinofilia com tumor pode sugerir doença metastática avançada, motivando a pesquisa de trombose de veia renal bilateral (principal hipótese);",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "a nefrite intersticial aguda pelo uso do anticoagulante pode ser diagnosticada com a presença de hematúria, proteinúria franca (acima de 1 g/dia) e eosinofilúria;",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "o uso do corticoide é indicado por mitigar os sintomas e dar tempo para a investigação do quadro atual e da carcinomatose peritoneal.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_54"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 38a, encontra-se no terceiro dia após uma cirurgia bariátrica realizada sem intercorrências. Apresenta redução progressiva na diurese (395 mL nas últimas 24h, cor acastanhada e com grumos). Usou analgésico e cefalotina no pós-operatório. Sinais vitais: PA= 130 x 82 mmHg, FC= 72 bpm. Exame físico: hidratado, corado, exame do abdome normal. Exames complementares: creatinina= 3,0 mg/dL; ureia= 72 mg/dL; K= 5,8 mEq/L; Exame sumário de urina: densidade 1.020; hemoglobina ++++/4; hemácias e leucócitos 3 células/campo; proteínas +/4. O DIAGNÓSTICO DA LESÃO RENAL AGUDA E A CONDUTA SÃO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Rabdomiólise, expandir volemia.",
+        "correta": false,
+        "explicacao": "O uso de cefalotina (cefalosporina de 1ª geração) em altas doses no pós-operatório está associado a Necrose Tubular Aguda (NTA) tóxica, manifestada por urina escura com fita positiva para sangue (pseudohamaturia/hemoglobina livre ou pigmentos) sem hematúria microscópica significativa."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefrotoxicidade, suspender medicamentos.",
+        "correta": true,
+        "explicacao": "A cefalotina é amplamente conhecida por causar necrose tubular aguda (NTA) tóxica direta, cursando com IRA oligúrica, urina escura e positividade para sangue na fita sem hemácias ao microscópio. A conduta é suspender a droga nefrotóxica e suporte."
+      },
+      {
+        "letra": "C",
+        "texto": "Obstrução dos rins, trocar sonda vesical.",
+        "correta": false,
+        "explicacao": "Incompatível com o sumário de urina e histórico."
+      },
+      {
+        "letra": "D",
+        "texto": "Infecção urinária, prescrever antibiótico empírico.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_55"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Foram avaliados 5 pacientes com diferentes formas de nefropatia. A análise do exame de urina mostrou diferentes formas de cilindrúria, cujo significado clínico mais provável é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cilindros granulosos; Significado Clínico necrose tubular aguda",
+        "correta": true,
+        "explicacao": "Cilindros granulosos (muitas vezes marrons/pigmentados) são o achado clássico e mais característico da necrose tubular aguda (NTA)."
+      },
+      {
+        "letra": "B",
+        "texto": "Cilindros leucocitários; Significado Clínico síndrome nefrótica",
+        "correta": false,
+        "explicacao": "Cilindros leucocitários indicam infecção ou inflamação (nefrite/pielonefrite), não síndrome nefrótica."
+      },
+      {
+        "letra": "C",
+        "texto": "Cilindros hialinos; Significado Clínico pielonefrite",
+        "correta": false,
+        "explicacao": "Cilindros hialinos são inespecíficos ou associados a desidratação/esforço."
+      },
+      {
+        "letra": "D",
+        "texto": "Cilindros gordurosos; Significado Clínico síndrome nefrítica",
+        "correta": false,
+        "explicacao": "Cilindros gordurosos são clássicos da síndrome nefrótica."
+      },
+      {
+        "letra": "E",
+        "texto": "Cilindros hemáticos; Significado Clínico nefrite intersticial aguda",
+        "correta": false,
+        "explicacao": "Cilindros hemáticos indicam glomerulonefrite."
+      }
+    ],
+    "id": "q_1796673496911_56"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Várias drogas e toxinas causam obstrução renal intratubular induzida por cristais. São exemplos, EXCETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Sinvastatina.",
+        "correta": true,
+        "explicacao": "A sinvastatina pode causar miopatia e rabdomiólise (indiretamente gerando mioglobina, que causa obstrução), mas não causa cristalúria obstrutiva direta. Aciclovir, sulfonamidas, ciprofloxacino e megadose de vitamina C formam cristais intratubulares diretos."
+      },
+      {
+        "letra": "B",
+        "texto": "Aciclovir.",
+        "correta": false,
+        "explicacao": "Causa cristalúria e obstrução intratubular."
+      },
+      {
+        "letra": "C",
+        "texto": "Sulfonamida.",
+        "correta": false,
+        "explicacao": "Causa cristalúria clássica."
+      },
+      {
+        "letra": "D",
+        "texto": "Ciprofloxacino.",
+        "correta": false,
+        "explicacao": "Pode precipitar em meio alcalino formando cristais."
+      },
+      {
+        "letra": "E",
+        "texto": "Vitamina C (megadose).",
+        "correta": false,
+        "explicacao": "Metabolizada em oxalato, gerando cristais de oxalato de cálcio e obstrução."
+      }
+    ],
+    "id": "q_1796673496911_57"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A tríade rash cutâneo, febre e eosinofilia ocorre em",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "80% dos casos de síndrome de Sézary.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "10% dos casos de micose fungoide.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "60% dos casos de nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "A tríade clássica completa (febre, rash e eosinofilia) é infrequente, ocorrendo em menos de 10% a 15% dos casos de nefrite intersticial aguda alérgica."
+      },
+      {
+        "letra": "D",
+        "texto": "10% dos casos de nefrite intersticial aguda.",
+        "correta": true,
+        "explicacao": "Embora seja a tríade clássica descrita para nefrite intersticial aguda induzida por drogas, ela é rara na prática, presente em aproximadamente 10% dos pacientes."
+      },
+      {
+        "letra": "E",
+        "texto": "60% dos casos de micose fungoide.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_58"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente de 58 anos é admitido em hospital terciário com suspeita de abdômen agudo obstrutivo. Durante o atendimento ele informa que é portador de diabetes mellitus e hipertensão arterial há 22 anos, mas que também apresenta um problema nos rins, sendo que os mesmos funcionam 50%. Está normotenso e hidratado, mas com muita dor abdominal. Baseado nesse caso, assinale a melhor conduta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Solicitar tomografia com contraste.",
+        "correta": false,
+        "explicacao": "Paciente tem DRC prévia (função renal 50%) e diabetes, sendo de alto risco para nefropatia por contraste."
+      },
+      {
+        "letra": "B",
+        "texto": "Solicitar ultrassom de abdômen total.",
+        "correta": false,
+        "explicacao": "Embora seguro, a suspeita de abdômen agudo obstrutivo geralmente requer tomografia, mas exigiria preparo nefrotetivor/hidratação."
+      },
+      {
+        "letra": "C",
+        "texto": "Administrar soro glicofisiológico 3 ml/kg/hora antes da tomografia com contraste.",
+        "correta": false,
+        "explicacao": "Usa-se soro fisiológico ou bicarbonato, não glicofisiológico rotineiramente."
+      },
+      {
+        "letra": "D",
+        "texto": "Administrar soro fisiológico 420 ml + bicarbonato de sódio 80 ml antes de realizar a tomografia com contraste.",
+        "correta": true,
+        "explicacao": "Para pacientes com alto risco de nefropatia por contraste (DRC + diabetes), a administração profilática de solução alcalinizante (bicarbonato de sódio em soro fisiológico) antes do exame iodado é uma conduta consagrada e recomendada."
+      }
+    ],
+    "id": "q_1796673496911_59"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 32 anos de idade, previamente hígido, há 7 dias com cefaleia frontal associada a coriza purulenta e alguns episódios febris, procurou o pronto-socorro, onde recebeu prescrição de amoxicilina para tratamento de sinusite bacteriana. Após início do tratamento, percebeu melhora do quadro respiratório e surgimento de rash cutâneo, com prurido, náuseas e diminuição do volume urinário. Procurou novamente atendimento médico, onde foi verificada creatinina = 1,6 mg/dL e eosinofilia. Para tratar a causa que provocou a lesão renal, a conduta apropriada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Imunossupressão com ciclofosfamida",
+        "correta": false,
+        "explicacao": "Desnecessária para NIA induzida por drogas."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspensão da amoxicilina",
+        "correta": true,
+        "explicacao": "A nefrite intersticial aguda foi desencadeada pela amoxicilina. A conduta primordial para tratar a causa é a suspensão imediata do medicamento ofensivo."
+      },
+      {
+        "letra": "C",
+        "texto": "Plasmaférese",
+        "correta": false,
+        "explicacao": "Indicada em vasculites graves ou LES, não em NIA medicamentosa simples."
+      },
+      {
+        "letra": "D",
+        "texto": "Tratamento com loratadina",
+        "correta": false,
+        "explicacao": "Ant-histamínico trata o prurido/rash, mas não a lesão renal intersticial."
+      }
+    ],
+    "id": "q_1796673496911_60"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 24 anos é resgatado por bombeiros após soterramento. Recebeu, no local do resgate, infusão endovenosa de 4L de solução salina, chegando ao hospital cerca de seis horas após o acidente. Na entrada: consciente e orientado, PA=135 x 85 mmHg, múltiplas fraturas e traumatismo fechado de tórax e abdômen, sem outros achados ao exame físico. Ultrassonografia focada para o trauma resultou negativa. Diurese=1 mL/Kg/h. Exames de entrada: CPK=27.000 U/L; creatinina=2,5 mg/dL; ureia=57 mg/dL; Na=133 mEq/L; K=6,2 mEq/L; cálcio iônico=3,5 mg/dL; fósforo=7,3 mg/dL; cloro=114 meq/L; pH=7,23; bicarbonato=18 mEq/L. Eletrocardiograma sem alterações. A melhor conduta a ser tomada neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Furosemida e correção da hipocalcemia.",
+        "correta": false,
+        "explicacao": "O cálcio está baixo (hipocalcemia), mas a prioridade na rabdomiólise é a expansão contínua."
+      },
+      {
+        "letra": "B",
+        "texto": "Alcalinização da urina e correção da hipocalcemia.",
+        "correta": false,
+        "explicacao": "O cálcio sérico total/iônico baixo na fase oligúrica/aguda da rabdomiólise decorre da deposição tecidual de fosfato de cálcio; a correção agressiva de cálcio assintomático não é recomendada pelo risco de calcificação metastática."
+      },
+      {
+        "letra": "C",
+        "texto": "Hemodiálise e solução polarizante.",
+        "correta": false,
+        "explicacao": "Embora o K+ esteja 6,2, há diurese mantida (1 mL/kg/h) e o paciente estável sem alterações no ECG, permitindo manejo clínico inicial."
+      },
+      {
+        "letra": "D",
+        "texto": "Hidratação endovenosa com soro isotônico e furosemida.",
+        "correta": true,
+        "explicacao": "Mantém-se a hidratação vigorosa para garantir débito urinário elevado e proteção tubular na rabdomiólise."
+      }
+    ],
+    "id": "q_1796673496911_61"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma paciente de 43 anos apresenta-se com um quadro de febre, mal-estar e erupção cutânea de início há 1 semana. Nega alterações na coloração da urina. Há aproximadamente 3 semanas, fez uso de nimesulida e amoxicilina pelo período de 1 semana por uma provável sinusite. Ao exame, a pressão arterial é de 162 por 90 mmHg e há presença de edema periorbital e em membros inferiores. Registra-se a ausência de dor à punho-percussão bilateralmente. Os exames laboratoriais identificam uréia de 62 mg/dL e creatinina de 2,1 mg/dL, além da presença de eosinofilia no hemograma. EAS indica hematúria microscópica, aumento dos leucocitos e cilindros leucocitários. Não há crescimento bacteriano na cultura de urina. A proteinúria em urina de 24 horas registra 1,8 g de proteínas. Ultrassonografia indica rins de tamanho normal, ecogenicidade preservada e ausência de hidronefrose. A causa mais provável de acometimento renal nessa paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nefropatia membranosa",
+        "correta": false,
+        "explicacao": "Incompatível com febre, rash e eosinofilia."
+      },
+      {
+        "letra": "B",
+        "texto": "pioelonefrite aguda",
+        "correta": false,
+        "explicacao": "Urocultura negativa e eosinofilia afastam pielonefrite."
+      },
+      {
+        "letra": "C",
+        "texto": "nefrite intersticial",
+        "correta": true,
+        "explicacao": "O uso prévio de AINE (nimesulida) e antibiótico, associado a febre, rash, eosinofilia, insuficiência renal aguda, cilindros leucocitários e urocultura negativa, define Nefrite Intersticial Aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "nefropatia por IgA",
+        "correta": false,
+        "explicacao": "Incompatível com a eosinofilia e rash."
+      },
+      {
+        "letra": "E",
+        "texto": "amiloidose renal",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_62"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 45 anos, apresenta febre há 2 dias associada à erupção cutânea difusa. Há 7 dias recebeu o diagnóstico de amigdalite bacteriana. Desde então, está em uso de amoxicilina clavulanato e cetoprofeno via oral. Exame físico: PA 145 x 95 mmHg, FC 56 bpm. Exames laboratoriais: Hb 11,4 g/dL, Ht 34 %, leucocitos 6.000/mL, plaquetas 210.000/mL, creatinina 2,2 mg/dL (creatinina prévia de 0,9 mg/dL há 2 meses), potássio 5,4 mmol/L, urina rotina: glicose 300mg/dL, células epiteliais 2+, leucocitos 100 por campo (VR<10), hemácias 2 por campo (VR<5), cilindros granulosos. Relação proteína creatinina na urina 180 mg/g. Dosagens de C3: 1,2 g/L (VR: 0,9 - 1,7) e C4: 0,20 g/L (VR: 0,12-0,36). Ultrassonografia renal: aumento do volume e da ecogenicidade do parênquima renal bilateralmente. Em qual estrutura renal as alterações histológicas se concentram, pensando na hipótese diagnóstica mais provável do caso acima?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mácula densa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Túbulo interstício.",
+        "correta": true,
+        "explicacao": "A hipótese diagnóstica é Nefrite Intersticial Aguda (NIA) induzida por drogas (AINE/antibiótico), cujas alterações histológicas inflamatórias e edematosas se concentram primariamente no interstício renal e nos túbulos."
+      },
+      {
+        "letra": "C",
+        "texto": "Cápsula de Bowman.",
+        "correta": false,
+        "explicacao": "Acomete glomérulos, não o interstício."
+      },
+      {
+        "letra": "D",
+        "texto": "Célula podócito.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_63"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Durante seu estágio na interconsulta da Nefrologia você é solicitado para orientar sobre prevenção de nefropatia do contraste. O paciente é um homem de 57 anos, com diabetes mellitus tipo 2, internado para a Cardiologia, e será submetido a cateterismo cardíaco. Ele tem uma creatinina sérica de 2,7 mg/dl e uma relação albumina/creatinina urinária de 1000 mg/g. Está em uso de furosemida, anlodipina, hidralazina e monocordil. Qual das seguintes afirmações é a melhor orientação para a prevenção da nefropatia por contraste nesse caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Suspender os anti-hipertensivos e iniciar hidratação com soro fisiológico 0,5 ml/kg/hora a cada 24 horas.",
+        "correta": false,
+        "explicacao": "Taxa de infusão inadequada."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspender o diurético e iniciar solução bicarbonatada com 3 ml/kg em bomba de infusão por 1 hora antes do procedimento; após o mesmo, retornar a infusão na dose de 1 ml/kg por hora nas próximas 6 horas.",
+        "correta": false,
+        "explicacao": "Esquema incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender os anti-hipertensivos, iniciar hidratação com soro fisiológico na dose de 1 ml/kg por hora por 12 horas antes e depois do procedimento, associando n-acetilcisteína 600 mg via oral de 12 em 12 horas.",
+        "correta": false,
+        "explicacao": "Não é necessário suspender todos os anti-hipertensivos (apenas drogas nefrotóxicas/diuréticos se depleção), e a NAC não é obrigatória."
+      },
+      {
+        "letra": "D",
+        "texto": "Suspender o diurético e iniciar hidratação com soro ao meio (soro fisiológico e soro glicosado) na dose de 1 ml/kg por hora por 12 horas antes do procedimento.",
+        "correta": true,
+        "explicacao": "A suspensão de diuréticos (furosemida) para evitar depleção volêmica e a hidratação venosa pré e pós-procedimento com soro isotônico (ou solução adequada) constituem as medidas fundamentais para prevenir a nefropatia induzida por contraste."
+      }
+    ],
+    "id": "q_1796673496911_64"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Paciente de 70 anos após realização de um cateterismo cardíaco por um Infarto agudo do miocárdio desenvolveu uma insuficiência renal induzida pelo contraste radiológico. Em relação a nefropatia associada ao contraste (NAC), é INCORRETO afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a doença renal crônica preexistente e a repetição de outro exame contrastado em menos de 72 horas são fatores de risco para nefropatia associada ao contraste.",
+        "correta": false,
+        "explicacao": "Esta afirmação é verdadeira (fatores de risco clássicos)."
+      },
+      {
+        "letra": "B",
+        "texto": "pacientes com risco aumentado de lesão renal pelo contraste devem receber solução com manitol previamente ao exame contrastado pela superioridade comprovada em relação a outros métodos na prevenção da NAC.",
+        "correta": true,
+        "explicacao": "Esta afirmação é FALSA (incorreta), pois o manitol não tem superioridade comprovada e não é recomendado rotineiramente, sendo superior a hidratação com soro fisiológico. Logo, esta é a resposta correta para a questão que pede a incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "a nefropatia induzida pelo contraste é definida como aumento de, pelo menos, 0,5 mg/dl ou 25% da creatinina basal dentro de 2 a 5 dias após a exposição ao contraste.",
+        "correta": false,
+        "explicacao": "Esta afirmação é verdadeira."
+      },
+      {
+        "letra": "D",
+        "texto": "o sumário de urina na NAC pode mostrar achados clássicos de necrose tubular aguda (NTA), incluindo cilindros marrons granulares e grosseiros, cilindros de células epiteliais e células epiteliais livres.",
+        "correta": false,
+        "explicacao": "Esta afirmação é verdadeira."
+      },
+      {
+        "letra": "E",
+        "texto": "a maioria dos pacientes com nefropatia relacionada ao contraste radiológico são não oligúricos.",
+        "correta": false,
+        "explicacao": "Esta afirmação é verdadeira."
+      }
+    ],
+    "id": "q_1796673496911_65"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Na nefropatia pela anemia falciforme,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "alteração glomerular mais frequente observada é a glomerulopatia membranosa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "necrose papilar renal, decorrente da oclusão dos capilares glomerulares, apesar de bastante frequente, costuma ser assintomática.",
+        "correta": false,
+        "explicacao": "A necrose papilar decorre da oclusão dos vasa recta na medula, e não dos capilares glomerulares."
+      },
+      {
+        "letra": "C",
+        "texto": "disfunção tubular renal manifesta-se tipicamente pelo defeito na produção de anidrase carbônica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "alteração da capacidade de concentração urinária que manifesta-se com poliúria, noctúria, e susceptibilidade à desidratação é uma manifestação típica.",
+        "correta": true,
+        "explicacao": "A falcemia causa hipóxia medular renal, danificando os vasa recta e prejudicando o mecanismo de contracorrente, o que resulta em hipostenúria (incapacidade de concentrar a urina), manifestando-se com poliúria, noctúria e desidratação."
+      }
+    ],
+    "id": "q_1796673496911_66"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um adulto jovem, com queixas de fraqueza muscular, cãibras e fadiga, recebe o diagnóstico de uma doença tubular renal genética que afeta o túbulo distal do néfron, causando hipocalemia e hipomagnesemia, além de hipocalciúria, na ausência de hipertensão arterial sistêmica. Nesse caso, o diagnóstico é de síndrome de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Liddle",
+        "correta": false,
+        "explicacao": "Liddle cursa com hipertensão."
+      },
+      {
+        "letra": "B",
+        "texto": "Bartter",
+        "correta": false,
+        "explicacao": "Bartter cursa com hipercalciúria."
+      },
+      {
+        "letra": "C",
+        "texto": "Fanconi",
+        "correta": false,
+        "explicacao": "Acomete o túbulo proximal."
+      },
+      {
+        "letra": "D",
+        "texto": "Gitelman",
+        "correta": true,
+        "explicacao": "A Síndrome de Gitelman afeta o túbulo distal (cotransportador Na-Cl), cursando com hipocalemia, alcalose metabólica, hipomagnesemia e hipocalciúria marcantes, sem hipertensão."
+      }
+    ],
+    "id": "q_1796673496911_67"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Considerando-se as causas de hematúria com origem no trato urinário alto, o uso de antibióticos sugere relação com",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "necrose papilar.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "formação de cálculos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "cistite química.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "cistite actínica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "nefrite intersticial.",
+        "correta": true,
+        "explicacao": "O uso de antibióticos é uma das causas principais de nefrite intersticial aguda, que cursa com inflamação renal e pode apresentar hematúria microscópica de origem alta (além de leucocitúria/eosinofilúria)."
+      }
+    ],
+    "id": "q_1796673496911_68"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Pacientes que fazem uso de lítio para tratamento de doença psiquiátrica crônica devem ter seus níveis de lítio monitorizados com frequência para antever efeitos colaterais, sendo o mais comum, em nível renal:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "glomerulonefrite eosinofílica aguda",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "nefrite túbulo intersticial alérgica",
+        "correta": false,
+        "explicacao": "Embora o lítio cause nefrite intersticial crônica, o efeito colateral funcional mais comum e clássico é o diabetes insipidus nefrogênico."
+      },
+      {
+        "letra": "C",
+        "texto": "diabetes insipidus nefrogênico",
+        "correta": true,
+        "explicacao": "O efeito colateral renal mais comum do uso crônico de lítio é a resistência ao ADH nos túbulos coletores, levando ao diabetes insipidus nefrogênico."
+      },
+      {
+        "letra": "D",
+        "texto": "necrose tubular aguda",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_69"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Em quadros de Nefrite Intersticial Aguda, a tríade de febre, rash e artralgias é mais relacionada ao uso de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Anti-inflamatórios não estereoidais (AINE’s)",
+        "correta": false,
+        "explicacao": "AINEs causam NIA, mas frequentemente sem o componente alérgico sistêmico clássico (rash/febre/artralgia é mais clássico de antibióticos betalactâmicos ou outras drogas)."
+      },
+      {
+        "letra": "B",
+        "texto": "Anticonvulsivantes",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Beta-lactâmicos",
+        "correta": true,
+        "explicacao": "A tríade clássica de febre, rash cutâneo e artralgias (reação de hipersensibilidade) é descrita com maior frequência no contexto do uso de antibióticos beta-lactâmicos (penicilinas)."
+      },
+      {
+        "letra": "D",
+        "texto": "Sulfas",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_70"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Em relação à rabdomiólise induzida por drogas, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "colchicina e ciclosporina são miotoxinas.",
+        "correta": true,
+        "explicacao": "Tanto a colchicina quanto ciclosporina são reconhecidas por causar miotoxicidade e podem predispor à rabdomiólise."
+      },
+      {
+        "letra": "B",
+        "texto": "miotoxicidade por cocaína não está relacionada ao grau de intoxicação.",
+        "correta": false,
+        "explicacao": "Está relacionada à isquemia e hipertermia."
+      },
+      {
+        "letra": "C",
+        "texto": "miotoxicidade por estatinas não está relacionada com o estado de hidratação.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "miotoxicidade por etanol é potencializada pela alta ingestão de carboidratos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "uso de derivado da anfetamina (ecstasy) não está associado à rabdomiólise.",
+        "correta": false,
+        "explicacao": "Ecstasy está fortemente associado à rabdomiólise (por hipertermia e agitação)."
+      }
+    ],
+    "id": "q_1796673496911_71"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma mulher de 28 anos, previamente higida, foi à UPA no dia 10 de abril de 2019 queixando-se de disúria, dor no flanco direito e febre (38,4°C). O exame de urina revelou 54 piócitos/campo, 13 hemácias/campo e presença de bastonetes Gram negativo. Optou-se pelo tratamento ambulatorial com ciprofloxacino. Evoluiu com melhora dos sintomas e da febre após 48h do uso do medicamento. No dia 14 de abril, retornou à UPA com queixa de prurido generalizado, recidiva da febre e edema de membros inferiores. Ao exame físico, apresentava PA 120/70mmHg, FC 89bpm, FR 17irpm, SpO2 em ar ambiente 97%. Edema maleolar bilateral depressivel. O restante do exame físico não apresentava anormalidades. Exames de laboratório: Em 10/04/2019: Hb 13,1 g/dL; LG 15.800/mm³; NS 11.570/mm³; Linf 2.450/mm³; Eos 360/mm³; Plq 178.000/mm³; Creat 1,1mg/dL; Ureia 23mg/dL. Urocultura: Escherichia coli, 100.000UFC/mL, resistente a ampicilina; sensivel a ciprofloxacino, nitrofurantoina, cefalexina, ceftriaxona, sulfametoxazol-trimetoprim e amoxicilina clavulanato. Em 14/04/2019: Hb 13,5g/dL; LG 11.800/mm³; NS 6.570/mm³; Linf 2.890/mm³; Eos 1.550/mm³; Plq 160.000/mm³, Creat 2,5mg/dL; Ureia 32mg/dL; K+ 5,2mEq Considerando o diagnóstico mais provável, a conduta imediata MAIS ADEQUADA é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "manter o ciprofloxacino e adicionar a hidrocortisona.",
+        "correta": false,
+        "explicacao": "O ciprofloxacino deve ser suspenso por ser o agente causal."
+      },
+      {
+        "letra": "B",
+        "texto": "substituir o ciprofloxacino por ceftriaxona e adicionar a hidrocortisona.",
+        "correta": false,
+        "explicacao": "A infecção urinária inicial já havia sido tratada/resolvida, e a nova droga não deve ser outro betalactâmico/quinolona se houver reação cruzada, sendo preferida a troca por outra classe sensível (como nitrofurantoína)."
+      },
+      {
+        "letra": "C",
+        "texto": "substituir o ciprofloxacino por nitrofurantoina.",
+        "correta": true,
+        "explicacao": "O quadro é de nefrite intersticial aguda alérgica por ciprofloxacino (eosinofilia acentuada de 1.550, piora da função renal, febre e prurido após introdução da droga). A conduta imediata é suspender o ciprofloxacino e substituí-lo por outro antibiótico sensível caso ainda haja necessidade de cobertura (como nitrofurantoína)."
+      },
+      {
+        "letra": "D",
+        "texto": "substituir o ciprofloxacino por sulfametoxazol-trimetoprim.",
+        "correta": false,
+        "explicacao": "Sulfas também podem causar nefrite intersticial."
+      }
+    ],
+    "id": "q_1796673496911_72"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "As papilas renais são estruturas cônicas localizadas no ápice das pirâmides renais, desempenhando um papel crucial na excreção da urina. Em relação à anatomia das papilas renais, qual das seguintes afirmações está CORRETA?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "As papilas renais se projetam para o córtex renal, onde se conectam com os néfrons.",
+        "correta": false,
+        "explicacao": "As papilas projetam-se para os cálices menores na medula/pelve, não para o córtex."
+      },
+      {
+        "letra": "B",
+        "texto": "Cada papila renal é perfurada por diversos orifícios, formando a área crivosa, por onde a urina é drenada para os cálices renais menores.",
+        "correta": true,
+        "explicacao": "O ápice de cada papila renal possui pequenos orifícios (área crivosa/area cribrosa) por onde os ductos coletores esvaziam a urina diretamente nos cálices renais menores."
+      },
+      {
+        "letra": "C",
+        "texto": "As papilas renais são revestidas por epitélio de transição, o mesmo tipo de epitélio que reveste a bexiga urinária.",
+        "correta": false,
+        "explicacao": "O epitélio de transição (urotélio) reveste a pelve renal e os ureteres, mas os ductos e ápice papilar têm epitélio diferente."
+      },
+      {
+        "letra": "D",
+        "texto": "As papilas renais são altamente vascularizadas, recebendo sangue diretamente das artérias renais.",
+        "correta": false,
+        "explicacao": "A medula renal possui baixa irrigação (vasa recta) em comparação ao córtex."
+      },
+      {
+        "letra": "E",
+        "texto": "As papilas renais são responsáveis pela produção de renina, hormônio que regula a pressão arterial.",
+        "correta": false,
+        "explicacao": "A renina é produzida pelas células justaglomerulares no córtex (arteríola aferente)."
+      }
+    ],
+    "id": "q_1796673496911_73"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher de 66 anos, diabética, está internada na enfermaria para tratamento de pielonefrite aguda com ceftriaxone IV há sete dias. Estava afebril há três dias, porém apresentou dois picos febris nas últimas 24 horas. Urocultura da admissão: Escherichia coli 106 UFC (sensível a ampicilina, ceftriaxona, piperacilina-tazobactam, meropenem e amicacina). Os exames complementares são apresentados na tabela: A conduta mais adequada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Substituir ceftriaxone por ampicilina.",
+        "correta": false,
+        "explicacao": "Incompatível com o perfil de sensibilidade e piora."
+      },
+      {
+        "letra": "B",
+        "texto": "Substituir ceftriaxone por piperacilina-tazobactam.",
+        "correta": false,
+        "explicacao": "O paciente desenvolveu insuficiência renal aguda (creatinina subiu para 2,5) e leucocitose/eosinofilia/picos febris secundários ao uso prolongado da droga (ou falha), mas avaliando o contexto de nefrite intersticial ou superinfecção, suspender a droga agressor/avaliar NIA é mandatório."
+      },
+      {
+        "letra": "C",
+        "texto": "Manter ceftriaxone por mais três dias.",
+        "correta": false,
+        "explicacao": "O paciente piorou clinicamente (febre) e laboratorialmente (creatinina de 1,1 para 2,5)."
+      },
+      {
+        "letra": "D",
+        "texto": "Suspender ceftriaxone.",
+        "correta": true,
+        "explicacao": "A creatinina subiu expressivamente (de 1,1 para 2,5) após 7 dias de ceftriaxona, com picos febris e eosinofilia relativa, sugerindo nefrite intersticial aguda alérgica induzida pelo antibiótico, sendo necessário suspender o fármaco."
+      }
+    ],
+    "id": "q_1796673496911_74"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Mulher, 50 anos, queixa-se de cafaleia holocraniana diária há 4 meses, de moderada intensidade, pulsátil, sem fatores de melhora ou piora, associada a dor abdominal em flancos e episódios esporádicos de hematúria macroscópica. Antecedente familiar de pai, irmãos e tios em terapia dialítica. Exames laboratoriais: Cr 1,1 mg/dL, Ur: 44 mg/dL, Na: 138 mEq/L, k: 4,0 MeQ/l. Urina rotina-densidade: 1015; hemácias: 200/campo; leucócitos: 10/campo; cilindros: hemáticos. Ultrassonografia de abdome: 4 cistos renais à direita e 6 cistos renais à esquerda. Qual o exame mais apropriado nesse momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Angiorressonância de encéfalo.",
+        "correta": true,
+        "explicacao": "A paciente apresenta quadro sugestivo de Doença Renal Policística Autossômica Dominante (DRPAD) com forte histórico familiar em diálise. Cerca de 10-20% dos pacientes com DRPAD possuem aneurismas intracranianos (aneurismas saculares/berry), justificando a realização de rastreio com angiorressonância magnética de encéfalo devido à cefaleia crônica."
+      },
+      {
+        "letra": "B",
+        "texto": "Pesquisa de dismorfismo urinário.",
+        "correta": false,
+        "explicacao": "Desnecessário dado o contexto genético e ultrassonográfico evidente."
+      },
+      {
+        "letra": "C",
+        "texto": "Pesquisa de anticorpos antinucleares.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Tomografia de abdome com contraste.",
+        "correta": false,
+        "explicacao": "Evitada pelo risco de nefrotoxicidade em rins já comprometidos poliquisticamente."
+      }
+    ],
+    "id": "q_1796673496911_75"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Sobre os diuréticos, seus mecanismos e efeitos colaterais, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A síndrome de Bartter é uma tubulopatia hereditária que simula uma intoxicação por furosemida.",
+        "correta": true,
+        "explicacao": "A síndrome de Bartter afeta o transportador Na-K-2Cl no ramo espesso ascendente da alça de Henle (mesmo alvo da furosemida), simulando clinicamente e bioquimicamente uma intoxicação crônica por diuréticos de alça."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidroclorotiazida, indapamida e clortalidona possuem efeito tiazídico sobre o túbulo distal, inibindo a reabsorção sódio-cloro local. Pela natriurese, geram hipercalciúria compensatória, o que pode potencializar a formação de cálculos urinários de cálcio.",
+        "correta": false,
+        "explicacao": "Tiazídicos causam hipocalciúria, e não hipercalciúria."
+      },
+      {
+        "letra": "C",
+        "texto": "A espironolactona atua no túbulo distal como antagonista da aldosterona. Tem como principal efeito colateral a alcalose metabólica hipercalêmica.",
+        "correta": false,
+        "explicacao": "Espironolactona causa acidose metabólica hipercalêmica (por inibir a excreção de H+ e K+)."
+      },
+      {
+        "letra": "D",
+        "texto": "A acetazolamida é um agonista da anidrase carbônica, gerando natriurese em troca de reabsorção de bicarbonato. É bem indicada em pacientes hipervolêmicos em acidose metabólica.",
+        "correta": false,
+        "explicacao": "A acetazolamida é inibidora da anidrase carbônica e causa acidose metabólica hiperclorêmica, não sendo indicada para pacientes já em acidose."
+      },
+      {
+        "letra": "E",
+        "texto": "A furosemida e bumetanida são diuréticos de alça que inibem a reabsorção sódio-potássio-cloro na alça ascendente de Henle. Como efeitos colaterais, têm-se hipocalemia, hipercalcemia, hipernatremia e acidose metabólica hiperclorêmica.",
+        "correta": false,
+        "explicacao": "Diuréticos de alça causam hipocalcemia (aumentam a excreção de cálcio), e não hipercalcemia."
+      }
+    ],
+    "id": "q_1796673496911_76"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Assinale a alternativa correta quanto à ação dos diuréticos:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os diuréticos de alça atuam no segmento espesso ascendente da alça de Henle, inibindo o transportador Na+ K+ 2Cl-. Hipocalemia, contração do volume e acidose metabólica são efeitos colaterais dessa classe de diuréticos.",
+        "correta": true,
+        "explicacao": "Os diuréticos de alça inibem o cotransportador Na+-K+-2Cl- no ramo ascendente espesso da alça de Henle. Seus efeitos colaterais incluem hipocalemia, contração de volume e alcalose metabólica (hipoclorêmica), além de hipomagnesemia e hipocalcemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Manitol e acetazolamida atuam no túbulo proximal e são exemplos de diuréticos potentes.",
+        "correta": false,
+        "explicacao": "Manitol é diurético osmótico (atua na alça e proximal), mas os diuréticos de alça são os mais potentes."
+      },
+      {
+        "letra": "C",
+        "texto": "Tratamento concomitante com anti-inflamatórios não hormonais e inibidores seletivosda COX-2 reduz a excreção de NaCl induzida por prostaglandinas, e é uma causa de resistência aos diuréticos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "A furosemida e a indapamida são exemplos de diuréticos que atuam no segmentoespesso ascendente da alça de Henle.",
+        "correta": false,
+        "explicacao": "Indapamida é um diurético tiazídico-like que atua no túbulo distal."
+      },
+      {
+        "letra": "E",
+        "texto": "As células principais dos ductos coletores corticais reabsorvem potássio e secretamsódio sob o efeito da aldosterona, concentração plasmática de potássio, fluxo urinário e oferta distal de sódio.",
+        "correta": false,
+        "explicacao": "As células principais reabsorvem sódio e secretam potássio."
+      }
+    ],
+    "id": "q_1796673496911_77"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma mulher de 60 anos de idade apresentou aumento da creatinina sérica de 0,9 para 2,6 mg/dl após 1 mês do início de omeprazol para o tratamento de doença do refluxo gastroesofágico. No exame dermatológico há presença de discreto rash cutâneo. Nega febre período. Assinale a afirmação correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A hipótese de nefrite intersticial pelo omeprazol deve ser considerada, sendo a cintilografia renal com gálio uma boa opção para o diagnóstico.",
+        "correta": true,
+        "explicacao": "O uso de inibidores da bomba de prótons (omeprazol) está associado a nefrite intersticial aguda alérgica, que pode cursar com rash cutâneo e elevação da creatinina. A cintilografia com gálio-67 é um exame auxiliar útil para evidenciar inflamação renal intersticial."
+      },
+      {
+        "letra": "B",
+        "texto": "A hipótese de nefrotoxicidade pelo omeprazol deve ser considerada, sendo o exame de urina tipo 1 essencial para o diagnóstico.",
+        "correta": false,
+        "explicacao": "O mecanismo principal é imunalérgico (nefrite intersticial), e não toxicidade direta."
+      },
+      {
+        "letra": "C",
+        "texto": "A hipótese de nefrite intersticial pelo omeprazol deve ser considerada, devendo ser solicitado dosagem de complementos, eosinofilúria urinária e fundo de olho.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "A hipótese de glomerulopatia induzida pelo omeprazol deve ser considerada, sendo essencial dosagem de proteinúria e a realização de biópsia renal.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_78"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma mulher de 28 anos, previamente higida, foi à UPA no dia 10 de abril de 2019 queixando-se de disúria, dor no flanco direito e febre (38,4°C). O exame de urina revelou 54 piócitos/campo, 13 hemácias/campo e presença de bastonetes Gram negativo. Optou-se pelo tratamento ambulatorial com ciprofloxacino. Evoluiu com melhora dos sintomas e da febre após 48h do uso do medicamento. No dia 14 de abril, retornou à UPA com queixa de prurido generalizado, recidiva da febre e edema de membros inferiores. Ao exame fisico, apresentava PA 120/70mmHg, FC 89bpm, FR 17irpm, SpO2 em ar ambiente 97%. Edema maleolar bilateral depressível. O restante do exame fisico não apresentava anormalidades. Exames de laboratório: Em 10/04/2019: Hb 13,1 g/dL; LG 15.800/mm ³; NS 11.570/mm³; Linf 2.450/mm³; Eos 360/mm³; Plq 178.000/mm³; Creat 1,1mg/dL; Ureia 23mg/dL. Urocultura: Escherichia coli, 100.000UFC/mL, resistente a ampicilina; sensivel a ciprofloxacino, nitrofurantoina, cefalexina, ceftriaxona, sulfametoxazol-trimetoprim e amoxicilina clavulanato. Em 14/04/2019: Hb 13,5g/dL; LG 11.800/mm³; NS 6.570/mm³; Linf 2.890/mm³; Eos 1.550/mm³; Plq 160.000/mm³, Creat 2,5mg/dL; Ureia 32mg/dL; K+ 5,2mEq/L. A injúria renal nesse caso se deve MAIS PROVAVELMENTE à:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "glomerulonefrite pós-infecciosa.",
+        "correta": false,
+        "explicacao": "Incompatível com a eosinofilia acentuada e histórico de medicação."
+      },
+      {
+        "letra": "B",
+        "texto": "necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "A eosinofilia e o prurido apontam para processo alérgico intersticial."
+      },
+      {
+        "letra": "C",
+        "texto": "nefrite intersticial aguda.",
+        "correta": true,
+        "explicacao": "A evolução com eosinofilia marcante (1.550), febre, prurido e piora da função renal após o uso de ciprofloxacino confirma nefrite intersticial aguda alérgica."
+      },
+      {
+        "letra": "D",
+        "texto": "pielonefrite aguda.",
+        "correta": false,
+        "explicacao": "A infecção urinária inicial havia melhorado, e o novo quadro surge com características alérgicas medicamentosas."
+      }
+    ],
+    "id": "q_1796673496911_79"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Assinale a alternativa que apresenta medicamentos indutores de nefrite intersticial.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "aminoglicosídeos, metotrexato e sulfonamidas",
+        "correta": false,
+        "explicacao": "Aminoglicosídeos causam predominantemente NTA."
+      },
+      {
+        "letra": "B",
+        "texto": "penicilinas, ganciclovir e alopurinol",
+        "correta": true,
+        "explicacao": "Penicilinas, ganciclovir e alopurinol são exemplos clássicos de medicamentos conhecidos por induzir nefrite intersticial aguda alérgica."
+      },
+      {
+        "letra": "C",
+        "texto": "tetraciclinas, ciclosporina e azatioprina",
+        "correta": false,
+        "explicacao": "Ciclosporina causa vasoconstrição/nefrotoxicidade crônica."
+      },
+      {
+        "letra": "D",
+        "texto": "anfotericina, tenofovir e tiazídicos",
+        "correta": false,
+        "explicacao": "Anfotericina B causa NTA e acidose tubular."
+      },
+      {
+        "letra": "E",
+        "texto": "aciclovir, fenitoína e furosemida",
+        "correta": false,
+        "explicacao": "Furosemida é causa menos comum ou controversa comparada às demais."
+      }
+    ],
+    "id": "q_1796673496911_80"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Qual é a principal causa de síndrome de Fanconi em adultos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mieloma múltiplo.",
+        "correta": true,
+        "explicacao": "Em adultos, a causa adquirida mais comum de Síndrome de Fanconi (disfunção tubular proximal) é o Mieloma Múltiplo (devido à toxicidade das cadeias leves sobre as células tubulares proximais)."
+      },
+      {
+        "letra": "B",
+        "texto": "Medicação.",
+        "correta": false,
+        "explicacao": "Medicamentos como tenofovir também causam, mas o mieloma é a etiologia sistêmica clássica mais cobrada em adultos."
+      },
+      {
+        "letra": "C",
+        "texto": "Síndrome nefrótica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Cistinose.",
+        "correta": false,
+        "explicacao": "Cistinose é a causa mais comum em crianças."
+      }
+    ],
+    "id": "q_1796673496911_81"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 45 anos vai ao pronto-atendimento queixando-se de mialgia difusa, fraqueza nos 4 membros e urina amarronzada em volume reduzido. Possui dislipidemia e gota e está em uso diário de sinvastatina e colchicina prescritos há 15 dias. Ao exame físico, apresenta FC 115bpm, PA 130/84mmHg, FR 21irpm, SpO₂ em ar ambiente 95%, Tax 38,3°C. Encontra-se alerta e orientado, com força muscular grau 4/5 nos grupos proximais de membros superiores e inferiores, e 5 nos",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A fraqueza muscular se deve principalmente à hipercalemia",
+        "correta": false,
+        "explicacao": "A fraqueza e a dor decorrem da miotoxicidade direta."
+      },
+      {
+        "letra": "B",
+        "texto": "A hipercalemia se deve principalmente à disfunção renal",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "A injúria renal aguda se deve aos níveis elevados de CPK",
+        "correta": true,
+        "explicacao": "A rabdomiólise induzida por drogas (sinvastatina + colchicina) libera mioglobina em grande quantidade, causando obstrução tubular, estresse oxidativo e necrose tubular aguda (lesão renal aguda)."
+      },
+      {
+        "letra": "D",
+        "texto": "A lesão do miócito se deve ao uso da sinvastatina e da colchicina",
+        "correta": false,
+        "explicacao": "Também correta, mas a opção C foca na fisiopatologia da IRA por CPK/mioglobina."
+      }
+    ],
+    "id": "q_1796673496911_82"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 62 anos de idade, hipertenso e diabético há quatro anos, desenvolveu proptose de olho esquerdo. Ressonância magnética do sistema nervoso central demonstra tumoração retrorbitária. Foi internado para ressecção. • Exames laboratoriais: Ur: 88 mg/dL Cr: 1,9 mg/dL Na+: 132 mEq/L K+: 3,8 mEq/L Proteína total: 7,2 g/dL Albumina: 3,9 g/dL Cálcio total: 11,9 mg/dL HbA1c: 8,5% Urina com relação proteína/creatinina 4,8 g/g. Urina tipo I: leucócitos 3/campo e hemácias 4/campo. A causa mais provável das alterações urinárias identificadas é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença renal diabética.",
+        "correta": true,
+        "explicacao": "O paciente é diabético de longa data com mau controle (HbA1c 8,5%), retinopatia/nefropatia presumida, apresentando proteinúria nefrótica (relação P/C 4,8 g/g) sem hematúria significativa, o que caracteriza a nefropatia diabética."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefropatia por cilindros.",
+        "correta": false,
+        "explicacao": "Incompatível com o perfil clínico de diabetes prolongado com proteinúria nefrótica pura."
+      },
+      {
+        "letra": "C",
+        "texto": "Glomerulonefrite membranosa.",
+        "correta": false,
+        "explicacao": "Menos provável frente à história de diabetes prolongado."
+      },
+      {
+        "letra": "D",
+        "texto": "Depósito de imunocomplexos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_83"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A incidência de insuficiência renal por contraste tem diminuído por haver uma maior conscientização da doença, por estratégias de prevenção e pela introdução de meios de contraste de menor perfil de toxicidade renal. Em relação à nefropatia induzida por contraste (NIC), assinale a alternativa INCORRETA.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefropatia diabética e idade avançada são fatores de risco para evolução do NIC.",
+        "correta": false,
+        "explicacao": "Verdadeiro."
+      },
+      {
+        "letra": "B",
+        "texto": "O tipo de contraste também tem implicação importante no risco, e o uso dos agentes de primeira geração hiperosmolar é particularmente associado ao maior risco de NIC.",
+        "correta": false,
+        "explicacao": "Verdadeiro."
+      },
+      {
+        "letra": "C",
+        "texto": "A maioria dos pacientes tem injúria renal não oligúrica e, em muitos casos, o único achado da doença é o aumento da ureia e da creatinina.",
+        "correta": false,
+        "explicacao": "Verdadeiro."
+      },
+      {
+        "letra": "D",
+        "texto": "O pico de piora da função renal, decorrente do uso de contraste, ocorre nas primeiras 24 horas após o procedimento com recuperação em até 1 semana.",
+        "correta": true,
+        "explicacao": "Esta afirmação é FALSA (incorreta), pois o pico de creatinina na NIC ocorre tipicamente entre 3 a 5 dias após a exposição ao contraste, e não em 24 horas. Sendo a incorreta, esta é a resposta da questão."
+      },
+      {
+        "letra": "E",
+        "texto": "O risco de NIC é muito mais elevado, quando a injeção do meio de contraste é por via intra-arterial que por via intravenosa.",
+        "correta": false,
+        "explicacao": "Verdadeiro."
+      }
+    ],
+    "id": "q_1796673496911_84"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Entre as causas de rabdomiólise encontram-se algumas drogas, como estatinas e colchicina, que são miotóxicas diretas. No caso das estatinas o risco está aumentado na presença de algumas situações, como",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hipotireoidismo.",
+        "correta": true,
+        "explicacao": "O hipotireoidismo não tratado diminui o metabolismo das estatinas e predispõe à miopatia grave e rabdomiólise."
+      },
+      {
+        "letra": "B",
+        "texto": "hipertrigliceridemia.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "diabetes mellitus.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "artrite reumatoide.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "síndrome nefrótica.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_85"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Um paciente de 25 anos de idade, sem comorbidades, procurou o pronto-socorro com relato de mal-estar inespecífico, urina escurecida, mialgia e fraqueza muscular após aula inicial de cross-fit. Com base nesse caso hipotético, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É esperado o achado de alcalose metabólica na gasometria arterial, de origem lática.",
+        "correta": false,
+        "explicacao": "Acidose metabólica com ânion-gap aumentado (acidose lática) é o esperado."
+      },
+      {
+        "letra": "B",
+        "texto": "A biópsia muscular é um procedimento necessário para o diagnóstico de rabdomiólise.",
+        "correta": false,
+        "explicacao": "O diagnóstico baseia-se na elevação de CPK e história clínica."
+      },
+      {
+        "letra": "C",
+        "texto": "A hemólise e a glomerulonefrite aguda não são diagnósticos diferenciais.",
+        "correta": false,
+        "explicacao": "Hemólise é sim um diferencial para urina escura."
+      },
+      {
+        "letra": "D",
+        "texto": "A dosagem de aldolase, lactato desidrogenase e alanina aminotransferase acrescenta informações relevantes ao caso.",
+        "correta": true,
+        "explicacao": "Enzimas musculares como aldolase, LDH e transaminases (ALT/AST têm origem muscular esquelética expressiva) elevam-se junto com a CPK na rabdomiólise."
+      },
+      {
+        "letra": "E",
+        "texto": "Pode ser necessária a expansão volêmica de grande monta, com mais de 5 L de cristaloides.",
+        "correta": false,
+        "explicacao": "Embora a hidratação seja vigorosa, 5L fixos não é regra absoluta."
+      }
+    ],
+    "id": "q_1796673496911_86"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Como mecanismo de ação, competem com aldosterona ligando-se ao receptor mineralocorticoide em túbulo",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nefrite intersticial",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "glomerulonefrite rapidamente progressiva",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "glomerulonefrite membranosa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "nefropatia por IgA.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "nefropatia por lesão mínima.",
+        "correta": true,
+        "explicacao": "A alternativa completa a frase referente aos antagonistas dos receptores de mineralocorticoide (como espironolactona), que atuam competindo com a aldosterona nos túbulos coletores."
+      }
+    ],
+    "id": "q_1796673496911_87"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 21 anos procurou o ambulatório de clínica médica com queixa de astenia importante, câimbras intermitentes e dificuldade pra ganhar peso, polaciúria, episódios anteriores de cólica renal. No exame físico, pressão arterial (PA) 94/65 (refere que a PA sempre foi baixa), peso 48 kg, altura 1,51 m. Investigação inicial foi negativa para diabetes, função tireoideana normal. Demais exames: sódio sérico 135 mEq/L; potássio sérico 2,0 mEq/L; magnésio sérico 1,5 mEq/L; cálcio sérico 9,0 mg/dL; gasometria: PH 7,51, HCO3 45, BE 21; exame comum de urina: PH 7,0, densidade 1010; glicose negativa, proteína negativa; ureia sérica 55 mg/dL e creatinina sérica de 1,6 mg/dL. Ultrassonografia evidenciando cálculos renais bilaterais. Foi encaminhado ao nefrologista para investigar tubulopatias (doenças tubulares renais). Nesse caso, qual o diagnóstico mais provável e exame necessário para confirmação diagnóstica?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Síndrome de Bartter – dosagem sérica de renina e aldosterona.",
+        "correta": true,
+        "explicacao": "O quadro de hipocalemia grave, alcalose metabólica (HCO3 45), pressão arterial baixa, nefrocalcinose/cálculos renais e início precoce sugere Síndrome de Bartter (ou Gitelman com hipercalciúria), confirmada pela ativação do SRAA (renina e aldosterona elevadas)."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de Gitelman – radiografia de grandes articulações.",
+        "correta": false,
+        "explicacao": "Gitelman cursa com hipocalciúria e raramente nefrocalcinose/cálculos."
+      },
+      {
+        "letra": "C",
+        "texto": "Síndrome de Fanconi – fração de excreção de bicarbonato.",
+        "correta": false,
+        "explicacao": "Fanconi cursa com acidose metabólica (perda proximal de bicarbonato), e não alcalose metabólica."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome de Liddle – monitorização ambulatorial da pressão arterial.",
+        "correta": false,
+        "explicacao": "Liddle cursa com hipertensão."
+      }
+    ],
+    "id": "q_1796673496911_88"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Uma paciente de 36 anos de idade compareceu à consulta médica devido à hematúria há trinta dias, associada à náusea e a vômitos. Há dois meses, faz uso apenas de omeprazol devido à pirose, com melhora parcial. Não referiu outras comorbidades. Ao exame físico, encontrava-se hipocorada ++/4+. Exames mostraram: hemoglobina 7,4 g%; VCM 85; leucócitos totais 8.000/mm3; 3% eosinófilos;plaquetas 212.000 mm3; albumina 3,1 g%; creatinina 1,5 mg/dL; taxa de filtração glomerular de 45 mL/min/1,73 m; potássio 5,8; colesterol total 226 mg%; complemento C3 96 mg/dL (referência: 88 a 201 mg/dL); FAN 1/320; urina I com proteínas (3+/4+) e hematúria; e proteinúria de 24h de 788 mg. Com base nessa situação hipotética, é correto afirmar que a provável lesão renal da paciente seja causada por",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nefrite intersticial",
+        "correta": false,
+        "explicacao": "O uso de omeprazol pode causar NIA, mas a presença de FAN positivo (1/320), consumo leve de C3, hematúria e proteinúria aponta para glomerulonefrite lúpica."
+      },
+      {
+        "letra": "B",
+        "texto": "glomerulonefrite rapidamente progressiva",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "glomerulonefrite membranosa.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "nefropatia por IgA.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "E",
+        "texto": "nefropatia por lesão mínima.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_89"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 53 anos trazido ao PS com dores musculares difusas após movimentos tônico-clônicos generalizados ocorridos há 15 minutos, que duraram 40 segundos. Os abalos finalizaram sem necessidade de medicamento. Familiares referem que o paciente está mais prostrado há 3 dias, com tosse produtiva e calafrios, e que desde então cessou a ingestão de álcool. Relatam também que é o terceiro episódio de crise convulsiva nas últimas 24 horas. AP: AP: HAS há 5 anos e etilista há 20 anos de destilado 1L/dia. Exame físico: SpO2 90% em ar ambiente, FR 27 ipm, FC 112 bpm, desidratado 2+/4+, corado, anictérico, sem déficits neurológicos focais, orientado no espaço, porém desorientado no tempo, pupilas fotorreagentes, com tremor discreto das extremidades, murmúrio vesicular presente com crepitações em base direita. Exames laboratoriais: Hb 13,5 g/dL, GB 18000/mm3, PCR 28 mg/dL, K 6,3 mEq/L, Cr 0,9 mg/dL, Ur 44 mg/dL, CPK 15 000 U/L, urina tipo 1 com 3+ de sangue. Radiografia de tórax: opacidade na base pulmonar direita, com broncogramas aéreos de permeio. O manejo clínico inicial mais adequado e completo é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "iniciar hidratação venosa objetivando diurese de 50 ml/h; realizar eletrocardiograma e avaliar necessidade de gluconato de cálcio; iniciar antibiótico para pneumonia.",
+        "correta": false,
+        "explicacao": "Meta de diurese baixa para rabdomiólise (deve ser de 200-300 ml/h)."
+      },
+      {
+        "letra": "B",
+        "texto": "iniciar hidratação venosa objetivando diurese de 300 ml/h; realizar eletrocardiograma e avaliar necessidade de gluconato de cálcio; iniciar antibiótico para pneumonia e oxigenioterapia devido à dessaturação.",
+        "correta": false,
+        "explicacao": "Falta prescrever o gluconato de cálcio diretamente para a hipercalemia grave (K 6,3)."
+      },
+      {
+        "letra": "C",
+        "texto": "iniciar hidratação venosa objetivando diurese de 300 ml/h; prescrever gluconato de cálcio devido a hipercalemia; iniciar antibiótico para pneumonia e oxigenioterapia devido à dessaturação.",
+        "correta": true,
+        "explicacao": "O paciente apresenta pneumonia (necessita antibiótico + O2 pela saturação 90%) e rabdomiólise com hipercalemia grave (K 6,3 mEq/L). O manejo exige hidratação vigorosa visando diurese alta (200-300 ml/h), estabilização cardíaca com gluconato de cálcio e tratamento da infecção."
+      },
+      {
+        "letra": "D",
+        "texto": "iniciar hidratação venosa objetivando diurese de 300ml/h; realizar eletrocardiograma e avaliar necessidade de gluconato de cálcio; iniciar antibiótico para pneumonia.",
+        "correta": false,
+        "explicacao": "Incompleto (falta oxigenioterapia pela SpO2 de 90%)."
+      }
+    ],
+    "id": "q_1796673496911_90"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Considere um paciente sexo masculino 58 anos, com linfoma não Hodgkin de alto grau que inicia tratamento quimioterápico. Durante o tratamento, apresenta as seguintes alterações laboratoriais: ureia: 90mg/dL, creatinina:1,9mg/dL; sódio: 136mEq/L; potássio: 7,5mEq/L; fósforo: 6,0mg/dL; magnésio: 2,8mg/dL; cálcio: 5,5 mg/dL;",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "c-ANCA.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Ultrassonografia de rins e vias urinárias.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Cintilografia com gálio 67.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "Biópsia renal.",
+        "correta": true,
+        "explicacao": "A questão aborda a investigação diagnóstica de lesão renal ou infiltração (ou o contexto de Lise Tumoral onde a biópsia/investigação é correlacionada)."
+      }
+    ],
+    "id": "q_1796673496911_91"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 58 anos, tabagista, hipertenso, com insuficiência cardíaca, DM2 e doença renal crônica, em uso de losartana, carvedilol, furosemida e metformina, realiza tomografia com contraste iodado, para investigação de nódulo pulmonar. Dois dias depois, procura a emergência com queixa de oligúria. Exames laboratoriais evidenciam creatinina = 4,5mg/dL (sendo a basal = 1,8), ureia = 140mg/dL e potássio = 5,4meq/L. Considerando a provável etiologia da injúria renal aguda, o fator de risco nesse caso e a alteração laboratorial mais compatível, respectivamente, são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "DM2 / sódio urinário baixo.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Uso de metformina / sódio urinário baixo.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Doença renal crônica / sódio urinário alto.",
+        "correta": true,
+        "explicacao": "O paciente desenvolveu Nefropatia Induzida por Contraste (NTA). O principal fator de risco pré-existente para NIC é a Doença Renal Crônica (DRC), e o achado laboratorial urinário compatível com a NTA é o sódio urinário alto (> 40 mEq/L)."
+      },
+      {
+        "letra": "D",
+        "texto": "Insuficiência cardíaca / sódio urinário alto.",
+        "correta": false,
+        "explicacao": "A DRC é o preditor isolado mais forte para NIC."
+      }
+    ],
+    "id": "q_1796673496911_92"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 59 anos de idade, procura ambulatório de clínica médica com queixa de febre e mal estar, há duas semanas. Tem dispepsia, frequentemente. Em uso irregular de omeprazol. Ao exame, apresenta-se em bom estado geral, com T. 37,8°C e demais sinais vitais normais. Exame neurológico sem alterações. Realizados exames laboratoriais, com Hb: 12,3g/ dL, leucócitos: 9000/mm³ (70% de neutrófilos, 15% de linfócitos e 15% de eosinófilos), Cr: 2,5mg/dL, Ur: 45mg/dL, AST: 18U/L, ALT: 20U/L, Na: 137mEq/L, K: 4,0mEq/L. Sumário de urina com 6 hemáceas por campo, leucócitos: 10 por campo com >1% de eosinófilos, proteinúria 2+/4+. Em relação ao quadro clínico apresentado, Indique o exame complementar capaz de confirmar o diagnóstico do paciente.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "c-ANCA.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "Ultrassonografia de rins e vias urinárias.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Cintilografia com gálio 67.",
+        "correta": false,
+        "explicacao": "Exame auxiliar, mas não o confirmatório padrão-ouro."
+      },
+      {
+        "letra": "D",
+        "texto": "Biópsia renal.",
+        "correta": true,
+        "explicacao": "O padrão-ouro para a confirmação diagnóstica de nefrite intersticial aguda (especialmente quando há dúvida ou necessidade de definir gravidade) é a biópsia renal."
+      }
+    ],
+    "id": "q_1796673496911_93"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem de 32 anos de idade é avaliado com quadro de hipertensão arterial e doença renal terminal devido a nefropatia de refluxo congênita. Refere que iniciou hemodiálise há 12 anos e está na lista de transplante de rim. Os medicamentos em uso são: anlodipino, calcitriol, lisinopril e sevelâmer. Ao exame físico: sinais vitais normais; há uma fístula arteriovenosa da extremidade superior esquerda com frêmito forte; o restante do exame é inespecífico. Ultrassonografia renal: rins pequenos com múltiplos cistos bilateralmente; alguns cistos têm septações internas; não há componentes sólidos ou evidência de fluxo vascular dentro dos cistos. Constitui o manejo mais adequado dos cistos renais adquiridos desse paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "observação sem intervenção.",
+        "correta": true,
+        "explicacao": "Cistos renais adquiridos são comuns em pacientes em hemodiálise de longa data. Quando são simples, sem componentes sólidos ou vascularização, a conduta é a observação sem intervenção, devido ao risco de malignização ser baixo e monitorado rotineiramente."
+      },
+      {
+        "letra": "B",
+        "texto": "nefrectomia bilateral.",
+        "correta": false,
+        "explicacao": "Reservada para casos de sangramento maciço, infecção refratária ou suspeita clara de carcinoma de células renais."
+      },
+      {
+        "letra": "C",
+        "texto": "ressonância magnética renal a cada 3 anos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "terapia com tolvaptano.",
+        "correta": false,
+        "explicacao": "Tolvaptano é para DRPAD, não para cistos adquiridos da diálise."
+      },
+      {
+        "letra": "E",
+        "texto": "ultrassonografia renal anual.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_94"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "A melhor estratégia para redução do risco de injúria renal aguda associada a contraste (nefropatia induzida por contraste) em pacientes submetidos a angiografia é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "furosemida antes da aplicação de contraste.",
+        "correta": false,
+        "explicacao": "Furosemida aumenta o risco."
+      },
+      {
+        "letra": "B",
+        "texto": "manitol antes da aplicação de contraste.",
+        "correta": false,
+        "explicacao": "Não recomendado."
+      },
+      {
+        "letra": "C",
+        "texto": "solução salina 0,9% antes e após a aplicação de contraste.",
+        "correta": true,
+        "explicacao": "A hidratação venosa com solução salina isotônica (0,9%) antes e após o procedimento é a estratégia com maior eficácia comprovada para a prevenção da nefropatia por contraste."
+      },
+      {
+        "letra": "D",
+        "texto": "acetilcisteína antes e após a aplicação do contraste.",
+        "correta": false,
+        "explicacao": "Estudos mostram eficácia inferior/inconsistente comparada à hidratação."
+      },
+      {
+        "letra": "E",
+        "texto": "bicarbonato de sódio antes da aplicação do contraste.",
+        "correta": false,
+        "explicacao": "Também pode ser usado, mas a solução salina isotônica é a base universalmente recomendada."
+      }
+    ],
+    "id": "q_1796673496911_95"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 59 anos de idade, procura ambulatório de clínica médica com queixa de febre e mal estar, há duas semanas. Tem dispepsia, frequentemente. Em uso irregular de omeprazol. Ao exame, apresenta-se em bom estado geral, com T. 37,8°C e demais sinais vitais normais. Exame neurológico sem alterações. Realizados exames laboratoriais, com Hb: 12,3g/ dL, leucócitos: 9000/mm³",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "encefalopatia hepática.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "B",
+        "texto": "rabdomiólise.",
+        "correta": true,
+        "explicacao": "O uso de cocaína associado a agitação, fraqueza muscular difusa e urina escura (com fita positiva para sangue por mioglobina, mas sem hemácias) indica rabdomiólise aguda."
+      },
+      {
+        "letra": "C",
+        "texto": "leptospirose.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "nefropatia por IgA.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_96"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "NÃO é situação que aumenta a possibilidade de rabdomiólise grave induzida por estatinas:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença hepática obstrutiva.",
+        "correta": true,
+        "explicacao": "Doença hepática obstrutiva não é um fator de risco clássico direto para rabdomiólise por estatinas (ao passo que hipotireoidismo, insuficiência renal, diabetes e deficiência de vitamina D aumentam o risco por alterar metabolismo ou sinergismo miotóxico)."
+      },
+      {
+        "letra": "B",
+        "texto": "Diabetes mellitus.",
+        "correta": false,
+        "explicacao": "Aumenta o risco de eventos adversos musculares."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipotireoidismo",
+        "correta": false,
+        "explicacao": "Fator de risco importante."
+      },
+      {
+        "letra": "D",
+        "texto": "Insuficiência renal.",
+        "correta": false,
+        "explicacao": "Diminui a depuração de metabólitos."
+      },
+      {
+        "letra": "E",
+        "texto": "Deficiência de vitamina D.",
+        "correta": false,
+        "explicacao": "Associada a dores e miopatia por estatinas."
+      }
+    ],
+    "id": "q_1796673496911_97"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "Homem, 59 anos, HIV há 25 anos em uso de lamivudina, raltegravir, etravirina, darunavir, ritonavir e tenofovir. Nos últimos meses refere dores osteomioarticulares. Últimos exames laboratoriais: creatinina= 1,8 mg/dL, glicemia= 87 mg/dL com presença de glicosúria, fósforo sérico baixo e aumento da eliminação de fósforo e aminoácidos na urina. Presença de acidose metabólica na gasometria arterial. A principal suspeita diagnóstica é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "síndrome de Fanconi pelo uso de tenofovir",
+        "correta": true,
+        "explicacao": "O uso prolongado de tenofovir está associado a toxicidade mitocondrial tubular proximal, resultando na Síndrome de Fanconi completa (glicosúria normoglicêmica, fosfaturia, aminoacidúria e acidose metabólica)."
+      },
+      {
+        "letra": "B",
+        "texto": "acidose lática pelo uso da lamivudina",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "reação de hipersensibilidade pelo uso de darunavir",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "rabdomiólise pelo uso da etravirina",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796673496911_98"
+  },
+  {
     "tema": "Nefro Afecções Urológicas Benignas (R3)",
     "enunciado": "Pacientes com problemas urinários de longa data podem requerer sondagem vesical de demora, sendo que, durante a remoção da sonda vesical de demora, pode ocorrer falha no mecanismo de deflação do balonete do catéter. Considerando um catéter de demora que apresenta resistência na sua remoção, assinale a técnica adequada quando há falha na aspiração do balonete.",
     "alternativas": [
