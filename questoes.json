@@ -1,5 +1,506 @@
 [
   {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "A vascularização arterial renal apresenta divisões segmentares com territórios de irrigação específicos. Após penetrar no hilo renal, a artéria renal principal divide-se caracteristicamente em dois ramos principais. Identifique esses ramos e suas características:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ramos medial e lateral, sendo que ambos fornecem múltiplas artérias segmentares de forma simétrica.",
+        "correta": false,
+        "explicacao": "Incorreto. A divisão anatômica clássica da artéria renal principal não ocorre em ramos medial e lateral simétricos."
+      },
+      {
+        "letra": "B",
+        "texto": "Ramos cortical e medular, sendo que o cortical irriga exclusivamente o córtex renal.",
+        "correta": false,
+        "explicacao": "Incorreto. A artéria renal principal se divide em ramos destinados aos segmentos renais, e não em ramos cortical e medular exclusivos dessa forma."
+      },
+      {
+        "letra": "C",
+        "texto": "Ramos superior e inferior, sendo que cada um fornece duas artérias segmentares.",
+        "correta": false,
+        "explicacao": "Incorreto. A divisão principal não é descrita como superior e inferior com duas artérias segmentares cada."
+      },
+      {
+        "letra": "D",
+        "texto": "Ramos ascendente e descendente, sendo que o ascendente irriga os polos renais superiores bilateralmente.",
+        "correta": false,
+        "explicacao": "Incorreto. A irrigação é unilateral para cada rim e a divisão não se dá em ascendente e descendente com essas características."
+      },
+      {
+        "letra": "E",
+        "texto": "Ramos anterior e posterior, sendo que o posterior prossegue como artéria segmentar posterior e o anterior fornece três ou quatro artérias segmentares.",
+        "correta": true,
+        "explicacao": "Correto. A artéria renal principal divide-se classicamente em ramo anterior e ramo posterior. O ramo posterior continua como artéria segmentar posterior, enquanto o ramo anterior fornece três ou quatro artérias segmentares (superior, ântero-superior, ântero-inferior e inferior)."
+      }
+    ],
+    "id": "q_1796673586711_0"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Mulher de 30 anos apresenta edema e urina espumosa. Na investigação detectou-se creatinina: 1,7 mg/dL, albumina: 2,3 g/dL e proteinúria: 3,7 g em 24 horas. Com a introdução de furosemida e prednisona houve melhora clínica e laboratorial, com norma- lização da creatinina. No segundo mês de tratamento apresentou dor lombar intensa e aumento da creatinina para 2,8 mg/dL. A próxima conduta mais adequada, dentre as abaixo, é realizar",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "biópsia renal.",
+        "correta": false,
+        "explicacao": "Incorreto. O quadro clínico sugere fortemente uma complicação trombótica específica da síndrome nefrótica (como trombose de veia renal), sendo prioritária a realização de imagem vascular."
+      },
+      {
+        "letra": "B",
+        "texto": "ultrassonografia com doppler de veias renais.",
+        "correta": true,
+        "explicacao": "Correto. Pacientes com síndrome nefrótica apresentam estado de hipercoagulabilidade, sendo a trombose de veia renal uma complicação temida, manifestada por dor lombar aguda, piora da função renal e hematúria. O doppler de veias renais ou angiotomografia/angiorressonância é o exame de escolha."
+      },
+      {
+        "letra": "C",
+        "texto": "pulso de metilprednisolona intravenoso.",
+        "correta": false,
+        "explicacao": "Incorreto. A piora súbita com dor lombar e queda da função renal em vigência de síndrome nefrótica aponta para evento vascular trombótico e não necessariamente para recidiva da glomerulopatia primária."
+      },
+      {
+        "letra": "D",
+        "texto": "tomografia computadorizada de rins e vias urinárias.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora a TC possa ser útil, o doppler de veias renais é o exame inicial não invasivo de escolha para confirmar trombose de veia renal."
+      }
+    ],
+    "id": "q_1796673586711_1"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Paciente masculino, 68 anos, com histórico de doença arterial coronariana, hipertensão e dislipidemia foi submetido, há cinco dias, a uma cineangiografia coronariana diagnóstica devido à dor torácica anginosa. Desde então, começou a apresentar fraqueza progressiva, dor abdominal difusa e uma redução significativa do volume urinário. No exame físico, estava afebril, com pressão arterial de 130/70 mmHg, mas apresentava livedo reticular extenso em ambas as pernas e plantas dos pés com arroxeamento dos dedos do pé direito, além de pulsos distais palpáveis. Os exames laboratoriais revelaram elevação progressiva da creatinina sérica (de 1,2 mg/dL para 3,8 mg/dL), leucocitose de 14.500/mm³ (com 6% de eosinófilos) e hipocomplementemia (C3 e C4 reduzidos). A urina tipo 1 mostrava cilindros granulosos e alguns eosinófilos. Diante do quadro clínico e dos achados laboratoriais descritos, a conduta diagnóstica e/ou terapêutica mais apropriada é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "iniciar terapia com corticoide em pulsoterapia para reduzir a inflamação sistêmica e renal.",
+        "correta": false,
+        "explicacao": "Incorreto. O tratamento específico para a doença ateroembólica é essencialmente de suporte, controle pressórico e estatinas; o uso de corticoides é controverso e não é a primeira conduta diagnóstica/terapêutica confirmatória."
+      },
+      {
+        "letra": "B",
+        "texto": "realizar imediatamente uma tomografia computadorizada da aorta para identificar a origem dos êmbolos.",
+        "correta": false,
+        "explicacao": "Incorreto. A origem dos êmbolos é a placa auroesclerótica da aorta já traumatizada pelo cateterismo; a TC não mudará a conduta aguda imediata e expõe a novo contraste."
+      },
+      {
+        "letra": "C",
+        "texto": "proceder à biópsia renal para confirmação diagnóstica da vasculite renal.",
+        "correta": false,
+        "explicacao": "Incorreto. O quadro não é de vasculite primária, mas de embolização de colesterol após procedimento arterial."
+      },
+      {
+        "letra": "D",
+        "texto": "aguardar a recuperação espontânea da função renal, dada a recente angiografia, o que sugere nefropatia por contraste.",
+        "correta": false,
+        "explicacao": "Incorreto. A nefropatia por contraste geralmente apresenta melhora em até 7 a 10 dias e não cursa com livedo reticular, eosinofilia marcante e acometimento sistêmico tão proeminente."
+      },
+      {
+        "letra": "E",
+        "texto": "realizar biópsia de pele nas áreas de livedo reticular ou nos dedos do pé direito para buscar cristais de colesterol em arteríolas.",
+        "correta": true,
+        "explicacao": "Correto. O quadro clássico de ateroembolismo pós-cateterismo (síndrome dos dedos azuis, livedo reticular, insuficiência renal progressiva, eosinofilia e hipocomplementemia) pode ser confirmado de forma menos invasiva por biópsia de pele ou de tecidos afetados, evidenciando os cristais de colesterol (fendas deixadas pelos cristais dissolvidos no processamento)."
+      }
+    ],
+    "id": "q_1796673586711_2"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 72a, procura a Unidade de Emergência por redução de volume urinário. Antecedentes: cateterismo cardíaco há dois dias, infecção de vias aéreas e uso de anti-inflamatório não esteroidal há uma semana. Exame físico: PA=124/82mmHg, FC=64bpm; assimetria de pulsos distais em membros inferiores com livedo reticular em membro inferior direito. Exames laboratoriais: ureia=164mg/dL; creatinina=3,3mg/dL; hemoglobina=12,4g/dL; hematócrito=38,8%, leucócitos=4.440/mm3, eosinófilos=704/mm3. Exame de urina: leucócitos=15/campo, hemácias=10/campo, proteína +/4+, presença de cilindros hialinos e granulosos. A HIPÓTESE DIAGNÓSTICA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença ateroembólica.",
+        "correta": true,
+        "explicacao": "Correto. A presença de história recente de cateterismo cardíaco, livedo reticular em membro inferior com assimetria de pulsos, insuficiência renal aguda e eosinofilia periférica compõem o quadro clássico de doença ateroembólica (embolização de colesterol)."
+      },
+      {
+        "letra": "B",
+        "texto": "Nefropatia por contraste.",
+        "correta": false,
+        "explicacao": "Incorreto. A nefropatia por contraste tipicamente não causa livedo reticular, assimetria de pulsos ou eosinofilia significativa."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Incorreto. Apesar do uso de AINE e eosinofilia leve, a presença de livedo reticular e o antecedente de cateterismo apontam claramente para a doença ateroembólica."
+      },
+      {
+        "letra": "D",
+        "texto": "Glomerulonefrite rapidamente progressiva.",
+        "correta": false,
+        "explicacao": "Incorreto. O sedimento urinário e o contexto clínico pós-cateterismo não sustentam uma glomerulonefrite rapidamente progressiva."
+      }
+    ],
+    "id": "q_1796673586711_3"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Paciente idoso, diabético há mais de 30 anos com antecedente de doença coronariana com revascularização miocárdica prévia, dois stents cardíacos recentes, AVC isquêmico secundário à doença carotídea com angioplastia prévia e doença vascular periférica, refere aparecimento de hipertensão arterial há um ano de difícil controle, mantendo função renal normal para idade e EAS sem proteinúria. Realizou ultrassom renal que demonstrou assimetria renal significativa. Diante deste caso clínico, o provável diagnóstico e investigação diagnóstica a ser feita são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "síndrome de apneia do sono – polissonografia.",
+        "correta": false,
+        "explicacao": "Incorreto. O quadro de doença vascular difusa associado à assimetria renal não é característico de apneia do sono."
+      },
+      {
+        "letra": "B",
+        "texto": "feocromocitoma – tomografia de abdome.",
+        "correta": false,
+        "explicacao": "Incorreto. Feocromocitoma não cursa classicamente com assimetria renal."
+      },
+      {
+        "letra": "C",
+        "texto": "doença renal crônica – nefropatia diabética.",
+        "correta": false,
+        "explicacao": "Incorreto. Nefropatia diabética geralmente cursa com rins normais ou aumentados e proteinúria proeminente, além de simetria."
+      },
+      {
+        "letra": "D",
+        "texto": "hipertensão renovascular – doppler de artéria renais.",
+        "correta": true,
+        "explicacao": "Correto. Paciente idoso, com aterosclerose generalizada (coronariana, carotídea, periférica), que desenvolve hipertensão de difícil controle e assimetria renal significativa (rim menor que o contralateral por atrofia isquêmica) tem indicação clara de investigação de hipertensão renovascular, sendo o Doppler de artérias renais o exame inicial de escolha."
+      }
+    ],
+    "id": "q_1796673586711_4"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Mulher de 50 anos, afrodescendente, com diagnóstico de esclerose sistêmica forma difusa, iniciou tratamento para alveolite pulmonar há 6 meses. Vem em consulta de retorno. Exame clínico: PA=190 x 120 mmHg. Exames laboratoriais: creatinina=3,0 mg/dL; ureia = 90 mg/dL; hemoglobina = 8 g/dL; leucócitos = 12.000mm3; haptoglobina < 10 mg/dL; bilirrubina total = 2,7 mg/dL; bilirrubina indireta = 2 mg/dL. O tratamento recomendado para esta condição é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "D-penicilamina.",
+        "correta": false,
+        "explicacao": "Incorreto. Não é o tratamento indicado para a crise renal esclerodérmica."
+      },
+      {
+        "letra": "B",
+        "texto": "Pulsoterapia com metilprednisolona.",
+        "correta": false,
+        "explicacao": "Incorreto. O uso de altas doses de corticoides é um dos principais fatores desencadeantes da crise renal esclerodérmica."
+      },
+      {
+        "letra": "C",
+        "texto": "Pulsoterapia com ciclofosfamida.",
+        "correta": false,
+        "explicacao": "Incorreto. Ciclofosfamida trata a alveolite, mas não a crise renal hipertensiva aguda com anemia hemolítica microangiopática."
+      },
+      {
+        "letra": "D",
+        "texto": "Amlodipino.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora bloqueadores dos canais de cálcio possam ser usados, os IECA são os agentes de escolha."
+      },
+      {
+        "letra": "E",
+        "texto": "Enalapril.",
+        "correta": true,
+        "explicacao": "Correto. A paciente apresenta quadro clássico de crise renal esclerodérmica (HAS grave, insuficiência renal aguda e anemia hemolítica microangiopática com esquizócitos e haptoglobina consumida). O tratamento de escolha, que revolucionou o prognóstico dessa condição, é o uso imediato de inibidores da enzima de conversão da angiotensina (IECA), como o captopril ou enalapril, independentemente do nível basal de creatinina."
+      }
+    ],
+    "id": "q_1796673586711_5"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 60 anos, com hipertensão arterial sistêmica (HAS) de longa data, refere piora dos níveis de pressão arterial, após o início, há 2 meses, de terapia com inibidor de enzima de conversão (IECA). Exame físico: PA= 180 x 100 mmHg, FC = 84 bpm e presença de estertores de finas bolhas em bases pulmonares. Exames laboratoriais revelam, comparativamente, piora das escórias nitrogenadas, com creatinina = 1,5 mg/dL e uréia = 40 mg/dL. Em relação a hipótese diagnóstica, a conduta mais adequada neste caso é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "suspender o IECA",
+        "correta": true,
+        "explicacao": "Correto. A piora acentuada da função renal após a introdução de IECA em um paciente hipertensivo sugere fortemente estenose bilateral de artéria renal (ou unilateral em rim único). Nesses casos, os IECA reduzem a pressão de filtração glomerular ao dilatar a arteríola eferente, levando a uma queda abrupta da TFG, sendo imperativa a suspensão da medicação."
+      },
+      {
+        "letra": "B",
+        "texto": "associar diurético à terapia com IECA",
+        "correta": false,
+        "explicacao": "Incorreto. Associar diurético pioraria ainda mais a perfusão renal e a função renal."
+      },
+      {
+        "letra": "C",
+        "texto": "substituir o IECA por antagonista do receptor de angiotensina II",
+        "correta": false,
+        "explicacao": "Incorreto. Os BRA possuem o mesmo efeito hemodinâmico intrarrenal que os IECA e também causariam piora da função renal."
+      },
+      {
+        "letra": "D",
+        "texto": "trocar o IECA por agonista do receptor α 1",
+        "correta": false,
+        "explicacao": "Incorreto. Embora outras classes possam ser usadas para o controle pressórico, a prioridade imediata é suspender o agente causador da queda da TFG."
+      }
+    ],
+    "id": "q_1796673586711_6"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 20a, procura a Unidade de Emergência com queixa de dor de início súbito na região lombar direita e urina sanguinolenta nas últimas 24 horas. Antecedentes pessoais: síndrome nefrótica, em uso regular de losartana, ciclofosfamida e prednisona. Exame físico: PA=154/88mmHg, FC=102bpm, edema de membros inferiores, restante do exame físico é normal. Exame de urina: proteína 3+/4, hemoglobina 3+/4, hemácias>100/campo, leucócitos=50/campo. A HIPÓTESE DIAGNÓSTICA E O EXAME COMPLEMENTAR SÃO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cistite hemorrágica; cistoscopia.",
+        "correta": false,
+        "explicacao": "Incorreto. Cistite hemorrágica é uma complicação da ciclofosfamida, mas não explica a dor lombar súbita unilateral intensa e a piora da proteinúria/hematúria glomerular associada à síndrome nefrótica."
+      },
+      {
+        "letra": "B",
+        "texto": "Necrose de papila renal; ultrassonografia renal.",
+        "correta": false,
+        "explicacao": "Incorreto. Não há fatores de risco clássicos para necrose de papila (como uso crônico de analgésicos ou diabetes descompensado)."
+      },
+      {
+        "letra": "C",
+        "texto": "Pielonefrite aguda; cultura de urina.",
+        "correta": false,
+        "explicacao": "Incorreto. O quadro clínico de dor lombar súbita com hematúria macroscópica em paciente com síndrome nefrótica tem alta probabilidade de etiologia vascular."
+      },
+      {
+        "letra": "D",
+        "texto": "Trombose de veia renal; ultrassonografia doppler vasos renais.",
+        "correta": true,
+        "explicacao": "Correto. A síndrome nefrótica (especialmente a glomerulopatia membranosa) confere estado hipercoagulável que predispõe à trombose de veia renal. Os achados clássicos incluem dor lombar súbita, hematúria macroscópica e exacerbação de proteinúria/queda da função renal. O ultrassom com Doppler é o exame de escolha para confirmação."
+      }
+    ],
+    "id": "q_1796673586711_7"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 68a, comparece à consulta ambulatorial para seguimento de insuficiência cardíaca com fração de ejeção reduzida de etiologia isquêmica. Na última consulta, iniciou-se tratamento com enalapril devido à persistência dos sintomas de insuficiência cardíaca (classe funcional NYHA II), com orientação de retorno em uma semana para reavaliação. Retorna com melhora discreta da dispneia aos esforços. Antecedentes pessoais: hipertensão arterial há 20 anos, diabetes melito há 12 anos, dislipidemia e doença arterial coronariana. Medicamentos em uso: enalapril, carvedilol, furosemida, dapagliflozina, ácido acetilsalicílico e atorvastatina. Exame físico: PA=112x68r FC=72bpm, FR=16irpm, saturação de oxigênio= 97% em ar ambiente, ausculta pulmonar com estertores crepitantes bibasais, ausculta cardíaca sem alterações, edema de membros inferiores 1+/4+ bilateral e simétrico. Exames laboratoriais realizados há 1 semana: ureia=48 mg/dL, creatinina sérica=1.2 mg/dL, sódio serico=139mEq/L, potássio sérico=4,5mEq/L. Exames laboratoriais atuais: ureia=58 mg/dL, creatinina sérica=2,0 mg/dL, sódio serico=139 mEq/L, potássio sérico=5,2mEq/L. Ultrassonografia Doppler de artérias renais evidenciou velocidade de pico sistólico de 360 cm/s na artéria renal direita e de 320 cm/s na artéria renal esquerda (valor de referência: inferior a 180 cm/s), com rins de tamanho normal e simétricos. O MECANISMO FISIOPATOLÓGICO ENVOLVIDO NAS ALTERAÇÕES LABORATORIAIS OBSERVADAS É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Vasoconstrição da arteriola aferente renal.",
+        "correta": false,
+        "explicacao": "Incorreto. Os IECA causam dilatação da arteríola eferente, não vasoconstrição da aferente."
+      },
+      {
+        "letra": "B",
+        "texto": "Dilatação da arteriola eferente renal.",
+        "correta": true,
+        "explicacao": "Correto. Em pacientes com estenose bilateral grave de artérias renais, a manutenção da taxa de filtração glomerular (TFG) depende criticamente da angiotensina II, que promove vasoconstrição da arteríola eferente para manter a pressão intraglomerular elevada. O uso de IECA bloqueia a formação de angiotensina II, provocando dilatação da arteríola eferente, queda da pressão de filtração e aumento agudo da creatinina."
+      },
+      {
+        "letra": "C",
+        "texto": "Redução da pressão oncótica plasmática.",
+        "correta": false,
+        "explicacao": "Incorreto. A pressão oncótica plasmática não é o fator primariamente alterado pelo mecanismo dos IECA na estenose de artéria renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Aumento da pressão hidrostática na cápsula de Bowman.",
+        "correta": false,
+        "explicacao": "Incorreto. Ocorre redução da pressão hidrostática glomerular devido à vasodilatação eferente, e não aumento da pressão na cápsula de Bowman."
+      }
+    ],
+    "id": "q_1796673586711_8"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 74 anos de idade, com antecedente de hipertensão arterial sistêmica, tabagismo ativo e doença coronariana tratada com angioplastia + stent há dois anos. Comparece à consulta com PA de 160x80 mmHg (média de três medidas). Refere que medidas realizadas em casa, com aparelho automático de braço, mostram valores semelhantes. Faz uso de: atenolol 100 mg/dia, losartana 100 mg/dia, hidroclorotiazida 25 mg/dia, ácido acetilsalicílico 100 mg/dia e rosuvastatina 20 mg/dia. Em relação ao caso, o próximo passo mais adequado na investigação é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Monitorização ambulatorial da pressão arterial.",
+        "correta": false,
+        "explicacao": "Incorreto. O paciente já possui medidas consistentes em consultório e em casa elevadas (HAS resistente), necessitando investigar causas secundárias."
+      },
+      {
+        "letra": "B",
+        "texto": "Ultrassonografia Doppler de artérias renais.",
+        "correta": true,
+        "explicacao": "Correto. Paciente idoso, tabagista, com doença cardiovascular aterosclerótica conhecida e hipertensão resistente (em uso de 3 anti-hipertensivos em doses plenas, incluindo um diurético), apresenta alto risco para hipertensão renovascular de etiologia aterosclerótica. O exame de triagem não invasivo de escolha é o Doppler de artérias renais."
+      },
+      {
+        "letra": "C",
+        "texto": "Dosagem de aldosterona e atividade plasmática de renina.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora o hiperaldosteronismo primário seja causa de HAS resistente, o perfil clínico de doença aterosclerótica difusa em idoso aponta primariamente para hipertensão renovascular."
+      },
+      {
+        "letra": "D",
+        "texto": "Não são necessários exames adicionais.",
+        "correta": false,
+        "explicacao": "Incorreto. O paciente está com PA não controlada apesar de terapia tripla otimizada, caracterizando hipertensão resistente que requer investigação de causas secundárias."
+      }
+    ],
+    "id": "q_1796673586711_9"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem de 70 anos, com hipertensão arterial de longa data, desenvolve, há 3 meses, níveis pressóricos mais altos apesar do aumento das doses dos medicamentos. Refere também claudicação intermitente na perna esquerda. É tabagista e a filha garante que o pai toma os medicamentos corretamente. É mais provável que esse paciente apresente, dentre as opções abaixo,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nódulo adrenal funcionante.",
+        "correta": false,
+        "explicacao": "Incorreto. Nódulos adrenais funcionantes (como adenomas produtores de aldosterona ou cortisol) causam HAS secundária, mas não justificam a claudicação intermitente."
+      },
+      {
+        "letra": "B",
+        "texto": "tolerância aos medicamentos.",
+        "correta": false,
+        "explicacao": "Incorreto. Tolerância medicamentosa não é o termo fisiopatológico adequado para o agravamento da HAS nesse contexto."
+      },
+      {
+        "letra": "C",
+        "texto": "placa de ateroma em artéria renal.",
+        "correta": true,
+        "explicacao": "Correto. O paciente é idoso, tabagista, com doença vascular periférica manifestada por claudicação intermitente e piora recente da hipertensão. O achado sugere doença aterosclerótica sistêmica difusa, sendo a placa de ateroma na artéria renal (estenose de artéria renal aterosclerótica) a causa mais provável da hipertensão renovascular secundária."
+      },
+      {
+        "letra": "D",
+        "texto": "pseudo-hipertensão.",
+        "correta": false,
+        "explicacao": "Incorreto. Pseudo-hipertensão decorre da calcificação severa da artéria braquial (sinal de Osler positivo), o que não explica a claudicação e o perfil global do paciente."
+      },
+      {
+        "letra": "E",
+        "texto": "hipertensão do \"jaleco branco\".",
+        "correta": false,
+        "explicacao": "Incorreto. O paciente apresenta piora progressiva dos níveis pressóricos e sintomas de doença vascular sistêmica, descartando o efeito isolado do jaleco branco."
+      }
+    ],
+    "id": "q_1796673586711_10"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Em relação à hipertensão renovascular, qual característica é mais associada à etiologia aterosclerótica em oposição à hiperplasia fibromuscular?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ausência de história familiar de hipertensão.",
+        "correta": false,
+        "explicacao": "Incorreto. A história familiar de hipertensão pode estar presente em ambas as etiologias."
+      },
+      {
+        "letra": "B",
+        "texto": "Gênero feminino.",
+        "correta": false,
+        "explicacao": "Incorreto. A hiperplasia fibromuscular é muito mais comum em mulheres jovens, enquanto a aterosclerótica predomina em homens idosos."
+      },
+      {
+        "letra": "C",
+        "texto": "Há maior probabilidade de progressão para oclusão completa da artéria renal.",
+        "correta": true,
+        "explicacao": "Correto. A doença aterosclerótica da artéria renal tende a ser progressiva, podendo levar à oclusão completa do vaso e atrofia renal associada, ao contrário da hiperplasia fibromuscular, que raramente oclui completamente após a intervenção inicial ou tratamento clínico."
+      },
+      {
+        "letra": "D",
+        "texto": "Idade inferior a 60 anos.",
+        "correta": false,
+        "explicacao": "Incorreto. A etiologia aterosclerótica ocorre tipicamente em pacientes com mais de 50-60 anos, ao passo que a hiperplasia fibromuscular acomete indivíduos mais jovens (< 50 anos)."
+      }
+    ],
+    "id": "q_1796673586711_11"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Em relação à etiologia do infarto renal, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "As duas principais causas de infarto renal são tromboembolismo e trombose in situ.",
+        "correta": true,
+        "explicacao": "Correto. O infarto renal ocorre tipicamente por interrupção do fluxo sanguíneo arterial, sendo suas principais causas o tromboembolismo (geralmente de origem cardíaca, como na fibrilação atrial) e a trombose in situ sobre uma placa aterosclerótica ou lesão vascular."
+      },
+      {
+        "letra": "B",
+        "texto": "A principal causa é o ateroembolismo",
+        "correta": false,
+        "explicacao": "Incorreto. O ateroembolismo causa insuficiência renal progressiva e microinfartos difusos, mas a principal causa de infarto renal agudo macroscópico é o tromboembolismo (cardioembólico)."
+      },
+      {
+        "letra": "C",
+        "texto": "A fibrilação atrial não é um fator de risco para infarto renal.",
+        "correta": false,
+        "explicacao": "Incorreto. A fibrilação atrial é o principal fator de risco para cardioembolismo, sendo uma causa clássica de infarto renal embólico."
+      },
+      {
+        "letra": "D",
+        "texto": "Síndrome antifosfolipide, trombofilia e outros estados de hipercoagulabilidade não são fatores de risco para infarto renal.",
+        "correta": false,
+        "explicacao": "Incorreto. Estados de hipercoagulabilidade e trombofilias aumentam significativamente o risco de trombose in situ e eventos tromboembólicos renais."
+      }
+    ],
+    "id": "q_1796673586711_12"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Mulher de 40 anos sem histórico relevante é atendida com quadro de mal-estar, palpitações e cãibras. Não há etilismo, tabagismo ou uso de drogas ilícitas. Ao exame físico: pressão arterial: 170 x 98 mmHg; frequência cardíaca: 68 bpm; avaliação neurológica: sem déficit focal; exame cardiopulmonar: normal. Os exames são notáveis para hemograma, coagulograma, glicemia, função renal e bioquímica normais; sódio: 141 mEq/L; potássio: 3,4 mEq/L. A ultrassonografia da artéria renal demonstra aumento da velocidade à direita, com uma ligeira redução no tamanho do rim direito. A angiotomografia abdominal com contraste é apresentada a seguir: Com base nos dados e na imagem apresentados, nesse momento, é prioritário, no manejo dessa paciente, realizar",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "angiografia por ressonância magnética abdominal.",
+        "correta": false,
+        "explicacao": "Incorreto. A angiotomografia já foi realizada e demonstrou a lesão; não há necessidade de outro exame de imagem semelhante."
+      },
+      {
+        "letra": "B",
+        "texto": "cintilografia renal.",
+        "correta": false,
+        "explicacao": "Incorreto. A cintilografia não acrescenta conduta prioritária frente ao diagnóstico anatômico já estabelecido."
+      },
+      {
+        "letra": "C",
+        "texto": "desnervação renal por cateter.",
+        "correta": false,
+        "explicacao": "Incorreto. A desnervação renal é procedimento experimental/refratário e não o tratamento de escolha para hipertensão renovascular por displasia fibromuscular."
+      },
+      {
+        "letra": "D",
+        "texto": "implante de stent na artéria renal.",
+        "correta": false,
+        "explicacao": "Incorreto. Na displasia fibromuscular, o tratamento de escolha é a angioplastia com balão transluminal percutânea (sem colocação de stent), diferentemente da etiologia aterosclerótica."
+      },
+      {
+        "letra": "E",
+        "texto": "terapia anti-hipertensiva.",
+        "correta": true,
+        "explicacao": "Correto. Embora a paciente tenha hipertensão renovascular (provavelmente por displasia fibromuscular devido à idade jovem e imagem característica), o manejo inicial prioritário e fundamental em qualquer crise hipertensiva ou hipertensão sintomática/grave é o controle pressórico com terapia anti-hipertensiva adequada antes ou em paralelo aos procedimentos intervencionistas definitivos."
+      }
+    ],
+    "id": "q_1796673586711_13"
+  },
+  {
+    "tema": "Nefro dç vascular rim",
+    "enunciado": "Homem, 57 anos, portador de DM tipo 2. Devido ao histórico de dor precordial, realizou cateterismo cardíaco.Duas semanas após o procedimento, evoluiu com livedo reticular de membros inferiores e redução do volume urinário. Exames laboratoriais: Hb/Ht: 12/37%; leucócitos: 8400/mm³ (12% de eosinófilos e 64% de neutrófilos); sódio: 138 mEq/L; potássio: 4,4 mEq/L; ureia: 130 mg/dL; creatinina: 3,5 mg/dL. A hipótese diagnóstica mais provável para esse caso é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Nefropatia por contraste.",
+        "correta": false,
+        "explicacao": "Incorreto. A nefropatia por contraste cursa com insuficiência renal oligúrica ou não oligúrica nas primeiras 24-48 horas pós-exposição e costuma se resolver espontaneamente em dias, sem eosinofilia ou livedo reticular."
+      },
+      {
+        "letra": "B",
+        "texto": "Glomerulonefrite aguda.",
+        "correta": false,
+        "explicacao": "Incorreto. Não há evidências de síndrome nefrítica clássica ou infecção prévia que justifiquem glomerulonefrite aguda."
+      },
+      {
+        "letra": "C",
+        "texto": "Nefrite intersticial aguda.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora cursa com eosinofilia, o livedo reticular e o antecedente temporal de cateterismo apontam especificamente para a embolização de cristais."
+      },
+      {
+        "letra": "D",
+        "texto": "Ateroembolismo renal.",
+        "correta": true,
+        "explicacao": "Correto. O quadro clínico clássico de ateroembolismo (síndrome dos êmbolos de colesterol) inclui história recente de manipulação da aorta (cateterismo cardíaco), período de latência de dias a semanas, livedo reticular em membros inferiores, eosinofilia periférica e deterioração progressiva da função renal."
+      },
+      {
+        "letra": "E",
+        "texto": "Necrose tubular aguda.",
+        "correta": false,
+        "explicacao": "Incorreto. NTA não explica a presença de livedo reticular e eosinofilia."
+      }
+    ],
+    "id": "q_1796673586711_14"
+  },
+  {
     "tema": "Nefro dç tubuloinstersticiais",
     "enunciado": "Qual é o exame mais indicado para avaliação de necrose de papila renal em paciente com anemia falciforme?",
     "alternativas": [
