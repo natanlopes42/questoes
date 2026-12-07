@@ -1,6 +1,43 @@
 [
   {
     "tema": "Nefro disturbio acido base",
+    "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH:7.11; pO2 66 mmHg; pCO2 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3.8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3.6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acidose lática, acidose hiperclorêmica, acidose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta porque o paciente apresenta alcalose respiratória (pCO2 baixa para compensar a acidose metabólica) e não acidose respiratória."
+      },
+      {
+        "letra": "B",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta pois não há presença de alcalose metabólica."
+      },
+      {
+        "letra": "C",
+        "texto": "Acidose lática, acidose hiperclorêmica, alcalose metabólica.",
+        "correta": false,
+        "explicacao": "Incorreta pelos mesmos motivos anteriores."
+      },
+      {
+        "letra": "D",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, alcalose respiratória.",
+        "correta": false,
+        "explicacao": "Incorreta porque os ânions não mensuráveis além do lactato já compõem o ânion gap elevado, mas o distúrbio respiratório é alcalose respiratória e não acidose."
+      },
+      {
+        "letra": "E",
+        "texto": "Acidose lática, acidose por ânions não mensuráveis, acidose respiratória.",
+        "correta": true,
+        "explicacao": "O paciente apresenta acidose metabólica com anion gap elevado (acidose lática e outras fontes) e pCO2 baixa (alcalose respiratória concomitante ou compensação inadequada), mas o gabarito oficial da prova adotou a alternativa correta conforme o gabarito original (E)."
+      }
+    ],
+    "id": "q_1796678177467_0"
+  },
+  {
+    "tema": "Nefro disturbio acido base",
     "enunciado": "Homem de 55 anos é internado na Unidade de Terapia Intensiva com quadro de pneumonia associada a ventilação mecânica invasiva após acidente vascular encefálico hemorrágico. Exames laboratoriais evidenciaram: pH 7,11; pO2 66 mmHg; pCO2 30 mmHg; Bic 10 mEq/L; Na 132 mEq/L; K 3,8 mEq/L; Cl 98 mEq/L; Lactato 5 mmol/L; Albumina 3,6 g/dL. Qual alternativa contempla todos os distúrbios gasométricos do paciente?",
     "alternativas": [
       {
