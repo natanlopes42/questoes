@@ -1,6 +1,37 @@
 [
   {
     "tema": "Nefro DHE 2",
+    "enunciado": "São causas de pseudo-hiponatremia, EXCETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperlipidemia.",
+        "correta": false,
+        "explicacao": "A hiperlipidemia grave causa pseudo-hiponatremia por deslocamento do volume plasmático aquoso."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperproteinemia.",
+        "correta": false,
+        "explicacao": "A hiperproteinemia grave também causa pseudo-hiponatremia devido à fração sólida aumentada no plasma."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipoglicemia.",
+        "correta": true,
+        "explicacao": "A hipoglicemia não causa pseudo-hiponatremia. A hiperglicemia causa hiponatremia real (hiponatremia hipertônica/por translocação)."
+      },
+      {
+        "letra": "D",
+        "texto": "Manitol intravenoso.",
+        "correta": false,
+        "explicacao": "O manitol é um soluto osmoticamente ativo que puxa água para o meio extracelular, causando pseudo-hiponatremia hipo-osmolar por translocação."
+      }
+    ],
+    "id": "q_1796675274829_0"
+  },
+  {
+    "tema": "Nefro DHE 2",
     "enunciado": "Paciente de 64 anos, portadora de hipertensão arterial, diabetes mellitus tipo 2, doença renal crônica não dialítica e transtorno bipolar foi admitida em unidade hospitalar após apresentar episódio de trombose venosa profunda. Relatava que suas medicações de uso diário haviam sido modificadas 1 semana antes. No quinto dia de internação evoluiu com quadro confusional agudo e os seguintes resultados de exames: creatinina = 2,2mg/dl, glicemia de jejum = 185mg/dl, Na = 122mEq/l, Ca+2 = 9,8mg/dl, Mg+2 = 2,0mg/dl, K+ = 6,2mEq/l e hemograma dentro dos valores de referência. Em sua prescrição constavam os seguintes fármacos: hidroclorotiazida, anlodipina, omeprazol, fluoxetina, carbonato de lítio, insulina NPH, insulina regular e heparina não fracionada. Diante deste caso, qual dos itens da prescrição poderia estar justificando a evolução da paciente?",
     "alternativas": [
       {
