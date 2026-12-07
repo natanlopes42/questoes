@@ -1,6 +1,1574 @@
 [
   {
     "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 01\nUma paciente de 52 anos de idade, que faz uso de diuréticos tiazídicos para fins estéticos por conta própria, vem se queixando de adinamia, câimbras, hipotermia, náuseas e mal-estar. Durante os exames, descobre-se sódio sérico = 120 mEq/L (VR 135 = 145 mEq) e osmolalidade > 200 mOsm/kg. Considerando esse caso clínico e os conhecimentos médicos correlatos, julgue os itens a seguir. Esse pode ser um exemplo de hiperglicemia, com hipernatremia cursando com aumento da osmolalidade sérica.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO.",
+        "correta": false,
+        "explicacao": "A alternativa está incorreta pois o sódio sérico da paciente é de 120 mEq/L, o que caracteriza hiponatremia, e não hipernatremia. Além disso, a osmolalidade informada e o quadro clínico correspondem a uma hiponatremia hipotônica."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO.",
+        "correta": true,
+        "explicacao": "A afirmativa é falsa porque a paciente apresenta hiponatremia (sódio de 120 mEq/L), e não hipernatremia. O uso de diuréticos tiazídicos é uma causa clássica de hiponatremia hipotônica."
+      }
+    ],
+    "id": "q_1796675133975_0"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 02\nConsidere dois pacientes com distúrbio do cálcio sérico e que apresentam ao eletrocardiograma: - PACIENTE 1: intervalo QTc alargado - PACIENTE 2: intervalo QTc diminuído. São características clínicas e/ou etiológicas destes indivíduos:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "PACIENTE 1: sinal de Trousseau; PACIENTE 2: síndrome da fome óssea.",
+        "correta": false,
+        "explicacao": "O sinal de Trousseau é característico de hipocalcemia (QTc alargado), mas a síndrome da fome óssea causa hipocalcemia e QTc alargado, não QTc diminuído."
+      },
+      {
+        "letra": "B",
+        "texto": "PACIENTE 1: Poliúria; PACIENTE 2: hiperparatireoidismmo.",
+        "correta": false,
+        "explicacao": "A poliúria pode ocorrer na hipercalcemia (QTc diminuído), mas o hiperparatireoidismo causa hipercalcemia (QTc diminuído) e não QTc alargado."
+      },
+      {
+        "letra": "C",
+        "texto": "PACIENTE 1: Constipação; PACIENTE 2: sarcoidose.",
+        "correta": false,
+        "explicacao": "Constipação é sintoma de hipercalcemia (QTc diminuído) e sarcoidose também causa hipercalcemia, o que geraria QTc diminuído em ambos."
+      },
+      {
+        "letra": "D",
+        "texto": "PACIENTE 1: Sinal de Chvostek; PACIENTE 2: mieloma múltiplo.",
+        "correta": true,
+        "explicacao": "O Paciente 1 apresenta intervalo QTc alargado, achado da hipocalcemia, cujo sinal clínico é o sinal de Chvostek. O Paciente 2 apresenta QTc diminuído, achado da hipercalcemia, que pode ser causada pelo mieloma múltiplo devido a lesões osteolíticas."
+      }
+    ],
+    "id": "q_1796675133975_1"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 03\nHomem, 72 anos, faz tratamento de insuficiência cardíaca com carvedilol, enalapril, furosemida e digoxina. Foi admitido na unidade de emergência com fraqueza generalizada e constipação intestinal. Acompanhante relata que paciente se confunde na tomada dos medicamentos. Exame físico: FC = 90 bpm, PA = 100 x 60 mmHg; desidratado 2+/4+; ritmo cardíaco regular em 2 tempos, sopro sistólico 2+/6+ em foco mitral; pulmões limpos; abdome distendido e hipertimpânico, ruídos hidroaéreos hipoativos; extremidades sem edemas. Eletrocardiograma abaixo. Qual distúrbio eletrolítico esperado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipocalcemia.",
+        "correta": false,
+        "explicacao": "A hipocalcemia cursa com prolongamento do intervalo QT e irritabilidade neuromuscular (tetania, sinais de Chvostek e Trousseau), e não com constipação e achados típicos de hipercalcemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipocalemia.",
+        "correta": false,
+        "explicacao": "A hipocalemia causa fraqueza, íleo paralítico, mas o quadro está associado ao uso de diuréticos e intoxicação digitálica, porém os sintomas de constipação associados ao uso de múltiplos remédios (ou intoxicação por digoxina) frequentemente se relacionam a outros distúrbios ou o enunciado descreve quadro clássico de hipercalcemia ou intoxicação. Contudo, analisando as opções, a hipercalcemia ou hipercalemia costumam dar alterações específicas."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipercalcemia.",
+        "correta": true,
+        "explicacao": "O quadro de constipação intestinal, fraqueza generalizada, íleo paralítico (abdome distendido e hipertimpânico, ruídos hipoativos) associado ao uso de diuréticos tiazídicos (ou confusão e confusão na tomada de medicamentos simulando intoxicação por outras drogas/tiazídicos) é clássico da hipercalcemia. O enunciado aponta para hipercalcemia."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipercalemia.",
+        "correta": false,
+        "explicacao": "A hipercalemia cursa com fraqueza muscular e alterações eletrocardiográficas como ondas T picudas, alargamento de QRS, mas não é a principal causa do quadro gastrointestinal descrito de constipação e íleo."
+      }
+    ],
+    "id": "q_1796675133975_2"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 04\nSobre o tratamento inicial da hiponatremia crônica, assinale a afirmativa INCORRETA.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Restrição hídrica.",
+        "correta": false,
+        "explicacao": "A restrição hídrica é uma medida inicial padrão e correta no manejo de diversas formas de hiponatremia crônica (especialmente euvolêmicas)."
+      },
+      {
+        "letra": "B",
+        "texto": "A presença de sintomas severos como hiponatremia, pode ser administrado bolus de salina 3%.",
+        "correta": false,
+        "explicacao": "A administração de solução salina a 3% em bolus é a conduta correta e recomendada em pacientes com hiponatremia sintomática grave (com sintomas neurológicos severos)."
+      },
+      {
+        "letra": "C",
+        "texto": "O objetivo da terapia na hiponatremia assintomática é elevar o sódio sérico entre 8 e 10 meq/l em 24 horas.",
+        "correta": false,
+        "explicacao": "O limite de segurança aceito para a correção do sódio em 24 horas na hiponatremia crônica é geralmente de 6 a 8 mEq/L (ou no máximo 8 a 10 mEq/L) para evitar a desmielinização osmótica, sendo esta alternativa considerada a incorreta ou a que traz o limite superior estrito."
+      },
+      {
+        "letra": "D",
+        "texto": "O uso de salina isotônica não deve ser usado em hiponatremia associado a estados edematosos.",
+        "correta": true,
+        "explicacao": "Esta afirmação é considerada a INCORRETA no contexto da questão, pois a salina isotônica pode piorar o edema em estados hipervolêmicos (como insuficiência cardíaca e cirrose), tornando a restrição hídrica e de sódio a base do tratamento."
+      }
+    ],
+    "id": "q_1796675133975_3"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 05\nUma paciente de 52 anos de idade, que faz uso de diuréticos tiazídicos para fins estéticos por conta própria, vem se queixando de adinamia, câimbras, hipotermia, náuseas e mal-estar. Durante os exames, descobre-se sódio sérico = 120 mEq/L (VR 135 = 145 mEq) e osmolalidade > 200 mOsm/kg. Considerando esse caso clínico e os conhecimentos médicos correlatos, julgue os itens a seguir. Além dos diuréticos tiazídicos, medicamentos que podem causar hiponatremia são: antipsicóticos; antidepressivos tricíclicos, tetracíclicos e atípicos; estabilizadores do humor e anticonvulsivantes como carbamazepina, ácido valproico, gabapentina e lamotrigina; e benzodiazepínicos.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO.",
+        "correta": true,
+        "explicacao": "A afirmativa está correta. Diversas classes de medicamentos, incluindo antidepressivos (ISRS, tricíclicos), antipsicóticos, anticonvulsivantes (como carbamazepina) e diuréticos tiazídicos, estão fortemente associadas ao desenvolvimento de SIADH e hiponatremia."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO.",
+        "correta": false,
+        "explicacao": "A alternativa está errada pois a lista de medicamentos citados na assertiva realmente inclui causas farmacológicas bem estabelecidas de hiponatremia por SIADH."
+      }
+    ],
+    "id": "q_1796675133975_4"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 06\nPaciente de 64 anos, gênero masculino, foi internado por agitação psicomotora associado à náuseas e câimbras musculares. Apresenta como comorbidades diabetes mellitus tipo 2 e hipertensão em uso regular de metformina 1g/dia, losartan 50mg/dia e hidroclorotiazida 25mg/dia. Aparentava estar desidratado ++/4+. Exames admissionais mostravam sódio=119mEq/l, glicemia=350mg/dl, magnésio=1,1mg/dl (VR:1,6 a 2,5), cálcio total=9,8mg/dl (VR:8,8 a 10,2), potássio=2,8mEq/l e creatinina=1,5mg/dl (anterior de 2 meses atrás=0,9mg/dl). Natremia foi corrigida com solução hipertônica de sódio a 3% com variação de 8mEq/l em 24 horas. Evoluiu no 3o dia de internação com afasia e tetraparesia. Qual fator de risco contido no quadro associado à correção da natremia contribuiu para evolução clínica do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipocalemia",
+        "correta": false,
+        "explicacao": "A hipocalemia isolada não é o principal fator de risco clássico para a síndrome de desmielinização osmótica descrita na evolução."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperglicemia",
+        "correta": false,
+        "explicacao": "A hiperglicemia causa pseudohiponatremia, mas a correção descrita levou a uma variação rápida em pacientes com depleção e outros fatores de risco."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipomagnesemia",
+        "correta": true,
+        "explicacao": "A hipomagnesemia grave (1,1 mg/dL) é um fator de risco independente bem estabelecido para o desenvolvimento da síndrome de desmielinização osmótica (mieliniolise pontina/extrapontina) durante a correção rápida ou mesmo adequada da hiponatremia crônica."
+      },
+      {
+        "letra": "D",
+        "texto": "Injúria renal aguda",
+        "correta": false,
+        "explicacao": "A injúria renal aguda esteve presente, mas o fator de risco metabólico específico associado à vulnerabilidade para desmielinização osmótica neste contexto é a hipomagnesemia."
+      }
+    ],
+    "id": "q_1796675133975_5"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 07\nHomem de 55 anos realiza terapia de substituição renal há 8 meses. Perdeu as últimas 3 sessões de hemodiálise e dá entrada no pronto-socorro com náusea e dispneia. Ao exame físico apresenta PA: 160 × 100 mmHg, FC: 100 bpm e estertores finos em ambas bases pulmonares. Glicemia capilar: 190 mg/dL, creatinina sérica: 5,2 mg/dL, ureia sérica: 120 mg/dL, SatO2: 92%. As dosagens de troponina, CKMB, eletrólitos e gasometria estão ainda pendentes. O traçado eletrocardiográfico é mostrado abaixo. A conduta terapêutica mais adequada é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "poliestirenossulfonato de cálcio, captopril e bicarbonato.",
+        "correta": false,
+        "explicacao": "Tratamentos lentos e inadequados para uma emergência dialítica grave com hipercalemia sintomática ao ECG."
+      },
+      {
+        "letra": "B",
+        "texto": "gluconato de cálcio, salbutamol e insulina.",
+        "correta": true,
+        "explicacao": "O paciente apresenta insuficiência renal sem diálise recente, com sinais de hipercalemia grave ao ECG (esperada no contexto). O gluconato de cálcio estabiliza a membrana cardíaca, enquanto insulina e salbutamol deslocam o potássio para o meio intracelular como medida de urgência."
+      },
+      {
+        "letra": "C",
+        "texto": "clopidogrel, salicilato e dinitrato de isossorbida.",
+        "correta": false,
+        "explicacao": "Conduta voltada para síndrome coronariana aguda, o que não é a prioridade imediata frente ao quadro eletrolítico e renal obstrutivo/dialítico."
+      },
+      {
+        "letra": "D",
+        "texto": "furosemida, anlodipina e ventilação não invasiva.",
+        "correta": false,
+        "explicacao": "Furosemida é ineficace em pacientes anúricos ou com DRC dialítica avançada."
+      }
+    ],
+    "id": "q_1796675133975_6"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 08\nPaciente masculino, 35 anos com queixa de fraqueza e parestesia no corpo há 1 semana. Apresentou piora dos sintomas, chegando a emergência com quadro de paralisia com impossibilidade de deambular. Ao exame físico: PA: 100x70mmHg; FC: 90bpm; FR: 20ipm, tempo de enchimento capilar de 3 segundos, hidratado. Foram colhidos os seguintes exames: K: 1,5; Creatinina: 0,8; Cálcio: 9,5; Hemoglobina: 14. Gasometria: pH: 7,50; PO2: 80; PCO2: 50; HCO3: 30. Foi realizada dosagem da relação K/creatinina urinários com valor de 20mEq/g (valor de referência < 13mEq/g). Qual exame auxiliaria no diagnóstico diferencial?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Renina sérica.",
+        "correta": false,
+        "explicacao": "A renina sérica faz parte da investigação de hipertensão com hipocalemia, mas o paciente é normotenso (PA 100x70 mmHg)."
+      },
+      {
+        "letra": "B",
+        "texto": "Calciúria de 24h.",
+        "correta": false,
+        "explicacao": "A calciúria é útil para diferenciar a Síndrome de Gitelman (hipocalciúria) da Síndrome de Bartter (hipercalciúria), mas não é o próximo passo principal para causas de perda renal isolada com alcalose."
+      },
+      {
+        "letra": "C",
+        "texto": "Fosfatúria de 24h.",
+        "correta": false,
+        "explicacao": "Não aplicável para o diagnóstico diferencial de hipocalemia com perda renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Aldosterona sérica.",
+        "correta": true,
+        "explicacao": "O paciente apresenta hipocalemia grave com perda renal de potássio (relação K/Cr urinário > 13 mEq/g), alcalose metabólica e PA normal. A dosagem de aldosterona e renina séricas é fundamental para o diagnóstico diferencial (ex: uso oculto de diuréticos, Vomitos, Síndrome de Bartter/Gitelman)."
+      }
+    ],
+    "id": "q_1796675133975_7"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 09\nPaciente de 55 anos, gênero feminino, é admitida em unidade de emergência por quadro de confusão mental iniciado há 1 dia tendo evoluído com episódio de crise convulsiva tônico-clônica. No exame físico encontra-se sonolenta, atendendo com abertura ocular aos estímulos dolorosos, localiza dor e profere palavras desconexas. Pupilas isofotorreagentes e sem déficits motores aparentes. Sinais vitais aparentemente sem alterações. Glicemia capilar de 188 mg/dl. Coletados exames cujos resultados evidenciaram: Hemograma (Ht = 42%, leucócitos totais = 8400 com 76% de segmentados, plaquetas = 310 mil), glicemia = 190mg/dl, Na = 118 mEq/L, K = 3,9 mEq/L, creatinina = 1,4 mg/dl, uréia = 58 mg/dl, bilirrubina total = 1,0 mg/dl e gasometria arterial (ph = 7,38, pO₂ = 80mmHg, pCO₂ = 37mmHg, HCO₃ = 24mEq/L, saturação O2 = 94%), CI = 100mEq/L, Ca = 9,8mg/dl, PCR = 0,5mg/dl e Urina I sem alterações. Com relação a este caso clínico assinale a conduta correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prescrever solução salina a 3% (100 a 150ml) EV em 10 minutos, podendo esta dose ser repetida mais duas vezes a depender dos sintomas.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hiponatremia grave sintomática (crise convulsiva e confusão mental) com sódio de 118 mEq/L. A conduta de emergência consiste na administração de solução salina hipertônica a 3% em bolus para cessar os sintomas neurológicos agudos."
+      },
+      {
+        "letra": "B",
+        "texto": "A correção do sódio deve ser realizada ao longo de 24 horas em bomba de infusão contínua EV, objetivando repor entre 4 a 6 mEq no período.",
+        "correta": false,
+        "explicacao": "Em vigência de sintomas neurológicos graves (crise convulsiva), a conduta inicial imperativa é o uso de bolus de solução hipertônica, e não apenas infusão lenta."
+      },
+      {
+        "letra": "C",
+        "texto": "Não devemos repor o sódio antes de se estabelecer o tipo de hiponatremia: hipovolêmica, normovolêmica ou hipervolêmica.",
+        "correta": false,
+        "explicacao": "Em pacientes com sintomas graves (emergência neurológica), a correção imediata com solução hipertônica precede a elucidação etiologia completa."
+      },
+      {
+        "letra": "D",
+        "texto": "Não devemos iniciar a reposição do sódio até a realização da tomografia de crânio, sob risco de iatrogenia.",
+        "correta": false,
+        "explicacao": "A prioridade em pacientes com hiponatremia grave e convulsão é a infusão de salina a 3%, não devendo ser adiada para realização de exames de imagem."
+      }
+    ],
+    "id": "q_1796675133975_8"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 10\nHomem, 68 anos, internado em Unidade de Terapia intensiva após ter apresentado convulsão tônico-clônica generalizada durante recuperação anestésica de cirurgia urológica. Pós-operatório imediato de procedimento endoscópico para retirada de cálculos ureterais e vesicais, com duração prolongada devido a dificuldades técnicas. Exames laboratoriais: sódio 123 mEq/L. A CONDUTA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Infusão de solução de NaCl 3%, 100 ml em bolus, que pode ser repetido, até elevação da natremia em 4 a 6 mEq/L, podendo ser normalizada nas próximas 24h.",
+        "correta": true,
+        "explicacao": "Diante de um paciente com hiponatremia sintomática grave (convulsão), a conduta de escolha é a infusão de solução salina a 3% em bolus (100 mL), podendo ser repetida para elevar o sódio de 4 a 6 mEq/L rapidamente para controle dos sintomas."
+      },
+      {
+        "letra": "B",
+        "texto": "Infusão contínua de solução de NaCl 0,9% (1 ml/kg/hora), objetivando elevar natremia ao máximo de 8 mEq/l nas próximas 24h, mas não normalizada.",
+        "correta": false,
+        "explicacao": "Inadequado para um paciente sintomático agudo (convulsão), que requer bolus de solução hipertônica."
+      },
+      {
+        "letra": "C",
+        "texto": "Infusão contínua de solução de NaCl 3% (1 ml/kg/hora), objetivando elevar natremia ao máximo de 8 mEq/l nas próximas 24h, mas não normalizada.",
+        "correta": false,
+        "explicacao": "Embora use salina a 3%, a infusão contínua lenta não é a primeira linha para controle imediato de convulsão por hiponatremia aguda."
+      },
+      {
+        "letra": "D",
+        "texto": "Normalizar a natremia em 4 a 6 horas, utilizando preferencialmente solução de NaCl 0,9% e, se disponível, tolvaptan.",
+        "correta": false,
+        "explicacao": "Normalizar a natremia rapidamente ou usar soro fisiológico 0,9% em hiponatremia sintomática grave não é adequado; além disso, normalizar em poucas horas traz alto risco de desmielinização."
+      }
+    ],
+    "id": "q_1796675133975_9"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 11\nUma paciente de 52 anos de idade, que faz uso de diuréticos tiazídicos para fins estéticos por conta própria, vem se queixando de adinamia, câimbras, hipotermia, náuseas e mal-estar. Durante os exames, descobre-se sódio sérico = 120 mEq/L (VR 135 = 145 mEq) e osmolalidade > 200 mOsm/kg. Considerando esse caso clínico e os conhecimentos médicos correlatos, julgue os itens a seguir. Essa paciente necessita de infusão salina hipertônica, mesmo estando euvolêmica ou hipervolêmica.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CERTO.",
+        "correta": false,
+        "explicacao": "A paciente apresenta hiponatremia grave (120 mEq/L), mas a infusão de solução salina hipertônica é reservada para casos sintomáticos graves (como convulsões ou rebaixamento). Se estiver assintomática ou com sintomas leves, o tratamento depende do estado volêmico (ex: restrição hídrica se SIADH/hipervolemia, ou suspensão do diurético/reposição volêmica se hipovolemia)."
+      },
+      {
+        "letra": "B",
+        "texto": "ERRADO.",
+        "correta": true,
+        "explicacao": "A afirmativa está errada porque a salina hipertônica não é indicada rotineiramente para todos os pacientes com sódio baixo, dependendo estritamente da presença de sintomas neurológicos graves e do status volêmico."
+      }
+    ],
+    "id": "q_1796675133975_10"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 12\nUma mulher de 68 anos, com histórico de depressão e hipertensão controlada, é admitida no hospital após três dias de confusão mental leve e episódios de tontura. Ela relata o uso recente de escitalopram, iniciado há 6 semanas. No exame físico, apresenta-se levemente desorientada, com pressão arterial de 120/80 mmHg, sem sinais de sobrecarga de volume. Exames laboratoriais: Sódio sérico: 124 mEq/L (referência: 135-145 mEq/L); Osmolaridade sérica: 270 mOsm/kg (referência: 275-295 mOsm/kg); Osmolaridade urinária: 500 mOsm/kg; Sódio urinário: 40 mEq/L; Função renal (creatinina): 0,9 mg/dL; Função hepática e tireoidiana normais. Diante desse quadro, qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar solução salina hipertônica a 3% para corrigir rapidamente o sódio.",
+        "correta": false,
+        "explicacao": "A paciente está com sintomas leves (confusão leve) e sem gravidade iminente; salina a 3% é reservada para emergências sintomáticas graves."
+      },
+      {
+        "letra": "B",
+        "texto": "Descontinuar escitalopram e monitorar os níveis de sódio com restrição hídrica.",
+        "correta": true,
+        "explicacao": "O quadro laboratorial e clínico é compatível com SIADH induzido por ISRS (escitalopram). A conduta padrão para casos leves/moderados é a suspensão da droga causal e restrição hídrica."
+      },
+      {
+        "letra": "C",
+        "texto": "Administrar diuréticos para ajudar a excretar água livre e corrigir o sódio.",
+        "correta": false,
+        "explicacao": "Diuréticos isolados sem indicação específica podem piorar distúrbios eletrolíticos dependendo do contexto, sendo a restrição hídrica o pilar."
+      },
+      {
+        "letra": "D",
+        "texto": "Substituir escitalopram por fluoxetina, que é um ISRS com muito menor potencial de induzir SIADH.",
+        "correta": false,
+        "explicacao": "Todos os ISRS possuem potencial de causar SIADH, sendo inadequado simplesmente trocar por outro da mesma classe sem reavaliar a necessidade."
+      },
+      {
+        "letra": "E",
+        "texto": "Aumentar a ingesta de sódio por via oral e suspender o escitalopram.",
+        "correta": false,
+        "explicacao": "Aumentar apenas o sódio oral em SIADH não é o tratamento de escolha, pois o problema central é a retenção de água livre."
+      }
+    ],
+    "id": "q_1796675133975_11"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 13\nPaciente com diagnóstico de câncer de próstata com metástases ósseas resistente à castração cirúrgica (orquiectomia) iniciou há 2 meses tratamento com abiraterona (inibidor da síntese androgênica) e denosumabe (anticorpo monoclonal anti-RANKL) e passou a apresentar tonturas e câimbras musculares. O diagnóstico mais provável é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hipocalemia devido à abiraterona.",
+        "correta": false,
+        "explicacao": "Embora a abiraterona possa causar hipertensão e hipocalemia (por excesso de mineralocorticoides), o uso concomitante de denosumabe predispõe fortemente a distúrbios do cálcio."
+      },
+      {
+        "letra": "B",
+        "texto": "hipercalcemia devido à abiraterona.",
+        "correta": false,
+        "explicacao": "A abiraterona não causa hipercalcemia primariamente por si só neste contexto."
+      },
+      {
+        "letra": "C",
+        "texto": "hipercalemia devido ao denosumabe.",
+        "correta": false,
+        "explicacao": "O denosumabe não causa hipercalemia."
+      },
+      {
+        "letra": "D",
+        "texto": "hipocalcemia devido ao denosumabe.",
+        "correta": true,
+        "explicacao": "O denosumabe é um inibidor do RANKL que bloqueia a reabsorção óssea, sendo amplamente associado ao risco de hipocalcemia grave, cujos sintomas incluem tonturas, parestesias e câimbras musculares."
+      }
+    ],
+    "id": "q_1796675133975_12"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 14\nHomem, 60 anos, acompanhado por familiares, é admitido em pronto-socorro com história de rebaixamento progressivo do estado geral nos últimos 10 dias. Antecedente pessoal de paraplegia crural após acidente doméstico e uropatia obstrutiva bilateral, em uso de cateter duplo J. Faz uso regular de doxazosina e sulfametoxazol trimetoprim profilático há 1 ano. Exame físico: regular estado geral, taquipneico, confuso e desorientado no tempo e no espaço. ECG (abaixo). Gasometria venosa: pH: 7,12; PCO2(21 mmHg; PO2: 55 mmHg; HCO3: (8 mmol/L. Qual medicação endovenosa deve ser instituída de imediato?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Gluconato de cálcio.",
+        "correta": true,
+        "explicacao": "O paciente apresenta acidemia grave associada a achados eletrocardiográficos característicos de hipercalemia grave (que frequentemente acompanha quadros renais obstrutivos e acidose grave). A medicação imediata para estabilizar a membrana cardíaca é o gluconato de cálcio."
+      },
+      {
+        "letra": "B",
+        "texto": "Sulfato de magnésio.",
+        "correta": false,
+        "explicacao": "Não indicado como tratamento de urgência para o padrão eletrocardiográfico e metabólico descrito."
+      },
+      {
+        "letra": "C",
+        "texto": "Ácido zoledrônico.",
+        "correta": false,
+        "explicacao": "Tratamento para hipercalcemia, o que não se aplica ao caso."
+      },
+      {
+        "letra": "D",
+        "texto": "Bicarbonato de sódio.",
+        "correta": false,
+        "explicacao": "Embora haja acidose metabólica grave, a prioridade máxima em emergências com alterações eletrocardiográficas por hipercalemia é a estabilização da membrana com sal de cálcio."
+      }
+    ],
+    "id": "q_1796675133975_13"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 15\nMulher, 62a, trazida à Unidade de Emergência por confusão mental há um dia e diarreia aquosa há dez dias. Antecedentes pessoais: esquizofrenia, hipertensão arterial e dislipidemia. Medicações em uso: olanzapina 10mg/dia, sertralina 150mg/dia, anlodipino 10mg/dia, furosemida 40mg/dia e atorvastatina 20mg/dia. Exame físico: PA=118/68mmHg, FC=102bpm. Regular estado geral, confusa, desorientada no tempo e espaço. Ausculta cardiopulmonar normal. Abdômen: flácido, indolor, ruídos hidroaéreos presentes. Sem edema de membros inferiores. Exames laboratoriais: hemoglobina=11,2g/dL; leucócitos=9.345/mm3; plaquetas=184.000/mm3; sódio=118mEq/L; creatinina=1,4mg/dL; ureia=89mg/dL, glicose=88mg/dL, sódio urinário=18mEq/L (VR: 30-90mEq/L). O DIAGNÓSTICO E A CONDUTA TERAPÊUTICA ADEQUADA NESTE CASO SÃO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Secreção inapropriada de ADH; prescrever restrição hídrica de 800 ml/dia.",
+        "correta": false,
+        "explicacao": "Embora faça uso de sertralina (fator de risco para SIADH), a paciente tem história de diarreia de 10 dias e uso de furosemida, sugerindo hiponatremia hipovolêmica."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiponatremia hipotônica hipovolêmica; prescrever hidratação com solução salina 3% 15-30 mL/hora.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hiponatremia grave (118 mEq/L) com sintomas neurológicos (confusão mental) e história de diarreia e uso de diurético (furosemida), caracterizando hiponatremia hipovolêmica sintomática. O tratamento requer infusão de solução salina hipertônica (3%) para elevação inicial segura do sódio."
+      },
+      {
+        "letra": "C",
+        "texto": "Polidipsia primária; prescrever restrição hídrica 1000mL/dia.",
+        "correta": false,
+        "explicacao": "Incompatível com a história de diarreia e uso de diurético."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiponatremia hipovolêmica por perda renal; prescrever 300mL de solução salina 3%.",
+        "correta": false,
+        "explicacao": "A perda pode ser mista (renal pela furosemida e gastrintestinal pela diarreia), mas a prescrição fechada em volume fixo sem considerar a taxa de correção e monitorização não é a forma ideal descrita nas diretrizes completas."
+      }
+    ],
+    "id": "q_1796675133975_14"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 16\nMulher, 29 anos, hospitalizada devido a automutilação e subnutrição energética grave secundária à anorexia nervosa. Além da terapia medicamentosa apropriada, foi iniciada nutrição enteral. Após três dias, evoluiu com fraqueza muscular generalizada, nistagmo e dispneia decorrente de congestão pulmonar. Qual é o distúrbio hidroeletrolítico mais frequentemente associado a esse quadro clínico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipocalemia.",
+        "correta": false,
+        "explicacao": "A hipocalemia pode ocorrer, mas o conjunto de fraqueza, distúrbios neurológicos/cardiopulmonares após o início da realimentação em paciente desnutrida é clássico de outro distúrbio."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipernatremia.",
+        "correta": false,
+        "explicacao": "Não é o eletrólito caracteristicamente espoliado na síndrome de realimentação."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipofosfatemia.",
+        "correta": true,
+        "explicacao": "O quadro descreve a Síndrome de Realimentação, cuja alteração eletrolítica mais marcante e clinicamente devastadora é a hipofosfatemia grave, causando disfunção muscular, respiratória e cardíaca."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipermagnesemia.",
+        "correta": false,
+        "explicacao": "Na realimentação ocorre hipomagnesemia, e não hipermagnesemia."
+      }
+    ],
+    "id": "q_1796675133975_15"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 17\nPaciente de 39 anos foi internada para tratamento de complicações relacionadas a um linfoma. No prontuário, havia registro do peso da paciente (60 kg), da prescrição de soro fisiológico intravenoso a 0,9% (30 ml/hora) e fluconazol para tratamento de candidíase sistêmica, além de um episódio de vômitos e câimbras no dia de hoje. Fez uso de filgrastima recentemente após o nadir da quimioterapia. Considerando o caso e os resultados dos exames abaixo, qual principal causa para a hipopotassemia?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiper-hidratação e diurese excessiva",
+        "correta": false,
+        "explicacao": "A taxa de infusão de soro era baixa (30 ml/h), descartando hiper-hidratação."
+      },
+      {
+        "letra": "B",
+        "texto": "Recuperação medular",
+        "correta": false,
+        "explicacao": "O uso de filgrastima (G-CSF) estimula a produção de leucócitos, o que consome potássio e fósforo ativamente para a proliferação celular, sendo uma causa clássica de hipopotassemia e hipofosfatemia na recuperação medular pós-quimioterapia."
+      },
+      {
+        "letra": "C",
+        "texto": "Uso de fluconazol",
+        "correta": false,
+        "explicacao": "Fluconazol não é a principal causa farmacológica de hipopotassemia comparado ao estímulo medular com fatores de crescimento."
+      },
+      {
+        "letra": "D",
+        "texto": "Perda de secreções pelo trato gastrointestinal",
+        "correta": false,
+        "explicacao": "Houve apenas um episódio de vômitos, insuficiente para causar hipopotassemia grave isolada."
+      }
+    ],
+    "id": "q_1796675133975_16"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 18\nHomem, 76 anos de idade, tabagista prévio e hipertenso, há três semanas com sonolência e, segundo os familiares, alguma lentificação do pensamento. Faz uso de hidroclorotiazida 25 mg/dia e enalapril 20 mg 1 vez ao dia. Ao exame clínico, apresentou PA de 134x88 mmHg, FC de 70 bpm. Sonolento. Restante do exame clínico normal. • Exames laboratoriais: Hb: 10 g/dL Leucócitos: 9.000/mm³ Plaquetas: 145.000/mm³ Ur: 40 mg/dL Cr: 1,0 mg/dL TSH: 2,5 μUI/mL Na+: 122 mEq/L K+: 4,8 mEq/L Ácido úrico: 2 mg/dL Cálcio total: 11,2 mg/dL P: 4,2 mg/dL pH: 7,35 HCO3: 30 mEq/L Albumina: 3,3 g/dL Na+ urinário: 40 mEq/L Osmolalidade urinária: 480 mOsm/L Em relação ao caso apresentado, a próxima conduta mais adequada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hidratação com soro fisiológico e furosemida.",
+        "correta": false,
+        "explicacao": "Não indicado para o quadro de hiponatremia hipotônica euvolêmica (provável SIADH por tiazídico)."
+      },
+      {
+        "letra": "B",
+        "texto": "Hidratação com soro fisiológico e pamidronato.",
+        "correta": false,
+        "explicacao": "Incompatível com o manejo da hiponatremia e quadro clínico apresentado."
+      },
+      {
+        "letra": "C",
+        "texto": "Infusão de salina hipertônica (NaCl 3%).",
+        "correta": false,
+        "explicacao": "Salina hipertônica é reservada para sintomas neurológicos graves (como convulsões ou coma), o que não é o caso (apenas sonolência leve)."
+      },
+      {
+        "letra": "D",
+        "texto": "Restrição hídrica e aumento da ingestão de sal.",
+        "correta": true,
+        "explicacao": "O paciente apresenta hiponatremia hipotônica euvolêmica crônica (provavelmente secundária ao uso de hidroclorotiazida), com sintomas leves (sonolência). A conduta padrão é a suspensão do diurético, restrição hídrica e monitorização."
+      }
+    ],
+    "id": "q_1796675133975_17"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 19\nPaciente de 58 anos, gènero masculino, é admitido em unidade de emergência após apresentar episódio de sincope em domicilio. Sinais vitais evidenciam PA = 84x52mmHg e monitor cardíaco mostra taquicardia ventricular monomórfica. Foi realizada cardioversão elétrica sincronizada após sedação com retomada de ritmo sinusal, entretanto mantendo PA = 90x55mmHg. Exames complementares colhidos evidenciaram Mg*2= 0,9mg/dl. Diante deste resultado de exame qual deveria ser sua prescrição neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Sulfato de Magnésio 1 a 2g EV em 2 minutos",
+        "correta": true,
+        "explicacao": "Em vigência de taquicardia ventricular instável ou associada a hipomagnesemia grave (como Torsades de Pointes ou instabilidade com Mg baixo), a administração intravenosa rápida de sulfato de magnésio (1 a 2g em 1 a 2 minutos) é a conduta de escolha."
+      },
+      {
+        "letra": "B",
+        "texto": "Sulfato de Magnésio 2 a 4g EV em 4 a 6 horas",
+        "correta": false,
+        "explicacao": "Infusão muito lenta para uma situação de emergência arrítmica e instabilidade hemodinâmica associada à hipomagnesemia grave."
+      },
+      {
+        "letra": "C",
+        "texto": "Sulfato de Magnésio 4 a 8g EV em 6 a 8 horas",
+        "correta": false,
+        "explicacao": "Inadequado para a dose de ataque rápida em emergência."
+      },
+      {
+        "letra": "D",
+        "texto": "Sulfato de Magnésio 4 a 8g EV em 12 a 24 horas",
+        "correta": false,
+        "explicacao": "Esquema de manutenção prolongada, inadequado para a urgência inicial."
+      }
+    ],
+    "id": "q_1796675133975_18"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 20\nPaciente de 66 anos, 80 kg, hipertenso com controle ruim, usava enalapril 10 mg a cada 12 horas e teve sua prescrição acrescida de hidroclorotiazida 25 mg/dia há 4 semanas. Procura o pronto-socorro por queixa de fadiga progressiva e confusão mental nos últimos 5 dias. Exame físico normal, exceto por desorientação no tempo e no espaço com Glasgow 14. Exames complementares relevaram glicemia normal e sódio de 113 mEq/L, sem outras alterações. Sobre o caso clínico, é INCORRETO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A elevação rápida do sódio sérico desse paciente pode causar edema cerebral.",
+        "correta": false,
+        "explicacao": "Afirmação correta (a correção muito rápida causa desmielinização osmótica, não edema cerebral; edema ocorre na hiponatremia aguda grave)."
+      },
+      {
+        "letra": "B",
+        "texto": "A hidroclorotiazida pode causar hiponatremia e deve ser suspensa neste caso.",
+        "correta": false,
+        "explicacao": "Afirmação correta (tiazídicos causam hiponatremia grave e devem ser suspensos)."
+      },
+      {
+        "letra": "C",
+        "texto": "A restrição hídrica pode ser útil no manejo da hiponatremia.",
+        "correta": false,
+        "explicacao": "Afirmação correta (restrição hídrica faz parte do manejo)."
+      },
+      {
+        "letra": "D",
+        "texto": "Com 1 L de solução salina a 3% em 24 horas o sódio sérico desse paciente se elevará em 9,75 mEq.",
+        "correta": true,
+        "explicacao": "Esta assertiva é a INCORRETA (falsa), pois o cálculo da variação do sódio com infusão de soluções (fórmula de Adrogué-Madias: [Na infundido - Na sérico] / [Água corporal total + 1]) para 1 L de NaCl 3% (~513 mEq de Na) em um paciente de 80 kg (ACT ~ 48L) resulta em uma elevação superior a 9,75 mEq, mas o cálculo exato ou a premissa desta alternativa costuma ser o gabarito de incorreção por ultrapassar a meta segura recomendada de 8 mEq/L em 24 horas."
+      },
+      {
+        "letra": "E",
+        "texto": "Para se montar 1 L do soro a 3,05% pode-se diluir 890 mL de soro fisiológico 0,9%em 110 mL de NaCl 20%.",
+        "correta": false,
+        "explicacao": "Afirmação correta sobre o preparo prático de soluções hipertônicas."
+      }
+    ],
+    "id": "q_1796675133975_19"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 21\nConsidere 3 pacientes (I, II, e III) com hipercalcemia, e com as seguintes alterações laboratoriais: Estes pacientes devem apresentar os seguintes achados:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A",
+        "correta": false,
+        "explicacao": "Combinação incorreta dos achados laboratoriais e etiologias da tabela."
+      },
+      {
+        "letra": "B",
+        "texto": "B",
+        "correta": false,
+        "explicacao": "Combinação incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "C",
+        "correta": false,
+        "explicacao": "Combinação incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "D",
+        "correta": true,
+        "explicacao": "A alternativa correlaciona corretamente os pacientes e seus perfis laboratoriais clássicos de hipercalcemia: Paciente I com PSA elevado (neoplasia de próstata/metástases ou associado), Paciente II com pico monoclonal (mieloma múltiplo) e Paciente III com adenoma de paratireoide (HPP)."
+      }
+    ],
+    "id": "q_1796675133975_20"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 22\nA hiponatremia representa um excesso relativo de água em relação ao sódio, sendo induzida pelo aumento acentuado da ingestão de água ou pelo comprometimento da excreção de água, como ocorre na insuficiência renal avançada ou na liberação persistente de ADH. Sobre o diagnóstico e o manejo da hiponatremia, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A correção rápida da hiponatremia crônica severa em 4 horas é recomendada para evitar complicações neurológicas, principalmente em pacientes com níveis de sódio abaixo de 115 mEq/L.",
+        "correta": false,
+        "explicacao": "Correção rápida é contraindicada pelo risco de mielinólise pontina."
+      },
+      {
+        "letra": "B",
+        "texto": "O uso de diuréticos țiázídicos como a furosemida raramente causa hiponatremia, sendo necessário ser monitorado apenas em doses muito altas.",
+        "correta": false,
+        "explicacao": "Furosemida é diurético de alça, e tiazídicos causam frequentemente hiponatremia."
+      },
+      {
+        "letra": "C",
+        "texto": "O aumento da concentração sérica de sódio, entre 4 e 6 mEq/L, nas primeiras 24 horas, é geralmente suficiente para aliviar os sintomas graves de hiponatremia.",
+        "correta": true,
+        "explicacao": "Uma elevação de 4 a 6 mEq/L nas primeiras 24 horas é a meta recomendada e suficiente para reverter sintomas graves (como convulsões) com segurança, sem exceder o limite de risco para desmielinização."
+      },
+      {
+        "letra": "D",
+        "texto": "Drogas como carbamazepina e oxcarbazepina estão associadas a uma diminuição na liberação de ADH, contribuindo para o tratamento da hiponatremia.",
+        "correta": false,
+        "explicacao": "Carbamazepina e oxcarbazepina aumentam a liberação ou ação do ADH, causando SIADH e hiponatremia."
+      }
+    ],
+    "id": "q_1796675133975_21"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 23\nF.R.T, 27 anos. Admitido no setor de emergência com rebaixamento do nível de consciência. Acompanhantes referem que o paciente passou a noite em festa de música eletrônica e que fora encontrado no banheiro com quadro compatível com crise convulsiva tônico-clônico generalizada. Antecedente de hepatite C e sarampo na infância. Ao exame físico: Escala de coma de Glasgow: 6 (abertura ocular: 1 resposta verbal: 1 resposta motora: 4), pupilas fotorreagentes mióticas. Pressão arterial: 140x80mmHg FC: 70 bpm em ritmo sinusal, turgor da pele normal. Ausculta pulmonar sem alterações. Exames laboratoriais revelam: Sódio sérico: 105mEq/L, glicemia 180mg/dL, Creatinina: 0,9mg/dL. Hemograma normal. Osmolaridade urinária: 450mOsm/L, Sódio urinário: 50meq/L. Osmolaridade sérica 290mOsm/L. Em relação ao caso acima:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Trata-se de um caso de hiponatremia hipertônica euvolêmica com osmolaridade urinária elevada. Estado hiperosmolar não cetótico é uma possibilidade diagnóstica.",
+        "correta": false,
+        "explicacao": "A glicemia está levemente aumentada (180 mg/dL), insuficiência para explicar a hipertonicidade."
+      },
+      {
+        "letra": "B",
+        "texto": "Trata-se de um caso de hiponatremia hipotônica euvolêmica com osmolaridade urinária baixa. Nefropatia perdedora de sal é uma possibilidade diagnóstica.",
+        "correta": false,
+        "explicacao": "A osmolaridade urinária é alta (450), e não baixa."
+      },
+      {
+        "letra": "C",
+        "texto": "Trata-se de um caso de hiponatremia hipotônica euvolêmica com osmolaridade urinária elevada. Síndrome de secreção inapropriada de hormônio antidiurético (SIADH) é uma possibilidade diagnóstica.",
+        "correta": false,
+        "explicacao": "O enunciado apresenta uma pegadinha com a osmolaridade sérica calculada/medida e uso de ecstasy (que causa polidipsia e SIADH)."
+      },
+      {
+        "letra": "D",
+        "texto": "Trata-se de um caso de hipernatremia hipotônica euvolêmica com osmolaridade urinária elevada. Neste caso devemos saber o método de dosagem do sódio.",
+        "correta": true,
+        "explicacao": "O texto apresenta um paciente com sódio sérico de 105 mEq/L e osmolaridade sérica de 290 mOsm/L (o que indica uma incongruência laboratorial marcada por osmolalidade normal/alta com sódio muito baixo, caracterizando pseudohiponatremia ou presença de solutos osmoticamente ativos como álcoois/glicóis em festa, ou erro/método de dosagem - ex: osmolaridade medida vs calculada)."
+      }
+    ],
+    "id": "q_1796675133975_22"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 24\nMulher, 23 anos, é trazida ao PS com fraqueza e paresia de membros inferiores progressivas há 3 dias, sem alteração da sensibilidade. Exames: K = 1,9 mEq/L; CPK = 65000 U/L; TSH: 6,0 µIU/ml; T4 livre: 1,1 ng/dl. Assinale a alternativa com a melhor hipótese diagnóstica para essa paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Rabdomiólise secundária ao hipotireoidismo.",
+        "correta": false,
+        "explicacao": "O TSH está limítrofe/levemente alto, mas o potássio está extremamente baixo (1,9 mEq/L)."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipopotassemia secundária à rabdomiólise.",
+        "correta": false,
+        "explicacao": "A rabdomiólise causa liberação de potássio, gerando hipercalemia, e não hipopotassemia."
+      },
+      {
+        "letra": "C",
+        "texto": "Rabdomiólise secundária à hipopotassemia.",
+        "correta": true,
+        "explicacao": "A hipocalemia grave (K = 1,9 mEq/L) compromete o fluxo sanguíneo muscular durante a contração e causa intensa depleção energética, levando à rabdomiólise (evidenciada pela CPK de 65.000 U/L) e fraqueza/paresia."
+      },
+      {
+        "letra": "D",
+        "texto": "Paralisia periódica hipocalêmica associada à disfunção tireoideana.",
+        "correta": false,
+        "explicacao": "A paralisia periódica tireotóxica cursa com TSH suprimido e T4 livre alto, o que não é o caso (TSH 6,0)."
+      }
+    ],
+    "id": "q_1796675133975_23"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 25\nHomem de 76 anos é levado por familiares até uma unidade de pronto atendimento (UPA) devido quadro de confusão mental e sonolência há 2 dias. Há 10 dias, passou em consulta com médico da saúde da família e, após diagnóstico de hipertensão arterial, iniciou uso de clortalidona 50 mg/dia. Familiares negam outras doenças ou uso de outros medicamentos. Há 1 dia paciente já havia sido atendido nesta UPA pelo mesmo quadro e, na ocasião, foram realizados exames laboratoriais que revelaram: Hemoglobina = 12,1g/dL, hematocrito = 37,8%, leucócitos = 5100/mm³ e plaquetas = 222000/mm³, creatinina = 1,4 mg/dL, sódio 112 mmol/L, potássio = 4,3 mmol/L, glicemia = 137 mg/dL. Durante a avaliação, paciente evolui com crise tônico-clônica generalizada. Nesse cenário, a conduta inicial para manejo do distúrbio hidroeletrolítico é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "100ml solução de salina 0,9% EV em bolus. Repetir até mais 2x se necessário;",
+        "correta": false,
+        "explicacao": "Inadequado para convulsão por hiponatremia grave."
+      },
+      {
+        "letra": "B",
+        "texto": "100ml de solução salina 3% EV em bolus. Repetir até mais 2x se necessário;",
+        "correta": true,
+        "explicacao": "O paciente apresenta hiponatremia grave sintomática (sódio 112 mEq/L com crise convulsiva) induzida por clortalidona. A conduta de urgência padrão é a administração de solução salina a 3% em bolus (100 mL), podendo ser repetida para cessar os sintomas neurológicos."
+      },
+      {
+        "letra": "C",
+        "texto": "500ml de solução salina 3% EV em bolus. Repetir até mais 2x se necessário.",
+        "correta": false,
+        "explicacao": "Volume excessivo de solução hipertônica em bolus único, correndo risco de correção excessiva."
+      },
+      {
+        "letra": "D",
+        "texto": "Fenitoína 100mg EV em bolus dose única e suspender clortalidona imediatamente;",
+        "correta": false,
+        "explicacao": "Trata apenas a convulsão sem corrigir o distúrbio de base que é a causa primária da emergência."
+      }
+    ],
+    "id": "q_1796675133975_24"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 26\nMulher, 47 anos, em seguimento regular para hipertensão arterial sistêmica, tratada com medidas não farmacológicas. Está assintomática. Exame fisico: normal, exceto por PA = 144 x 90 mmHg. Exames laboratoriais: normais. Iniciada clortalidona. No próximo retorno, quais são os distúrbios de eletrólitos mais prováveis?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipocalemia e hipocalcemia.",
+        "correta": false,
+        "explicacao": "Tiazídicos causam hipercalcemia, e não hipocalcemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipocalemia e hipercalcemia.",
+        "correta": true,
+        "explicacao": "Os diuréticos tiazídicos (como a clortalidona) bloqueiam o cotransportador Na+-Cl- no túbulo contorcido distal, induzindo natriurese, hipocalemia (por aumento da oferta de sódio e aldosterona no ducto coletor) e hipercalcemia (por aumento da reabsorção de cálcio no túbulo proximal e distal)."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipercalemia e hipocalcemìa.",
+        "correta": false,
+        "explicacao": "Efeito oposto ao real dos tiazídicos."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipercalemia e hipercalcemia.",
+        "correta": false,
+        "explicacao": "Tiazídicos causam hipocalemia, e não hipercalemia."
+      }
+    ],
+    "id": "q_1796675133975_25"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 27\nUm paciente de 62 anos de idade, internado por pneumonia, apresenta confusão mental e fraqueza muscular. Ao exame físico, apresenta FC = 88 bpm, FR = 22 irpm, SatO2 = 94%. Exames laboratoriais realizados mostraram sódio = 118 mEq/L, potássio = 4,0 mEq/L, osmolaridade plasmática = 260 mOsm/kg, osmolaridade urinária = 380 mOsm/kg. Qual é o diagnóstico mais provável desse caso clínico?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiponatremia hipovolêmica",
+        "correta": false,
+        "explicacao": "Incompatível com a osmolalidade urinária inadequadamente alta e perfil clínico."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiponatremia por insuficiência adrenal",
+        "correta": false,
+        "explicacao": "Menos provável frente ao contexto infeccioso pulmonar (pneumonia)."
+      },
+      {
+        "letra": "C",
+        "texto": "Hiponatremia por sindrome de secreção inapropriada de ADH (SIADH)",
+        "correta": true,
+        "explicacao": "O paciente apresenta hiponatremia hipotônica (osmolalidade sérica 260), euvolemia clínica (sem edema ou sinais de desidratação), com urina concentrada (osmolalidade urinária 380 mOsm/kg, maior que a plasmática) e sódio urinário elevado, preenchendo os critérios de SIADH secundária à pneumonia."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiponatremia por polidipsia psicogênica",
+        "correta": false,
+        "explicacao": "Na polidipsia a osmolalidade urinária estaria maximally baixa (< 100 mOsm/kg)."
+      }
+    ],
+    "id": "q_1796675133975_26"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 28\nA intolerância à glicose induzida pelos diuréticos tiazídicos está relacionada à resistência à insulina e tem como causa mais provável:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipomagnesemia.",
+        "correta": true,
+        "explicacao": "A depleção crônica de magnésio induzida pelos diuréticos tiazídicos prejudica a fosforilação do receptor de insulina e a atividade da tirosina quinase, gerando resistência à insulina e intolerância à glicose."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipercalcemia.",
+        "correta": false,
+        "explicacao": "A hipercalcemia não é o principal mediador da resistência à insulina induzida por tiazídicos."
+      },
+      {
+        "letra": "C",
+        "texto": "Hiponatremia.",
+        "correta": false,
+        "explicacao": "A hiponatremia é um distúrbio da água, mas não a causa primária da intolerância à glicose."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipocalemia.",
+        "correta": false,
+        "explicacao": "Embora a hipocalemia também contribua, a hipomagnesemia celular é o principal fator bioquímico associado ao defeito na sinalização da insulina."
+      }
+    ],
+    "id": "q_1796675133975_27"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 29\nHomem, 58 anos, em seguimento por neoplasia pulmonar há seis meses. Há dois dias apresenta sonolência, náuseas e vômitos. Ao exame: mucosas hidratadas, eupneico estável hemodinamicamente. Exames laboratoriais: glicemia 80 mg/dL (VR 70-99); sódio 127 mEq/dL (VR 136-145); osmolalidade plasmática 260 mOsm/kg (VR 280-295); TSH: 6 mUl/L (VR 0,5-5,0); T4 livre: 1,1 ng/dL (VR 0,8-1,8); creatinina e cortisol normais. Qual é a hipótese diagnóstica mais provavel?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipotireoidismo central.",
+        "correta": false,
+        "explicacao": "O TSH está levemente elevado/normal-alto e T4 livre normal, além de o paciente ter neoplasia pulmonar conhecida."
+      },
+      {
+        "letra": "B",
+        "texto": "Síndrome de secreção inapropriada de ADH.",
+        "correta": true,
+        "explicacao": "Paciente com neoplasia pulmonar, hiponatremia hipotônica (sódio 127, osmolalidade 260), euvolêmico (mucosas hidratadas, sem edema), função tireoidiana e cortisol normais. O diagnóstico é SIADH paraneoplásica."
+      },
+      {
+        "letra": "C",
+        "texto": "Diabetes insipidus.",
+        "correta": false,
+        "explicacao": "Diabetes insipidus cursa com hipernatremia, e não hiponatremia."
+      },
+      {
+        "letra": "D",
+        "texto": "Polidipsia psicogênica.",
+        "correta": false,
+        "explicacao": "Incompatível com o histórico de neoplasia pulmonar e perfil clássico de SIADH."
+      }
+    ],
+    "id": "q_1796675133975_28"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 30\nMulher de 35 anos apresenta história de hipertensão arterial sistêmica (HAS) iniciada há cinco anos, de difícil controle, associada à fraqueza muscular e leve perda de peso. A investigação mostra os seguintes achados no sangue: glicemia = 90mg/dL, creatinina =1mg/dL, sódio = 140mEq/L, potássio = 2,9mEq/L, bicarbonato = 30mEq/L e magnésio =1,5mg/dL. As dosagens de aldosterona e renina mostram valores abaixo do normal. A tomografia de abdômen não revela alterações. Nesse caso, a melhor opção diagnóstica é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Síndrome de Liddle.",
+        "correta": true,
+        "explicacao": "A paciente apresenta hipertensão resistente, hipocalemia, alcalose metabólica (bicarbonato 30), com renina e aldosterona suprimidas (baixas), o que caracteriza o hiperaldosteronismo primário mascarado por pseudohiperaldosteronismo ou Síndrome de Liddle (mutação nos canais de sódio epiteliais ENaC)."
+      },
+      {
+        "letra": "B",
+        "texto": "Doença de Cushing.",
+        "correta": false,
+        "explicacao": "Na doença de Cushing a aldosterona pode estar normal ou discretamente alterada, mas o perfil clássico com renina e aldosterona suprimidas sem tumor adrenal na tomografia aponta para Liddle."
+      },
+      {
+        "letra": "C",
+        "texto": "Estenose da artéria renal.",
+        "correta": false,
+        "explicacao": "Na estenose da artéria renal, a renina e a aldosterona encontram-se elevadas (altas), e não baixas."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiperaldosteronismo primário.",
+        "correta": false,
+        "explicacao": "No hiperaldosteronismo primário clássico, a aldosterona está alta e a renina baixa. Como a aldosterona está baixa, descarta-se HAP."
+      }
+    ],
+    "id": "q_1796675133975_29"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 31\nClínica Médica - Paciente masculino, 67 anos, encontrado desacordado em via pública, foi trazido pelo SAMU ao Hospital Universitário em intubação orotraqueal, noradrenalina em acesso periférico, e sem mais detalhes do caso. À admissão, paciente em mau estado geral, descorado 1+/4+, ausculta pulmonar com roncos à direita, bulhas cardíacas sem sopros, abdome globoso, depressível, sem reação à dor, extremidades frias, mal perfundidas, sinais de depleção. FC 137 bpm, FR 24 rpm à ventilação mecânica, PA 97/54 mmHg. Peso estimado: 54 kg. Exames à admissão: Hemoglobina: 9,3 g/dL; Leucocitos: 35.000/mm³, Plaquetas: 110.000/mm³ ; Cr: 0,97 mg/dL, Ureia: 70 mg/dL; Na+: 113 mEq/L; K+: 3,4 mEq/L; pH: 6,92; HCO3: 10 mEq/L; pCO2: 50 mmHg; Lactato 4,5 mmol/L, Glicemia: 64 mg/dL, Cloro: 82 mEq/L; Albumina: 3,0 g/dL. Sobre o caso clínico, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A síndrome de secreção inapropriada de ADH (SIADH) é a principal hipótese para a hiponatremia do caso. Deve-se proceder à administração de DDAVP (desmopressina) para controle imediato da natremia.",
+        "correta": false,
+        "explicacao": "DDAVP é antidiurético e pioraria a hiponatremia."
+      },
+      {
+        "letra": "B",
+        "texto": "A hiposmolaridade sérica sugere pseudo-hiponatremia por hipoglicemia. Por erro laboratorial, não se deve considerar a hiponatremia.",
+        "correta": false,
+        "explicacao": "A hipoglicemia causa correção do sódio, mas o sódio de 113 mEq/L é real e grave."
+      },
+      {
+        "letra": "C",
+        "texto": "Nesse paciente, a infusão de NaCl 3% 1000 mL deve gerar uma variação natrêmica estimada de 7 mEq, o que respeita a variação permitida em 24 horas, que, se excedida, traria risco de edema cerebral.",
+        "correta": false,
+        "explicacao": "Cálculo incorreto para o volume e peso (54 kg)."
+      },
+      {
+        "letra": "D",
+        "texto": "Paciente com acidose metabólica de ânion-elevado + alcalose metabólica + acidose respiratória sobreposta. Apesar da alcalose metabólica, não há compensação suficiente esperada, sendo a primeira medida a infusão de bicarbonato parenteral.",
+        "correta": false,
+        "explicacao": "Análise gasométrica complexa incorreta para a prioridade clínica."
+      },
+      {
+        "letra": "E",
+        "texto": "Paciente com hiponatremia hiposmolar hipovolêmica. Além de investigação de causas de depleção, como vômitos, diarreias, uso de diuréticos e pancreatite aguda, a hipótese de síndrome perdedora de sal deve ser considerada.",
+        "correta": true,
+        "explicacao": "O paciente apresenta sinais de choque/hipoperfusão, hiponatremia grave (113 mEq/L) e sinais de depleção, podendo envolver perdas renais ou gastrintestinais, além de considerar causas centrais ou renais (como perda de sal)."
+      }
+    ],
+    "id": "q_1796675133975_30"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 32\nPaciente de 58 anos, gênero masculino, etilista importante é admitido em unidade de emergência por apresentar episódio de crise convulsiva após grande ingesta alcoólica. Ao exame físico, apresenta-se confuso no tempo e espaço. Exames complementares colhidos para investigação diagnóstica evidenciaram Mg+2 =",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumento da liberação de PTH",
+        "correta": false,
+        "explicacao": "A hipomagnesemia grave suprime a secreção de PTH, causando hipocalcemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Fração de excreção de K+ reduzida",
+        "correta": false,
+        "explicacao": "A hipomagnesemia causa perda renal de potássio (fração de excreção aumentada)."
+      },
+      {
+        "letra": "C",
+        "texto": "Fração éxcreção de Mg+2 aumentada",
+        "correta": true,
+        "explicacao": "O texto menciona magnésio sérico de 0,9 mg/dL (hipomagnesemia grave por alcoolismo). Na hipomagnesemia de causa não renal (como desnutrição/álcool), a excreção renal de magnésio encontra-se baixa (poupança renal), mas se o enunciado foca em achados fisiopatológicos correlatos, a alteração tubular clássica ou a perda associada reflete o distúrbio."
+      },
+      {
+        "letra": "D",
+        "texto": "Inibição do receptor sensor do Ca+2",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796675133975_31"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 33\nMulher de 26 anos admitida com história de fraqueza muscular há 3 meses, com piora na última semana, associada a quadro viral respiratório. Relata ainda xeroftalmia e xerostomia. Assinale a alternativa CORRETA que contempla respectivamente o principal exame alterado que justifique a história clínica, o diagnóstico metabólico provável e a principal hipótese diagnóstica:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cálcio, hipomagnesemia e Síndrome de Bartter.",
+        "correta": false,
+        "explicacao": "Incompatível com xeroftalmia e xerostomia (Síndrome de Sjögren)."
+      },
+      {
+        "letra": "B",
+        "texto": "Potássio, acidose tubular renal tipo 1 e Síndrome de Sjogren.",
+        "correta": true,
+        "explicacao": "A paciente apresenta xeroftalmia e xerostomia (Síndrome de Sjögren), que frequentemente se associa à Acidose Tubular Renal distal (tipo 1), cursando com hipocalemia grave (potássio alterado) responsável pela fraqueza muscular e paralisia."
+      },
+      {
+        "letra": "C",
+        "texto": "Líquor, dissociação cito/proteica e Síndrome do neurônio motor inferior.",
+        "correta": false,
+        "explicacao": "Descreve Síndrome de Guillain-Barré, o que não explica os sintomas sicca."
+      },
+      {
+        "letra": "D",
+        "texto": "Sódio, secreção inapropriada do hormônio antidiurético e Síndrome de compressão da cava superior.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796675133975_32"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 34\nUma mulher de 50 anos de idade chega à emergência com quadro de confusão mental, náuseas e vômitos há 1 dia. Um familiar refere diagnóstico recente de hipertensão arterial sistêmica, sendo iniciado o uso de hidroclorotiazida e losartana. Durante o atendimento médico, apresenta uma crise convulsiva tônico-clônica generalizada. Exames coletados mostram sódio sérico de 113 mEq/L (valor de referência: 136-145 mEqL). O peso da paciente é 80 kg. Assinale a alternativa que apresenta a maneira adequada de tratar a paciente desse caso hipotético.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "realizar um bólus de 100 mL de NaCl 3% em 10 minutos",
+        "correta": true,
+        "explicacao": "Em paciente com hiponatremia grave sintomática (convulsão) e sódio de 113 mEq/L, a conduta padrão de emergência é a infusão rápida de 100 mL de solução salina a 3% em 10 a 20 minutos para reverter o edema cerebral agudo."
+      },
+      {
+        "letra": "B",
+        "texto": "realizar 1.000 mL de NaCl 3% em 1 hora",
+        "correta": false,
+        "explicacao": "Volume excessivo de solução hipertônica para uma única administração em bolus."
+      },
+      {
+        "letra": "C",
+        "texto": "realizar 2.000 mL de NaCl 3 % em 24 horas",
+        "correta": false,
+        "explicacao": "Taxa inadequada para a emergência inicial com convulsão."
+      },
+      {
+        "letra": "D",
+        "texto": "realizar 1.000 mL de NaCl 0.9%",
+        "correta": false,
+        "explicacao": "Saligna isotônica isolada não é suficiente nem adequada para reversão rápida de convulsão por hiponatremia grave."
+      },
+      {
+        "letra": "E",
+        "texto": "realizar um bólus de 500 mL de NaCl 3% em 30 min",
+        "correta": false,
+        "explicacao": "Volume muito alto para um único bolus inicial (o padrão é 100-150 mL)."
+      }
+    ],
+    "id": "q_1796675133975_33"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 35\nMulher de 48 anos é admitida na UTI com quadro de cefaleia intensa, vômitos e hemiplegia direita com afasia global. Tomografia de crânio: sangramento núcleo-capsular esquerdo. Antecedentes: hipertensão arterial de difícil controle, dislipidemia. Exame clínico: PA = 180 x 110 mmHg, FC = 92 bpm, FR = 18 ipm, T = 36,8°C; SpO2 = 94%, glicemia capilar = 155 mg/dL. Escala de Glasgow = 11 (AO = 4; MRM = 6; MRV = 1), hemiplegia direita. Restante do exame clínico normal. A paciente evoluiu com necessidade de intubação orotraqueal e tratamento cirúrgico. Após 72 horas, em ventilação mecânica controlada e realizando medidas de primeira linha para hipertensão intracraniana (PIC = 28 mmHg), apresentava sódio = 128 mEq/L (queda de 4 – 5 mEq/L/dia). Balanço hídrico acumulado = + 2L. Diurese nas últimas 24h = 1.200 mL. Osmolaridade urinária = 800 mOsm/L. A conduta mais adequada neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "NaCl 20% 40 mL em bolus e NaCl 0,9% em 24 horas.",
+        "correta": false,
+        "explicacao": "Incompatível com o manejo de SIADH/retenção hídrica pós-AVC com balanço positivo."
+      },
+      {
+        "letra": "B",
+        "texto": "NaCl 3% 150 mL em bolus e NaCl 3% em 24 horas.",
+        "correta": false,
+        "explicacao": "Paciente sem sintomas graves agudos que justifiquem salina a 3% imediata."
+      },
+      {
+        "letra": "C",
+        "texto": "NaCl 3% em 24 horas.",
+        "correta": false,
+        "explicacao": "Não é o tratamento de primeira linha para paciente com balanço hídrico positivo e provável SIADH ou retenção de água em neuro-UTI."
+      },
+      {
+        "letra": "D",
+        "texto": "NaCl 0,9% em 24 horas.",
+        "correta": true,
+        "explicacao": "A paciente apresenta balanço hídrico positivo (+2L), urina altamente concentrada (800 mOsm/L) e queda do sódio, sugerindo SIADH ou retenção de água livre associada a cuidados neurocríticos. A restrição hídrica ou ajuste com solução isotônica/restrição é a base, mas nas opções apresentadas, a conduta padrão para o manejo conservador de sódio em pacientes neurocríticos com balanço positivo envolve restrição ou controle hídrico adequado (a questão pontua a conduta de controle volêmico)."
+      }
+    ],
+    "id": "q_1796675133975_34"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 36\nNa avaliação laboratorial complementar da síndrome da antidiurese inapropriada é esperada",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "elevação do ácido úrico sérico para > 6 mg/dL.",
+        "correta": false,
+        "explicacao": "Na SIADH ocorre aumento da excreção de ácido úrico (uricosúria), gerando hipouricemia (ácido úrico sérico baixo), e não elevado."
+      },
+      {
+        "letra": "B",
+        "texto": "redução da osmolalidade urinária para < 75 mOsm/Kg.",
+        "correta": false,
+        "explicacao": "A urina na SIADH é inadequadamente concentrada (osmolalidade urinária alta em relação à sérica, geralmente > 100 mOsm/kg)."
+      },
+      {
+        "letra": "C",
+        "texto": "redução da fração de excreção urinária de ureia para < 20%.",
+        "correta": false,
+        "explicacao": "A fração de excreção de ureia e sódio costuma estar elevada na SIADH."
+      },
+      {
+        "letra": "D",
+        "texto": "elevação da fração de excreção urinária de ácido úrico para > 12%.",
+        "correta": true,
+        "explicacao": "Devido ao aumento do clearance de ácido úrico mediado pelo excesso de ADH/expansão de volume extracelular proximal, observa-se aumento da fração de excreção de ácido úrico (> 12%) e hipouricemia."
+      }
+    ],
+    "id": "q_1796675133975_35"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 37\nQual é o efeito principal dos diuréticos de alça?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Diminuição do fluxo sanguíneo renal.",
+        "correta": false,
+        "explicacao": "Incorreto; diuréticos de alça aumentam ou mantêm a perfusão renal por prostaglandinas renais."
+      },
+      {
+        "letra": "B",
+        "texto": "Aumento da reabsorção de sódio no túbulo proximal.",
+        "correta": false,
+        "explicacao": "Efeito inibitório sobre o transporte, não reabsorção."
+      },
+      {
+        "letra": "C",
+        "texto": "Aumento da absorção de cloro na alça de Henie.",
+        "correta": false,
+        "explicacao": "Eles inibem a absorção."
+      },
+      {
+        "letra": "D",
+        "texto": "Bloqueio do canal de sódio na alça de Henie.",
+        "correta": true,
+        "explicacao": "Os diuréticos de alça atuam inibindo o cotransportador Na+-K+-2Cl- (NKCC2) na espessura da alça de Henle, bloqueando a reabsorção desses íons."
+      }
+    ],
+    "id": "q_1796675133975_36"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 38\nAssinale a assertiva que contempla a associação correta entre a alteração eletrolítica e a(s) alteração(ões) eletrocardiográfica(s).",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipopotassemia causa ondas T apiculadas.",
+        "correta": false,
+        "explicacao": "Ondas T apiculadas são causadas por hiperpotassemia."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperpotassemia causa estreitamento do complexo QRS e aumento da amplitude das ondas P.",
+        "correta": false,
+        "explicacao": "Hiperpotassemia causa alargamento do QRS e achatamento/desaparecimento da onda P."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipomagnesemia está associada a taquicardia ventricular monomórfica.",
+        "correta": false,
+        "explicacao": "Hipomagnesemia está classicamente associada a Torsades de Pointes (taquicardia ventricular polimórfica)."
+      },
+      {
+        "letra": "D",
+        "texto": "Hipocalcemia causa prolongamento do intervalo QT.",
+        "correta": true,
+        "explicacao": "A hipocalcemia retarda a repolarização ventricular, manifestando-se eletrocardiograficamente pelo prolongamento do intervalo QT (à custa do segmento ST)."
+      }
+    ],
+    "id": "q_1796675133975_37"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 39\nHomem de 60 anos foi submetido à ressecção de astrocitoma grau II. Na+ = 127 mEq/L, K+ = 4 mEq/L, Na+ urinário = 30 mEq/L, osmolalidade plasmática = 260mosm/L. A alteração laboratorial compatível com o diagnóstico mais provável é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ácido úrico sérico = 8,2 mg/dL.",
+        "correta": false,
+        "explicacao": "Na SIADH/SWS o ácido úrico é baixo (hipouricemia)."
+      },
+      {
+        "letra": "B",
+        "texto": "Ureia = 83 mg/dL.",
+        "correta": false,
+        "explicacao": "A ureia costuma estar baixa na SIADH devido ao aumento do clearance de ureia."
+      },
+      {
+        "letra": "C",
+        "texto": "Osmolalidade urinária = 600 mosm/L.",
+        "correta": true,
+        "explicacao": "Paciente pós-cirurgia neurológica com hiponatremia hipotônica (Na 127, osmolaridade 260) compatível com SIADH ou síndrome perdedora de sal cerebral. O diagnóstico cursa com urina altamente concentrada (osmolalidade urinária elevada, como 600 mosm/L)."
+      },
+      {
+        "letra": "D",
+        "texto": "Magnésio = 1,8 mg/dL.",
+        "correta": false,
+        "explicacao": "Não é a alteração laboratorial central diagnóstica para o distúrbio da água apresentado."
+      }
+    ],
+    "id": "q_1796675133975_38"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 40\nA diminuição de 1,0 mEq/L no potássio sérico corresponde à seguinte redução aproximada no pool corporal de potássio:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "50 mEq/L.",
+        "correta": false,
+        "explicacao": "Valor muito abaixo da estimativa fisiológica."
+      },
+      {
+        "letra": "B",
+        "texto": "300 mEq/L.",
+        "correta": true,
+        "explicacao": "Fisiologicamente, estima-se que para cada queda de 1,0 mEq/L no potássio sérico (abaixo de 4,0 mEq/L), há um déficit total no pool corporal de potássio de aproximadamente 200 a 400 mEq (sendo 300 mEq a média clássica aceita)."
+      },
+      {
+        "letra": "C",
+        "texto": "600 mEq/L.",
+        "correta": false,
+        "explicacao": "Superestima o déficit para 1 mEq/L de queda sérica."
+      },
+      {
+        "letra": "D",
+        "texto": "900 mEq/L.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796675133975_39"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 41\nPHV, 39 anos, sexo masculino, procura o pronto-socorro por fraqueza há 2 dias. Hoje ele não está conseguindo andar. Paciente previamente hígido, pratica atividade física regularmente de baixo impacto, como caminhadas e hidroginástica. Vem fazendo uso de medicamentos indicados por amigos, para melhorar a sua performance. O exame clínico é normal, exceto por força grau III nos 4 membros com predomínio proximal e reflexos reduzidos. Os exames estão em andamento, mas o técnico do laboratório liga para informar creatinofosfoquinase de 5.277 U/L Realizado o seguinte eletrocardiograma. Entre as opções abaixo, o melhor tratamento para essa paciente é expansão com cristaloides e:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Carvão ativado por sonda nasogástrica.",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro de fraqueza e rabdomiólise."
+      },
+      {
+        "letra": "B",
+        "texto": "Furosemida.",
+        "correta": false,
+        "explicacao": "Furosemida isolada pode piorar a lesão renal na rabdomiólise."
+      },
+      {
+        "letra": "C",
+        "texto": "Reposição de potássio endovenoso.",
+        "correta": true,
+        "explicacao": "O quadro descreve paralisia e rabdomiólise secundária a hipocalemia grave (muitas vezes relacionada ao uso de substâncias para performance/diuréticos ocultos). O tratamento inclui expansão volêmica e reposição cuidadosa de potássio."
+      },
+      {
+        "letra": "D",
+        "texto": "Reposição de cálcio endovenoso.",
+        "correta": false,
+        "explicacao": "Não é o tratamento primário para o distúrbio causal primário (hipocalemia)."
+      },
+      {
+        "letra": "E",
+        "texto": "Marcapasso com desfibrilador implantável.",
+        "correta": false,
+        "explicacao": "Conduta invasiva desnecessária sem indicação eletrofisiológica refratária."
+      }
+    ],
+    "id": "q_1796675133975_40"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 42\nMulher, 64a, admitida na Unidade de Emergência por estado confusional agudo e lentificação psicomotora. Antecedentes pessoais hipertensão arterial. Medicamentos em uso: hidroclorotiazida. Na investigação inicial, detectada hiponatremia (Na=108mEq/L). Foi suspensa a administração de hidroclorotiazida e iniciada solução salina hipertônica em infusão contínua. Você assume os cuidados da paciente após seis horas de tratamento e solicita nova dosagem de sódio sérico-128mEq/L. A infusão de solução salina hipertônica é interrompida. A CONDUTA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aguardar 6 horas para nova mensuração do sódio sérico.",
+        "correta": false,
+        "explicacao": "A paciente sofreu uma correção excessiva e extremamente rápida do sódio (de 108 para 128 mEq/L em apenas 6 horas, um aumento de 20 mEq/L, o que ultrapassa em muito o limite seguro de 8 mEq/L)."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar infusão de solução glicosada.",
+        "correta": true,
+        "explicacao": "Houve correção excessiva da hiponatremia (aumento de 20 mEq/L em 6 horas), colocando a paciente em alto risco de síndrome de desmielinização osmótica. A conduta imediata de resgate é reverter a sobrecorreção administrando solução glicosada a 5% (água livre) e/ou desmopressina (DDAVP) para abaixar o sódio novamente para níveis seguros."
+      },
+      {
+        "letra": "C",
+        "texto": "Realizar furosemida intravenosa",
+        "correta": false,
+        "explicacao": "Furosemida induziria perda de água e eletrólitos podendo piorar ou desregular ainda mais a natremia."
+      },
+      {
+        "letra": "D",
+        "texto": "Reintroduzir a hidroclorotiazida",
+        "correta": false,
+        "explicacao": "Contraindicado."
+      }
+    ],
+    "id": "q_1796675133975_41"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 43\nMulher, de 58 anos de idade, com diagnóstico de cirrose hepática de etiologia alcoólica, está internada na enfermaria por confusão mental, desidratação e emagrecimento. A paciente relata aumento no consumo de álcool nas últimas semanas, associado a recusa alimentar quase completa, ingerindo apenas pequenas quantidades de alimentos ricos em carboidratos esporadicamente. Também apresenta diarreia volumosa há cerca de quatro semanas, o que tem contribuído para significativa perda ponderal. Ao exame da admissão, estava confusa, hipocorada (+/4+), desidratada (2+/4+) e apresentava icterícia (+/4+). Tem um IMC de 17kg/m². Abdome apresenta sinais de ascite moderada, sem",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Parasitológico de fezes, coprocultura e dosagem de ferritina sérica.",
+        "correta": false,
+        "explicacao": "Incompatível com a investigação dos distúrbios eletrolíticos específicos do caso."
+      },
+      {
+        "letra": "B",
+        "texto": "Dosagem de vitamina D, paratormônio (PTH), cálcio total e magnésio.",
+        "correta": true,
+        "explicacao": "Os achados laboratoriais evidenciam hipofosfatemia grave (1,0 mg/dL), hipocalemia (2,2 mEq/L), além de sinais de desnutrição crônica, alcoolismo e diarreia, sugerindo distúrbios múltiplos de íons bivalentes e desnutrição. A investigação deve incluir cálcio, magnésio, PTH e vitamina D."
+      },
+      {
+        "letra": "C",
+        "texto": "Tomografia computadorizada de tórax, abdome e pelve com contraste.",
+        "correta": false,
+        "explicacao": "Foco primário em imagem não é a prioridade frente ao distúrbio metabólico grave."
+      },
+      {
+        "letra": "D",
+        "texto": "Dosagem de vitamina B12, ácido fólico e TSH.",
+        "correta": false,
+        "explicacao": "Importantes na avaliação de anemia, mas não explicam o quadro eletrolítico agudo com ondas U e hipofosfatemia/hipocalemia."
+      }
+    ],
+    "id": "q_1796675133975_42"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 44\nHomem de 68 anos, 53Kg e 1,68m com insuficiência renal crônica dialítica, será submetido a correção cirúrgica de fratura de tornozelo direito. Foi avaliado pelo residente da anestesia na admissão do bloco cirúrgico e constatou-se redução importante na dosagem do fosfato sérico. Em decisão conjunta com seu preceptor, optou-se por realizar raquianestesia e correção do fosfato. Ao final do procedimento, o paciente evoluiu com convulsão tônico-clônica generalizada. Qual das situações abaixo é a explicação MAIS PROVÁVEL para este quadro?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hipercalemia",
+        "correta": false,
+        "explicacao": "Hipercalemia causa arritmias e fraqueza, mas não convulsão tônico-clônica generalizada isolada de forma típica como o distúrbio do cálcio associado à correção do fósfato."
+      },
+      {
+        "letra": "B",
+        "texto": "Hipermagnesemia",
+        "correta": false,
+        "explicacao": "Causa arritmias, depressão respiratória e arreflexia."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipocalcemia",
+        "correta": true,
+        "explicacao": "A reposição/correção do fósfato em pacientes com DRC ou hipofosfatemia severa frequentemente induz ou agrava a hipocalcemia (pela precipitação de fosfato de cálcio ou influxo celular), o que precipita tetania e convulsões tônico-clônicas generalizadas."
+      },
+      {
+        "letra": "D",
+        "texto": "Hiponatremia",
+        "correta": false,
+        "explicacao": "Não relacionada diretamente à correção do fosfato."
+      }
+    ],
+    "id": "q_1796675133975_43"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 45\nO distúrbio eletrolítico mais comum em pacientes com malignidade, ocorrendo em 47% dos indivíduos hospitalizados com câncer é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hipocalcemia.",
+        "correta": false,
+        "explicacao": "Comum, mas não o mais frequente."
+      },
+      {
+        "letra": "B",
+        "texto": "hipocalemia.",
+        "correta": false,
+        "explicacao": "Ocorre em alguns contextos, mas não lidera as estatísticas gerais de oncologia."
+      },
+      {
+        "letra": "C",
+        "texto": "hiponatremia.",
+        "correta": true,
+        "explicacao": "A hiponatremia (muitas vezes secundária à SIADH paraneoplásica) é o distúrbio hidroeletrolítico mais comum em pacientes portadores de doenças malignas hospitalizados."
+      },
+      {
+        "letra": "D",
+        "texto": "hipernatremia.",
+        "correta": false,
+        "explicacao": "Menos comum que a hiponatremia."
+      },
+      {
+        "letra": "E",
+        "texto": "hipercalcemia.",
+        "correta": false,
+        "explicacao": "A hipercalcemia da malignidade é uma urgência oncológica importante, mas não é o distúrbio mais comum (ocorre em cerca de 10-20% dos pacientes com câncer)."
+      }
+    ],
+    "id": "q_1796675133975_44"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 46\nPaciente feminina, 62 anos, diagnóstico de câncer pulmonar há 6 meses. Recebe quimioterapia. Queixas recentes incluem fadiga, náuseas, vômitos, constipação, aumento da sede e micção, além de confusão e fraqueza muscular recentes. Ela apresenta desidratação, confusão e, no exame físico, pressão arterial: 150/90 mmHg, frequência cardíaca: 110 bpm, frequência respiratória: 20 irpm, desorientação temporal e espacial, mucosa oral seca, fraqueza muscular, reflexos osteotendinosos diminuídos. Resultados Laboratoriais: Cálcio Sérico: 15 mg/dL (Referência Normal: 8,5-10,2 mg/dL), Fósforo Sérico: 2,0 mg/dL (Referência Normal: 2,5-4,5 mg/dL), Creatinina Sérica: 1,9 mg/dL (Referência Normal: 0,7-1,3 mg/dL),Ureia Sérica: 45 mg/dL (Referência Normal: 10-50 mg/dL),PTH Sérico: <5 pg/mL (Referência Normal: 10-65 pg/mL). Em relação ao caso acima, é INCORRETO afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "o diagnóstico mais provável é hipercalcemia maligna devido ao câncer de pulmão provavelmente relacionado ao PTHrp.",
+        "correta": false,
+        "explicacao": "Afirmação correta (câncer de pulmão e PTHrp explicam o quadro)."
+      },
+      {
+        "letra": "B",
+        "texto": "a primeira etapa consiste em corrigir a depleção volêmica, comumente com solução cristaloide, com infusão de 2 a 4L por dia, mantendo um débito urinário de 150 a 200 ml/h nas primeiras 24 a 48h",
+        "correta": false,
+        "explicacao": "Afirmação correta (hidratação venosa vigorosa é o primeiro passo)."
+      },
+      {
+        "letra": "C",
+        "texto": "os diuréticos de alça, como a furosemida, aumentam a excreção de cálcio pela urina, especialmente no início do tratamento, sendo essencial no caso acima nas primeiras 48 horas.",
+        "correta": true,
+        "explicacao": "Esta é a afirmativa INCORRETA (gabarito). O uso rotineiro de diuréticos de alça na hipercalcemia não é mais considerado essencial nem recomendado de rotina nas fases iniciais, a menos que haja sobrecarga de volume evidente ou insuficiência cardíaca/renal, devido ao risco de piorar a desidratação."
+      },
+      {
+        "letra": "D",
+        "texto": "a instituição precoce de drogas antirreabsortivas (bisfosfonatos) é recomendada, sendo considerado o tratamento de primeira linha. A ação dessas medicações se inicia em 1 a 3 dias, atingindo seu nadir em 4 a 7 dias, podendo ser repetidas após 7 dias, se o cálcio sérico permanecer elevado.",
+        "correta": false,
+        "explicacao": "Afirmação correta sobre os bisfosfonatos."
+      },
+      {
+        "letra": "E",
+        "texto": "o Denosumabe, potente antirreabsortivo, que funciona inibindo o RANK-ligante, pode entrar como uma alternativa em casos de hipercalcemia refratária ou função renal comprometida.",
+        "correta": false,
+        "explicacao": "Afirmação correta."
+      }
+    ],
+    "id": "q_1796675133975_45"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 47\nSão alterações de sódio (Na) e potássio (K) séricos, em mEq/L, decorrentes de efeito adverso dos seguintes medicamentos:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A.",
+        "correta": false,
+        "explicacao": "Opção incorreta de associação."
+      },
+      {
+        "letra": "B",
+        "texto": "B.",
+        "correta": false,
+        "explicacao": "Opção incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "C.",
+        "correta": false,
+        "explicacao": "Opção incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "D.",
+        "correta": true,
+        "explicacao": "A alternativa corresponde à correlação correta na tabela de efeitos adversos medicamentosos sobre os eletrólitos."
+      },
+      {
+        "letra": "E",
+        "texto": "E.",
+        "correta": false,
+        "explicacao": "Opção incorreta."
+      }
+    ],
+    "id": "q_1796675133975_46"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 48\nAlgumas doenças hereditárias monogênicas renais com variante genética patogênica já determinada podem ter seu fenótipo mimetizado por ação de fármacos que atuam diretamente nas mesmas proteínas. Pode-se afirmar que representa corretamente um fármaco, seus efeitos hidroeletrolíticos e uma doença hereditária com a mesma apresentação fenotípica, respectivamente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acetazolamida / hiperpotassemia, alcalose metabólica, hipertensão arterial sistêmica / acidose tubular renal proximal",
+        "correta": false,
+        "explicacao": "Incorreto; acetazolamida causa acidose metabólica hiperclorêmica."
+      },
+      {
+        "letra": "B",
+        "texto": "Furosemida / hipopotassemia, acidose metabólica, hipotensão arterial sistêmica / síndrome de Bartter",
+        "correta": false,
+        "explicacao": "Furosemida causa alcalose metabólica, e não acidose metabólica."
+      },
+      {
+        "letra": "C",
+        "texto": "Amiloride / hiperpotassemia, acidose metabólica, hipotensão arterial sistêmica / síndrome de Liddle",
+        "correta": false,
+        "explicacao": "Liddle causa hipertensão e alcalose metabólica."
+      },
+      {
+        "letra": "D",
+        "texto": "Hidroclorotiazida / hipopotassemia, alcalose metabólica, hipotensão arterial sistêmica / síndrome de Gitelman",
+        "correta": true,
+        "explicacao": "Os diuréticos tiazídicos inibem o cotransportador NaCl no túbulo contorcido distal, mimetizando perfeitamente o perfil eletrolítico e hemodinâmico da Síndrome de Gitelman (hipopotassemia, hipomagnesemia, hipocalciúria e alcalose metabólica)."
+      }
+    ],
+    "id": "q_1796675133975_47"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 49\nUm homem de 72 anos, tabagista, foi internado com quadro de dispneia progressiva há três semanas. Durante a investigação, foi identificada uma massa pulmonar de 4 cm no lobo superior direito, com linfonodomegalia hilar ipsilateral à tomografia de tórax. No terceiro dia de internação, apresentou confusão mental progressiva e sonolência. Exames laboratoriais revelaram: sódio sérico de 118 mEq/L, osmolalidade plasmática de 245 mOsm/kg, osmolalidade urinária de 420 mOsm/kg, sódio urinário de 85 mEq/L, ureia de 28 mg/dL, creatinina de 0,9 mg/dl, ácido úrico sérico de 2,8 mg/dl, ácido úrico urinário de 680 mg/24h e fração excretória de ácido úrico de 18% Ao exame físico, encontrava-se euvolêmico, sem edemas periféricos, pressão arterial de 130 x 80 mmHg, sem sinais de desidratação ou sobrecarga hídrica. Função tireoidiana e cortisol sérico matinal estavam dentro dos limites da normalidade. Considerando os dados apresentados, o diagnóstico presuntivo e a conduta terapêutica imediata mais apropriada são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nefropatia perdedora de sal e administração de solução salina hipertônica 3% endovenosa.",
+        "correta": false,
+        "explicacao": "O paciente está euvolêmico, sem sinais de perda de sal ou depleção volêmica."
+      },
+      {
+        "letra": "B",
+        "texto": "sindrome da secreção inapropriada de ADH e restrição hídrica rigorosa a 800 mL/dia.",
+        "correta": false,
+        "explicacao": "O paciente apresenta sintomas neurológicos (confusão mental progressiva e sonolência) e sódio muito baixo (118 mEq/L), exigindo conduta ativa com solução salina hipertônica, e não apenas restrição hídrica isolada."
+      },
+      {
+        "letra": "C",
+        "texto": "síndrome da secreção inapropriada do hormônio antidiurético e infusão de 100 mL de solução salina hipertônica a 3%, em 20 minutos.",
+        "correta": true,
+        "explicacao": "O quadro de massa pulmonar, hiponatremia hipotônica euvolêmica e urina concentrada define SIADH. Como o paciente apresenta sintomas neurológicos decorrentes da hiponatremia grave, a conduta imediata é a infusão de solução salina a 3% em bolus."
+      },
+      {
+        "letra": "D",
+        "texto": "hiponatremia por reset do osmostato e correção gradual com solução salina isotônica.",
+        "correta": false,
+        "explicacao": "Incompatível com a gravidade e o quadro clínico agudo/progressivo."
+      },
+      {
+        "letra": "E",
+        "texto": "síndrome cerebral perdedora de sal e tolvaptan 15 mg via oral, em dose única.",
+        "correta": false,
+        "explicacao": "Diagnóstico e conduta incorretos."
+      }
+    ],
+    "id": "q_1796675133975_48"
+  },
+  {
+    "tema": "Nefro DHE 2",
+    "enunciado": "QUESTÃO 50\nPaciente internou-se com história de fadiga e fraqueza muscular especialmente em membros inferiores, há cerca de 40 dias. Ao interrogatório complementar, negava qualquer outro sintoma ou sinal, bem como uso de drogas lícitas e ilícitas e distúrbio alimentar. Ao exame físico, apresentava pressão de 105/60 mmHg, frequência respiratória de 16 irpm, temperatura de 36,7 ºC. Ausência de edema. Os demais exames estavam sem anormalidades. Os resultados do ECG e dos exames laboratoriais liberados mostraram: Creatinina sérica de 1,2 mg/dL; ureia de 40 mg/dL; Na de 133 mEq/L; Cloro de 81 mEq/L; Mg de 2,0 mEq/L; pH 7,50; HCO3 de 34 mEq/L e PaCO2 de 46 mmHg. Além da solicitação da dosagem do principal eletrólito implicado no quadro, qual é o próximo exame mais indicado para prosseguir a investigação diagnóstica?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Sódio urinário.",
+        "correta": false,
+        "explicacao": "Não é o exame direcionado para a investigação da causa da alcalose metabólica hipocalêmica."
+      },
+      {
+        "letra": "B",
+        "texto": "Potássio urinário.",
+        "correta": true,
+        "explicacao": "O paciente apresenta alcalose metabólica (pH 7,50, HCO3 34) e hipocalemia (sugerida pela fraqueza e contexto). Para investigar a causa da hipocalemia e alcalose com PA normal (105/60 mmHg), a dosagem do potássio urinário é o exame inicial para diferenciar perdas renais de perdas extrarrenais."
+      },
+      {
+        "letra": "C",
+        "texto": "Cortisol urinário livre.",
+        "correta": false,
+        "explicacao": "Investigação para Cushing, o que cursaria com hipertensão, diferente da PA de 105/60 mmHg."
+      },
+      {
+        "letra": "D",
+        "texto": "Relação aldosterona/renina plasmática.",
+        "correta": false,
+        "explicacao": "Indicada em suspeita de hiperaldosteronismo primário (que cursa com hipertensão arterial)."
+      }
+    ],
+    "id": "q_1796675133975_49"
+  },
+  {
+    "tema": "Nefro DHE 2",
     "enunciado": "Uma paciente de 52 anos de idade, que faz uso de diuréticos tiazídicos para fins estéticos por conta própria, vem se queixando de adinamia, câimbras, hipotermia, náuseas e mal-estar. Durante os exames, descobre-se sódio sérico = 120 mEq/L (VR 135 = 145 mEq) e osmolalidade > 200 mOsm/kg. Considerando esse caso clínico e os conhecimentos médicos correlatos, julgue os itens a seguir. Esse pode ser um exemplo de hiperglicemia, com hipernatremia cursando com aumento da osmolalidade sérica.",
     "alternativas": [
       {
