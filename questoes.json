@@ -1,6 +1,43 @@
 [
   {
     "tema": "Nefro dç tubuloinstersticiais",
+    "enunciado": "NÃO é situação que aumenta a possibilidade de rabdomiólise grave induzida por estatinas:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Doença hepática obstrutiva.",
+        "correta": true,
+        "explicacao": "Doenças hepáticas obstrutivas não alteram o metabolismo das estatinas de forma a precipitar rabdomiólise direta comparado aos demais fatores de risco clássicos como insuficiência renal, hipotireoidismo e interações medicamentosas."
+      },
+      {
+        "letra": "B",
+        "texto": "Diabetes mellitus.",
+        "correta": false,
+        "explicacao": "Diabetes mellitus é uma comorbidade frequentemente associada a neuropatias e alteração metabólica que pode elevar o risco de toxicidade muscular por estatinas."
+      },
+      {
+        "letra": "C",
+        "texto": "Hipotireoidismo",
+        "correta": false,
+        "explicacao": "O hipotireoidismo diminui o metabolismo e a depuração das estatinas, além de causar miopatia intrínseca, aumentando o risco de rabdomiólise."
+      },
+      {
+        "letra": "D",
+        "texto": "Insuficiência renal.",
+        "correta": false,
+        "explicacao": "A insuficiência renal reduz a excreção de drogas e metabólitos, elevando os níveis séricos de estatinas e o risco de lesão muscular grave."
+      },
+      {
+        "letra": "E",
+        "texto": "Deficiência de vitamina D.",
+        "correta": false,
+        "explicacao": "A deficiência de vitamina D está relacionada à fraqueza muscular e à maior incidência de mialgia e miopatia induzida por estatinas."
+      }
+    ],
+    "id": "q_1796673271878_0"
+  },
+  {
+    "tema": "Nefro dç tubuloinstersticiais",
     "enunciado": "Questão 101 não encontrada no intervalo ou PDF fornecido.",
     "alternativas": [
       {
