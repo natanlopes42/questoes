@@ -64,15 +64,6 @@
       background: #fff;
     }
 
-    input[type="file"] {
-      width: 100%;
-      padding: 10px;
-      border: 2px dashed var(--border);
-      border-radius: 8px;
-      background: #f8fafc;
-      cursor: pointer;
-    }
-
     .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
     .actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 
@@ -180,7 +171,7 @@
 
     <div class="tabs">
       <button class="tab-btn active" id="btnTabStudy" onclick="switchTab('study')">Estudar (Questões Salvas)</button>
-      <button class="tab-btn" id="btnTabAdd" onclick="switchTab('add')">Importar PDF de Questões</button>
+      <button class="tab-btn" id="btnTabAdd" onclick="switchTab('add')">Importar do Google Drive</button>
     </div>
 
     <!-- ABA 1: ESTUDAR -->
@@ -221,9 +212,15 @@
       <div id="quizContainer"></div>
     </div>
 
-    <!-- ABA 2: IMPORTAR PDF -->
+    <!-- ABA 2: IMPORTAR DO GOOGLE DRIVE -->
     <div id="tab-add" class="tab-content">
       <div class="card">
+        <label for="driveUrl">URL do App da Web (Google Apps Script - termina em /exec)</label>
+        <input type="text" id="driveUrl" placeholder="https://script.google.com/macros/s/.../exec">
+
+        <label for="drivePass">Senha do Apps Script</label>
+        <input type="password" id="drivePass" placeholder="A senha que você definiu no código do script">
+
         <label for="apiKey">Chave da API do Gemini (AIza...)</label>
         <input type="password" id="apiKey" placeholder="Cole sua chave do Google AI Studio">
 
@@ -233,7 +230,7 @@
         <div class="row">
           <div>
             <label for="ghOwner">Usuário do GitHub</label>
-            <input type="text" id="ghOwner" placeholder="ex: seunome">
+            <input type="text" id="ghOwner" placeholder="ex: natanlopes42">
           </div>
           <div>
             <label for="ghRepo">Nome do Repositório</label>
@@ -241,14 +238,22 @@
           </div>
         </div>
 
-        <button type="button" class="secondary" style="margin-top:12px;" onclick="saveSettings()">Salvar Configurações neste Navegador</button>
+        <div class="actions-row">
+          <button type="button" class="secondary" onclick="saveSettings()">Salvar Configurações neste Navegador</button>
+          <button type="button" onclick="loadDriveFiles()">Carregar PDFs do Drive</button>
+        </div>
         <div id="settingsStatus" class="hint"></div>
       </div>
 
       <div class="card">
-        <label for="pdfFiles">Selecione o PDF com as questões</label>
-        <input type="file" id="pdfFiles" accept="application/pdf" multiple>
-        <div class="hint">O Gemini vai extrair as questões originais do PDF, resolver e justificar cada alternativa.</div>
+        <label for="pdfSearch">Buscar PDF na pasta do Drive</label>
+        <input type="text" id="pdfSearch" placeholder="Digite parte do nome (ex: Cardio, Nefro, Pneumo...)" oninput="filterDriveList()">
+
+        <label for="drivePdfSelect">Selecione o PDF do Google Drive</label>
+        <select id="drivePdfSelect">
+          <option value="">Clique em "Carregar PDFs do Drive" acima...</option>
+        </select>
+        <div id="driveCountHint" class="hint"></div>
 
         <div class="row">
           <div>
@@ -264,7 +269,7 @@
         <label for="extraPrompt">Instruções extras (opcional)</label>
         <input type="text" id="extraPrompt" placeholder="Ex.: Considerar o gabarito oficial no final do PDF, se houver">
 
-        <button id="generateBtn" class="full" onclick="extractAndSave()">Extrair, Resolver e Salvar no GitHub</button>
+        <button id="generateBtn" class="full" onclick="importFromDriveAndSave()">Baixar do Drive, Resolver e Salvar no GitHub</button>
         <div id="status" class="status"></div>
       </div>
     </div>
@@ -276,12 +281,16 @@
 
     let allQuestions = [];
     let currentFiltered = [];
+    let driveFiles = [];
     let answered = 0;
     let correct = 0;
 
     window.onload = () => {
       loadSettings();
       loadSavedQuestions();
+      if (document.getElementById("driveUrl").value && document.getElementById("drivePass").value) {
+        loadDriveFiles();
+      }
     };
 
     function switchTab(tab) {
@@ -292,6 +301,8 @@
     }
 
     function loadSettings() {
+      document.getElementById("driveUrl").value = localStorage.getItem("drive_script_url") || "";
+      document.getElementById("drivePass").value = localStorage.getItem("drive_script_pass") || "";
       document.getElementById("apiKey").value = localStorage.getItem("gemini_personal_api_key") || "";
       document.getElementById("ghToken").value = localStorage.getItem("gh_personal_token") || "";
 
@@ -311,11 +322,61 @@
     }
 
     function saveSettings() {
+      localStorage.setItem("drive_script_url", document.getElementById("driveUrl").value.trim());
+      localStorage.setItem("drive_script_pass", document.getElementById("drivePass").value.trim());
       localStorage.setItem("gemini_personal_api_key", document.getElementById("apiKey").value.trim());
       localStorage.setItem("gh_personal_token", document.getElementById("ghToken").value.trim());
       localStorage.setItem("gh_owner", document.getElementById("ghOwner").value.trim());
       localStorage.setItem("gh_repo", document.getElementById("ghRepo").value.trim());
       document.getElementById("settingsStatus").textContent = "Configurações salvas neste navegador.";
+    }
+
+    async function loadDriveFiles() {
+      saveSettings();
+      const baseUrl = document.getElementById("driveUrl").value.trim().split("?")[0];
+      const pass = document.getElementById("drivePass").value.trim();
+      const hint = document.getElementById("driveCountHint");
+
+      if (!baseUrl || !pass) {
+        hint.textContent = "Preencha a URL do Apps Script e a Senha primeiro.";
+        return;
+      }
+
+      hint.textContent = "Buscando PDFs no Google Drive...";
+      try {
+        const res = await fetch(`${baseUrl}?acao=list&senha=${encodeURIComponent(pass)}`);
+        const data = await res.json();
+        if (data.erro) throw new Error(data.erro);
+
+        driveFiles = data;
+        filterDriveList();
+      } catch (err) {
+        hint.textContent = "Erro ao carregar lista do Drive: " + err.message;
+      }
+    }
+
+    function filterDriveList() {
+      const term = document.getElementById("pdfSearch").value.trim().toLowerCase();
+      const select = document.getElementById("drivePdfSelect");
+      const hint = document.getElementById("driveCountHint");
+
+      const filtered = driveFiles.filter(f => f.nome.toLowerCase().includes(term));
+      select.innerHTML = "";
+
+      if (!filtered.length) {
+        select.innerHTML = `<option value="">Nenhum PDF encontrado</option>`;
+        hint.textContent = `Total na pasta: ${driveFiles.length} PDFs.`;
+        return;
+      }
+
+      filtered.forEach(f => {
+        const opt = document.createElement("option");
+        opt.value = f.id;
+        opt.textContent = f.nome;
+        select.appendChild(opt);
+      });
+
+      hint.textContent = `Exibindo ${filtered.length} de ${driveFiles.length} PDFs da sua pasta do Drive.`;
     }
 
     function getHistory() {
@@ -380,15 +441,6 @@
       return new TextDecoder().decode(bytes);
     }
 
-    function fileToBase64(file) {
-      return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onload = () => resolve(reader.result.split(",")[1]);
-        reader.onerror = reject;
-        reader.readAsDataURL(file);
-      });
-    }
-
     function updateDeleteButtonState() {
       const selectedTheme = document.getElementById("themeFilter").value;
       document.getElementById("deleteThemeBtn").disabled = (selectedTheme === "ALL");
@@ -407,7 +459,7 @@
         const res = await fetch(`./${FILE_PATH}?t=${Date.now()}`);
         if (res.status === 404) {
           allQuestions = [];
-          statusEl.textContent = "Nenhuma questão salva ainda. Vá na aba 'Importar PDF de Questões' para começar.";
+          statusEl.textContent = "Nenhuma questão salva ainda. Vá na aba 'Importar do Google Drive' para começar.";
           populateThemes();
           renderStudyQuiz();
           return;
@@ -451,13 +503,12 @@
       const ghRepo = document.getElementById("ghRepo").value.trim();
 
       if (!ghToken || !ghOwner || !ghRepo) {
-        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Importar PDF de Questões' e salve.");
+        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Importar do Google Drive' e salve.");
         return;
       }
 
       const countInTheme = allQuestions.filter(q => (q.tema || "Sem tema") === selectedTheme).length;
-      const ok = confirm(`Tem certeza que deseja excluir permanentemente o tema "${selectedTheme}" (${countInTheme} questões) do seu GitHub?`);
-      if (!ok) return;
+      if (!confirm(`Tem certeza que deseja excluir permanentemente o tema "${selectedTheme}" (${countInTheme} questões)?`)) return;
 
       const btn = document.getElementById("deleteThemeBtn");
       const statusEl = document.getElementById("studyStatus");
@@ -473,10 +524,7 @@
         };
 
         const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
-        if (!getRes.ok) {
-          const errData = await getRes.json();
-          throw new Error(errData.message || "Não foi possível ler o arquivo no GitHub.");
-        }
+        if (!getRes.ok) throw new Error("Não foi possível ler o arquivo no GitHub.");
 
         const fileData = await getRes.json();
         const existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
@@ -492,19 +540,15 @@
           })
         });
 
-        if (!putRes.ok) {
-          const errData = await putRes.json();
-          throw new Error(errData.message || "Erro ao salvar exclusão no GitHub.");
-        }
+        if (!putRes.ok) throw new Error("Erro ao salvar exclusão no GitHub.");
 
         allQuestions = remaining;
         document.getElementById("themeFilter").value = "ALL";
         populateThemes();
         renderStudyQuiz(true);
-        statusEl.textContent = `Tema "${selectedTheme}" excluído com sucesso! Restam ${allQuestions.length} questões no banco.`;
+        statusEl.textContent = `Tema "${selectedTheme}" excluído com sucesso!`;
       } catch (err) {
         alert("Erro ao excluir tema: " + err.message);
-        statusEl.textContent = "Erro ao excluir tema: " + err.message;
         updateDeleteButtonState();
       }
     }
@@ -540,7 +584,7 @@
       if (!currentFiltered.length) {
         document.getElementById("scoreBar").style.display = "none";
         if (allQuestions.length > 0) {
-          container.innerHTML = `<div class="card">Nenhuma questão disponível para este filtro. Você já respondeu todas deste tema ou pode mudar o filtro acima para <strong>Todas</strong> ou <strong>Zerar Histórico</strong>.</div>`;
+          container.innerHTML = `<div class="card">Nenhuma questão disponível para este filtro.</div>`;
         }
         return;
       }
@@ -614,14 +658,18 @@
       expDiv.style.display = "block";
     }
 
-    async function extractAndSave() {
+    async function importFromDriveAndSave() {
       saveSettings();
 
+      const baseUrl = document.getElementById("driveUrl").value.trim().split("?")[0];
+      const pass = document.getElementById("drivePass").value.trim();
       const apiKey = document.getElementById("apiKey").value.trim();
       const ghToken = document.getElementById("ghToken").value.trim();
       const ghOwner = document.getElementById("ghOwner").value.trim();
       const ghRepo = document.getElementById("ghRepo").value.trim();
-      const files = document.getElementById("pdfFiles").files;
+
+      const select = document.getElementById("drivePdfSelect");
+      const fileId = select.value;
       const customTheme = document.getElementById("customTheme").value.trim();
       const questionRange = document.getElementById("questionRange").value.trim();
       const extraPrompt = document.getElementById("extraPrompt").value.trim();
@@ -629,32 +677,32 @@
       const statusEl = document.getElementById("status");
       const btn = document.getElementById("generateBtn");
 
-      if (!apiKey || !ghToken || !ghOwner || !ghRepo) {
+      if (!baseUrl || !pass || !apiKey || !ghToken || !ghOwner || !ghRepo) {
         statusEl.className = "status error";
-        statusEl.textContent = "Preencha a chave do Gemini, o Token do GitHub, o Usuário e o Repositório.";
+        statusEl.textContent = "Preencha todas as configurações (Drive, Gemini e GitHub) acima.";
         return;
       }
-      if (!files.length) {
+      if (!fileId) {
         statusEl.className = "status error";
-        statusEl.textContent = "Selecione pelo menos um arquivo PDF.";
+        statusEl.textContent = "Selecione um PDF da lista do Google Drive.";
         return;
       }
-
-      const defaultTheme = customTheme || files[0].name.replace(/\.pdf$/i, "");
 
       btn.disabled = true;
       statusEl.className = "status";
-      statusEl.textContent = "1/3: Lendo PDF(s), extraindo questões originais e gerando justificativas...";
+      statusEl.textContent = "1/4: Baixando PDF direto do Google Drive...";
 
       try {
-        const parts = [];
-        for (const file of files) {
-          const base64 = await fileToBase64(file);
-          parts.push({ inlineData: { mimeType: "application/pdf", data: base64 } });
-        }
+        const driveRes = await fetch(`${baseUrl}?acao=get&id=${encodeURIComponent(fileId)}&senha=${encodeURIComponent(pass)}`);
+        const driveData = await driveRes.json();
+        if (driveData.erro) throw new Error("Drive: " + driveData.erro);
+
+        const defaultTheme = customTheme || driveData.nome.replace(/\.pdf$/i, "");
+
+        statusEl.textContent = "2/4: Extraindo questões e gerando justificativas com o Gemini...";
 
         const promptText = `
-Você receberá um ou mais PDFs contendo questões de múltipla escolha já prontas.
+Você receberá um PDF contendo questões de múltipla escolha já prontas.
 SUA TAREFA:
 - NÃO crie, NÃO invente e NÃO altere questões. Apenas EXTRAIA e TRANSCREVA fielmente o enunciado e todas as alternativas das questões já existentes no PDF.
 ${questionRange ? `- Extraia APENAS as questões do intervalo: ${questionRange}.` : "- Extraia todas as questões presentes no PDF."}
@@ -664,11 +712,14 @@ ${questionRange ? `- Extraia APENAS as questões do intervalo: ${questionRange}.
 ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
         `.trim();
 
-        parts.push({ text: promptText });
-
         const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`;
         const geminiPayload = {
-          contents: [{ parts }],
+          contents: [{
+            parts: [
+              { inlineData: { mimeType: "application/pdf", data: driveData.base64 } },
+              { text: promptText }
+            ]
+          }],
           generationConfig: {
             responseMimeType: "application/json",
             responseSchema: {
@@ -707,7 +758,7 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
         if (!gRes.ok) throw new Error(gData.error?.message || "Erro na API do Gemini.");
 
         const rawText = gData.candidates?.[0]?.content?.parts?.[0]?.text;
-        if (!rawText) throw new Error("O Gemini não retornou texto. Tente enviar um intervalo menor de questões.");
+        if (!rawText) throw new Error("O Gemini não retornou texto. Tente informar um intervalo menor (ex: 1 a 10).");
 
         const newQuestions = JSON.parse(rawText);
         if (!Array.isArray(newQuestions) || newQuestions.length === 0) {
@@ -719,7 +770,7 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
           q.tema = defaultTheme;
         });
 
-        statusEl.textContent = "2/3: Lendo banco atual no GitHub...";
+        statusEl.textContent = "3/4: Lendo banco atual no GitHub...";
 
         const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
         const ghHeaders = {
@@ -741,11 +792,11 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
           throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
         }
 
-        statusEl.textContent = "3/3: Salvando questões resolvidas no GitHub...";
+        statusEl.textContent = "4/4: Salvando questões resolvidas no GitHub...";
 
         const merged = [...newQuestions, ...existingQuestions];
         const putBody = {
-          message: `Importa ${newQuestions.length} questões resolvidas de ${defaultTheme}`,
+          message: `Importa ${newQuestions.length} questões de ${defaultTheme}`,
           content: utf8ToBase64(JSON.stringify(merged, null, 2))
         };
         if (fileSha) putBody.sha = fileSha;
@@ -766,7 +817,7 @@ ${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
         renderStudyQuiz(true);
 
         statusEl.className = "status ok";
-        statusEl.textContent = `${newQuestions.length} questões extraídas, resolvidas e salvas no tema "${defaultTheme}"!`;
+        statusEl.textContent = `${newQuestions.length} questões de "${defaultTheme}" importadas do Drive e salvas no GitHub!`;
       } catch (err) {
         statusEl.className = "status error";
         statusEl.textContent = "Erro: " + err.message;
