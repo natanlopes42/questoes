@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Banco de Questões por PDF</title>
+  <title>Banco de Questões</title>
   <style>
     :root {
       --bg: #f4f6f9;
@@ -27,22 +27,6 @@
 
     h1 { font-size: 1.6rem; margin: 0 0 16px 0; text-align: center; }
 
-    .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
-    .tab-btn {
-      flex: 1;
-      padding: 12px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--text);
-      border-radius: 10px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-
-    .tab-content { display: none; }
-    .tab-content.active { display: block; }
-
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -55,7 +39,7 @@
     label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; margin-top: 12px; }
     label:first-child { margin-top: 0; }
 
-    input[type="password"], input[type="text"], select {
+    select {
       width: 100%;
       padding: 10px 12px;
       border: 1px solid var(--border);
@@ -64,8 +48,8 @@
       background: #fff;
     }
 
-    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
-    .actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 
     button {
       background: var(--primary);
@@ -81,16 +65,10 @@
     button:disabled { background: #94a3b8; cursor: not-allowed; opacity: 0.7; }
     button.secondary { background: #475569; }
     button.secondary:hover { background: #334155; }
-    button.danger { background: #dc2626; }
-    button.danger:hover:not(:disabled) { background: #b91c1c; }
     button.outline-danger { background: #fff; color: #dc2626; border: 1.5px solid #dc2626; }
-    button.outline-danger:hover:not(:disabled) { background: #fef2f2; }
-    button.full { width: 100%; margin-top: 16px; padding: 13px; font-size: 1rem; }
+    button.outline-danger:hover { background: #fef2f2; }
 
-    .hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
-    .status { margin-top: 12px; font-size: 0.92rem; font-weight: 500; }
-    .status.error { color: var(--red-text); }
-    .status.ok { color: var(--green-text); }
+    .hint { font-size: 0.84rem; color: var(--muted); margin-top: 10px; }
 
     .score-bar {
       display: flex;
@@ -115,14 +93,23 @@
       margin-bottom: 10px;
     }
     .question-header { font-size: 0.85rem; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; }
     .theme-badge {
       background: #eff6ff;
       color: #1d4ed8;
       border: 1px solid #bfdbfe;
       padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
+    }
+    .subtheme-badge {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
     }
 
     .enunciado { font-size: 1.02rem; margin-bottom: 16px; white-space: pre-wrap; }
@@ -167,112 +154,47 @@
 </head>
 <body>
   <div class="container">
-    <h1>Banco de Questões por PDF</h1>
+    <h1>Banco de Questões</h1>
 
-    <div class="tabs">
-      <button class="tab-btn active" id="btnTabStudy" onclick="switchTab('study')">Estudar (Questões Salvas)</button>
-      <button class="tab-btn" id="btnTabAdd" onclick="switchTab('add')">Importar do Google Drive</button>
+    <div class="card">
+      <div class="row">
+        <div>
+          <label for="themeFilter">Tema Principal</label>
+          <select id="themeFilter" onchange="onThemeChange()">
+            <option value="ALL">Todos os temas</option>
+          </select>
+        </div>
+        <div>
+          <label for="subthemeFilter">PDF / Assunto</label>
+          <select id="subthemeFilter" onchange="renderStudyQuiz(true)">
+            <option value="ALL">Todos os assuntos</option>
+          </select>
+        </div>
+        <div>
+          <label for="statusFilter">Mostrar</label>
+          <select id="statusFilter" onchange="renderStudyQuiz(true)">
+            <option value="UNANSWERED" selected>Apenas não feitas</option>
+            <option value="WRONG">Apenas erradas (revisão)</option>
+            <option value="ALL">Todas</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button type="button" class="secondary" onclick="loadSavedQuestions()">Atualizar Banco</button>
+        <button type="button" class="secondary" onclick="renderStudyQuiz(true)">Embaralhar</button>
+        <button type="button" class="outline-danger" onclick="resetHistory()">Zerar Histórico de Feitas</button>
+      </div>
+
+      <div id="studyStatus" class="hint">Carregando questões...</div>
     </div>
 
-    <!-- ABA 1: ESTUDAR -->
-    <div id="tab-study" class="tab-content active">
-      <div class="card">
-        <div class="row">
-          <div>
-            <label for="themeFilter">Filtrar por Tema</label>
-            <select id="themeFilter" onchange="onThemeChange()">
-              <option value="ALL">Todos os temas</option>
-            </select>
-          </div>
-          <div>
-            <label for="statusFilter">Mostrar</label>
-            <select id="statusFilter" onchange="renderStudyQuiz()">
-              <option value="UNANSWERED" selected>Apenas não feitas</option>
-              <option value="WRONG">Apenas erradas (revisão)</option>
-              <option value="ALL">Todas (incluindo já feitas)</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="actions-row">
-          <button type="button" class="secondary" onclick="loadSavedQuestions()">Atualizar Banco</button>
-          <button type="button" class="secondary" onclick="renderStudyQuiz(true)">Embaralhar</button>
-          <button type="button" class="outline-danger" onclick="resetHistory()">Zerar Histórico de Feitas</button>
-          <button type="button" id="deleteThemeBtn" class="danger" onclick="deleteSelectedTheme()" disabled>Excluir Tema Selecionado</button>
-        </div>
-
-        <div id="studyStatus" class="hint" style="margin-top:10px;">Carregando questões salvas...</div>
-      </div>
-
-      <div id="scoreBar" class="score-bar" style="display:none;">
-        <span>Nesta sessão: <span id="answeredCount">0</span> / <span id="totalCount">0</span></span>
-        <span>Acertos: <span id="correctCount">0</span></span>
-      </div>
-
-      <div id="quizContainer"></div>
+    <div id="scoreBar" class="score-bar" style="display:none;">
+      <span>Nesta sessão: <span id="answeredCount">0</span> / <span id="totalCount">0</span></span>
+      <span>Acertos: <span id="correctCount">0</span></span>
     </div>
 
-    <!-- ABA 2: IMPORTAR DO GOOGLE DRIVE -->
-    <div id="tab-add" class="tab-content">
-      <div class="card">
-        <label for="driveUrl">URL do App da Web (Google Apps Script - termina em /exec)</label>
-        <input type="text" id="driveUrl" placeholder="https://script.google.com/macros/s/.../exec">
-
-        <label for="drivePass">Senha do Apps Script</label>
-        <input type="password" id="drivePass" placeholder="A senha que você definiu no código do script">
-
-        <label for="apiKey">Chave da API do Gemini (AIza...)</label>
-        <input type="password" id="apiKey" placeholder="Cole sua chave do Google AI Studio">
-
-        <label for="ghToken">Token do GitHub (ghp_... ou github_pat_...)</label>
-        <input type="password" id="ghToken" placeholder="Cole seu Token do GitHub">
-
-        <div class="row">
-          <div>
-            <label for="ghOwner">Usuário do GitHub</label>
-            <input type="text" id="ghOwner" placeholder="ex: natanlopes42">
-          </div>
-          <div>
-            <label for="ghRepo">Nome do Repositório</label>
-            <input type="text" id="ghRepo" placeholder="ex: questoes">
-          </div>
-        </div>
-
-        <div class="actions-row">
-          <button type="button" class="secondary" onclick="saveSettings()">Salvar Configurações neste Navegador</button>
-          <button type="button" onclick="loadDriveFiles()">Carregar PDFs do Drive</button>
-        </div>
-        <div id="settingsStatus" class="hint"></div>
-      </div>
-
-      <div class="card">
-        <label for="pdfSearch">Buscar PDF na pasta do Drive</label>
-        <input type="text" id="pdfSearch" placeholder="Digite parte do nome (ex: Cardio, Nefro, Pneumo...)" oninput="filterDriveList()">
-
-        <label for="drivePdfSelect">Selecione o PDF do Google Drive</label>
-        <select id="drivePdfSelect">
-          <option value="">Clique em "Carregar PDFs do Drive" acima...</option>
-        </select>
-        <div id="driveCountHint" class="hint"></div>
-
-        <div class="row">
-          <div>
-            <label for="customTheme">Nome do Tema (opcional)</label>
-            <input type="text" id="customTheme" placeholder="Se vazio, usa o nome do PDF">
-          </div>
-          <div>
-            <label for="questionRange">Intervalo de questões (opcional)</label>
-            <input type="text" id="questionRange" placeholder="Ex.: 1 a 10 (recomendado para PDFs grandes)">
-          </div>
-        </div>
-
-        <label for="extraPrompt">Instruções extras (opcional)</label>
-        <input type="text" id="extraPrompt" placeholder="Ex.: Considerar o gabarito oficial no final do PDF, se houver">
-
-        <button id="generateBtn" class="full" onclick="importFromDriveAndSave()">Baixar do Drive, Resolver e Salvar no GitHub</button>
-        <div id="status" class="status"></div>
-      </div>
-    </div>
+    <div id="quizContainer"></div>
   </div>
 
   <script>
@@ -281,110 +203,14 @@
 
     let allQuestions = [];
     let currentFiltered = [];
-    let driveFiles = [];
     let answered = 0;
     let correct = 0;
 
-    window.onload = () => {
-      loadSettings();
-      loadSavedQuestions();
-      if (document.getElementById("driveUrl").value && document.getElementById("drivePass").value) {
-        loadDriveFiles();
-      }
-    };
-
-    function switchTab(tab) {
-      document.getElementById("tab-study").classList.toggle("active", tab === "study");
-      document.getElementById("tab-add").classList.toggle("active", tab === "add");
-      document.getElementById("btnTabStudy").classList.toggle("active", tab === "study");
-      document.getElementById("btnTabAdd").classList.toggle("active", tab === "add");
-    }
-
-    function loadSettings() {
-      document.getElementById("driveUrl").value = localStorage.getItem("drive_script_url") || "";
-      document.getElementById("drivePass").value = localStorage.getItem("drive_script_pass") || "";
-      document.getElementById("apiKey").value = localStorage.getItem("gemini_personal_api_key") || "";
-      document.getElementById("ghToken").value = localStorage.getItem("gh_personal_token") || "";
-
-      let savedOwner = localStorage.getItem("gh_owner") || "";
-      let savedRepo = localStorage.getItem("gh_repo") || "";
-
-      if (!savedOwner && location.hostname.endsWith(".github.io")) {
-        savedOwner = location.hostname.replace(".github.io", "");
-      }
-      if (!savedRepo && location.hostname.endsWith(".github.io")) {
-        const parts = location.pathname.split("/").filter(Boolean);
-        if (parts.length > 0) savedRepo = parts[0];
-      }
-
-      document.getElementById("ghOwner").value = savedOwner;
-      document.getElementById("ghRepo").value = savedRepo;
-    }
-
-    function saveSettings() {
-      localStorage.setItem("drive_script_url", document.getElementById("driveUrl").value.trim());
-      localStorage.setItem("drive_script_pass", document.getElementById("drivePass").value.trim());
-      localStorage.setItem("gemini_personal_api_key", document.getElementById("apiKey").value.trim());
-      localStorage.setItem("gh_personal_token", document.getElementById("ghToken").value.trim());
-      localStorage.setItem("gh_owner", document.getElementById("ghOwner").value.trim());
-      localStorage.setItem("gh_repo", document.getElementById("ghRepo").value.trim());
-      document.getElementById("settingsStatus").textContent = "Configurações salvas neste navegador.";
-    }
-
-    async function loadDriveFiles() {
-      saveSettings();
-      const baseUrl = document.getElementById("driveUrl").value.trim().split("?")[0];
-      const pass = document.getElementById("drivePass").value.trim();
-      const hint = document.getElementById("driveCountHint");
-
-      if (!baseUrl || !pass) {
-        hint.textContent = "Preencha a URL do Apps Script e a Senha primeiro.";
-        return;
-      }
-
-      hint.textContent = "Buscando PDFs no Google Drive...";
-      try {
-        const res = await fetch(`${baseUrl}?acao=list&senha=${encodeURIComponent(pass)}`);
-        const data = await res.json();
-        if (data.erro) throw new Error(data.erro);
-
-        driveFiles = data;
-        filterDriveList();
-      } catch (err) {
-        hint.textContent = "Erro ao carregar lista do Drive: " + err.message;
-      }
-    }
-
-    function filterDriveList() {
-      const term = document.getElementById("pdfSearch").value.trim().toLowerCase();
-      const select = document.getElementById("drivePdfSelect");
-      const hint = document.getElementById("driveCountHint");
-
-      const filtered = driveFiles.filter(f => f.nome.toLowerCase().includes(term));
-      select.innerHTML = "";
-
-      if (!filtered.length) {
-        select.innerHTML = `<option value="">Nenhum PDF encontrado</option>`;
-        hint.textContent = `Total na pasta: ${driveFiles.length} PDFs.`;
-        return;
-      }
-
-      filtered.forEach(f => {
-        const opt = document.createElement("option");
-        opt.value = f.id;
-        opt.textContent = f.nome;
-        select.appendChild(opt);
-      });
-
-      hint.textContent = `Exibindo ${filtered.length} de ${driveFiles.length} PDFs da sua pasta do Drive.`;
-    }
+    window.onload = () => loadSavedQuestions();
 
     function getHistory() {
-      try {
-        return JSON.parse(localStorage.getItem(HISTORY_KEY) || "{}");
-      } catch {
-        return {};
-      }
+      try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || "{}"); }
+      catch { return {}; }
     }
 
     function saveQuestionHistory(qId, isCorrect) {
@@ -396,7 +222,7 @@
     function resetHistory() {
       if (!confirm("Deseja zerar o histórico de questões já respondidas neste dispositivo?")) return;
       localStorage.removeItem(HISTORY_KEY);
-      renderStudyQuiz();
+      renderStudyQuiz(true);
     }
 
     function getQuestionId(q) {
@@ -428,29 +254,6 @@
         .replace(/'/g, "&#039;");
     }
 
-    function utf8ToBase64(str) {
-      const bytes = new TextEncoder().encode(str);
-      let binary = "";
-      bytes.forEach(b => binary += String.fromCharCode(b));
-      return btoa(binary);
-    }
-
-    function base64ToUtf8(b64) {
-      const binary = atob(b64.replace(/\n/g, ""));
-      const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
-      return new TextDecoder().decode(bytes);
-    }
-
-    function updateDeleteButtonState() {
-      const selectedTheme = document.getElementById("themeFilter").value;
-      document.getElementById("deleteThemeBtn").disabled = (selectedTheme === "ALL");
-    }
-
-    function onThemeChange() {
-      updateDeleteButtonState();
-      renderStudyQuiz();
-    }
-
     async function loadSavedQuestions() {
       const statusEl = document.getElementById("studyStatus");
       statusEl.textContent = "Carregando banco de questões...";
@@ -459,29 +262,28 @@
         const res = await fetch(`./${FILE_PATH}?t=${Date.now()}`);
         if (res.status === 404) {
           allQuestions = [];
-          statusEl.textContent = "Nenhuma questão salva ainda. Vá na aba 'Importar do Google Drive' para começar.";
-          populateThemes();
-          renderStudyQuiz();
+          statusEl.textContent = "Aguardando o robô do Google Apps Script importar o primeiro PDF...";
           return;
         }
-        if (!res.ok) throw new Error("Não foi possível ler o arquivo de questões.");
+        if (!res.ok) throw new Error("Erro ao carregar questoes.json");
 
         allQuestions = await res.json();
         populateThemes();
+        populateSubthemes();
         renderStudyQuiz(true);
       } catch (err) {
-        statusEl.textContent = "Banco vazio ou aguardando publicação do GitHub Pages.";
+        statusEl.textContent = "Erro ao carregar banco: " + err.message;
       }
     }
 
     function populateThemes() {
       const select = document.getElementById("themeFilter");
       const currentVal = select.value;
-      const themes = [...new Set(allQuestions.map(q => q.tema || "Sem tema"))].sort();
+      const themes = [...new Set(allQuestions.map(q => q.tema || "Geral"))].sort();
 
       select.innerHTML = `<option value="ALL">Todos os temas (${allQuestions.length})</option>`;
       themes.forEach(theme => {
-        const count = allQuestions.filter(q => (q.tema || "Sem tema") === theme).length;
+        const count = allQuestions.filter(q => (q.tema || "Geral") === theme).length;
         const opt = document.createElement("option");
         opt.value = theme;
         opt.textContent = `${theme} (${count})`;
@@ -490,91 +292,51 @@
 
       if (themes.includes(currentVal)) select.value = currentVal;
       else select.value = "ALL";
-
-      updateDeleteButtonState();
     }
 
-    async function deleteSelectedTheme() {
+    function populateSubthemes() {
       const selectedTheme = document.getElementById("themeFilter").value;
-      if (selectedTheme === "ALL") return;
+      const select = document.getElementById("subthemeFilter");
+      const baseList = selectedTheme === "ALL"
+        ? allQuestions
+        : allQuestions.filter(q => (q.tema || "Geral") === selectedTheme);
 
-      const ghToken = document.getElementById("ghToken").value.trim();
-      const ghOwner = document.getElementById("ghOwner").value.trim();
-      const ghRepo = document.getElementById("ghRepo").value.trim();
+      const subthemes = [...new Set(baseList.map(q => q.subtema || q.tema || "Geral"))].sort();
+      select.innerHTML = `<option value="ALL">Todos os assuntos (${baseList.length})</option>`;
+      subthemes.forEach(sub => {
+        const count = baseList.filter(q => (q.subtema || q.tema || "Geral") === sub).length;
+        const opt = document.createElement("option");
+        opt.value = sub;
+        opt.textContent = `${sub} (${count})`;
+        select.appendChild(opt);
+      });
+    }
 
-      if (!ghToken || !ghOwner || !ghRepo) {
-        alert("Para excluir um tema do GitHub, preencha o Token do GitHub, Usuário e Repositório na aba 'Importar do Google Drive' e salve.");
-        return;
-      }
-
-      const countInTheme = allQuestions.filter(q => (q.tema || "Sem tema") === selectedTheme).length;
-      if (!confirm(`Tem certeza que deseja excluir permanentemente o tema "${selectedTheme}" (${countInTheme} questões)?`)) return;
-
-      const btn = document.getElementById("deleteThemeBtn");
-      const statusEl = document.getElementById("studyStatus");
-      btn.disabled = true;
-      statusEl.textContent = `Excluindo tema "${selectedTheme}" no GitHub...`;
-
-      try {
-        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
-        const ghHeaders = {
-          "Authorization": `Bearer ${ghToken}`,
-          "Accept": "application/vnd.github+json",
-          "Content-Type": "application/json"
-        };
-
-        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
-        if (!getRes.ok) throw new Error("Não foi possível ler o arquivo no GitHub.");
-
-        const fileData = await getRes.json();
-        const existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
-        const remaining = existingQuestions.filter(q => (q.tema || "Sem tema") !== selectedTheme);
-
-        const putRes = await fetch(ghApiUrl, {
-          method: "PUT",
-          headers: ghHeaders,
-          body: JSON.stringify({
-            message: `Remove tema: ${selectedTheme}`,
-            content: utf8ToBase64(JSON.stringify(remaining, null, 2)),
-            sha: fileData.sha
-          })
-        });
-
-        if (!putRes.ok) throw new Error("Erro ao salvar exclusão no GitHub.");
-
-        allQuestions = remaining;
-        document.getElementById("themeFilter").value = "ALL";
-        populateThemes();
-        renderStudyQuiz(true);
-        statusEl.textContent = `Tema "${selectedTheme}" excluído com sucesso!`;
-      } catch (err) {
-        alert("Erro ao excluir tema: " + err.message);
-        updateDeleteButtonState();
-      }
+    function onThemeChange() {
+      populateSubthemes();
+      renderStudyQuiz(true);
     }
 
     function renderStudyQuiz(shuffle = true) {
       const selectedTheme = document.getElementById("themeFilter").value;
+      const selectedSub = document.getElementById("subthemeFilter").value;
       const statusFilter = document.getElementById("statusFilter").value;
       const history = getHistory();
 
-      let list = selectedTheme === "ALL"
-        ? allQuestions
-        : allQuestions.filter(q => (q.tema || "Sem tema") === selectedTheme);
+      let list = allQuestions;
+      if (selectedTheme !== "ALL") list = list.filter(q => (q.tema || "Geral") === selectedTheme);
+      if (selectedSub !== "ALL") list = list.filter(q => (q.subtema || q.tema || "Geral") === selectedSub);
 
-      const totalTheme = list.length;
+      const totalFiltered = list.length;
 
-      if (statusFilter === "UNANSWERED") {
-        list = list.filter(q => !history[getQuestionId(q)]);
-      } else if (statusFilter === "WRONG") {
-        list = list.filter(q => history[getQuestionId(q)] === "wrong");
-      }
+      if (statusFilter === "UNANSWERED") list = list.filter(q => !history[getQuestionId(q)]);
+      else if (statusFilter === "WRONG") list = list.filter(q => history[getQuestionId(q)] === "wrong");
 
       currentFiltered = shuffle ? shuffleArray(list) : list;
 
-      const statusEl = document.getElementById("studyStatus");
       const doneCount = Object.keys(history).length;
-      statusEl.textContent = `Banco total: ${allQuestions.length} questões | Já feitas: ${doneCount} | Exibindo agora: ${currentFiltered.length} de ${totalTheme}`;
+      document.getElementById("studyStatus").textContent =
+        `Banco total: ${allQuestions.length} questões | Já feitas: ${doneCount} | Exibindo agora: ${currentFiltered.length} de ${totalFiltered}`;
 
       const container = document.getElementById("quizContainer");
       container.innerHTML = "";
@@ -622,7 +384,10 @@
         card.innerHTML = `
           <div class="question-meta">
             <span class="question-header">Questão ${qIndex + 1}</span>
-            <span class="theme-badge">${escapeHtml(q.tema || "Sem tema")}</span>
+            <div class="badges">
+              <span class="theme-badge">${escapeHtml(q.tema || "Geral")}</span>
+              ${q.subtema ? `<span class="subtheme-badge">${escapeHtml(q.subtema)}</span>` : ""}
+            </div>
           </div>
           <div class="enunciado">${escapeHtml(q.enunciado)}</div>
           <div class="options">${optionsHtml}</div>
@@ -656,174 +421,6 @@
       document.getElementById("answeredCount").textContent = answered;
       document.getElementById("correctCount").textContent = correct;
       expDiv.style.display = "block";
-    }
-
-    async function importFromDriveAndSave() {
-      saveSettings();
-
-      const baseUrl = document.getElementById("driveUrl").value.trim().split("?")[0];
-      const pass = document.getElementById("drivePass").value.trim();
-      const apiKey = document.getElementById("apiKey").value.trim();
-      const ghToken = document.getElementById("ghToken").value.trim();
-      const ghOwner = document.getElementById("ghOwner").value.trim();
-      const ghRepo = document.getElementById("ghRepo").value.trim();
-
-      const select = document.getElementById("drivePdfSelect");
-      const fileId = select.value;
-      const customTheme = document.getElementById("customTheme").value.trim();
-      const questionRange = document.getElementById("questionRange").value.trim();
-      const extraPrompt = document.getElementById("extraPrompt").value.trim();
-
-      const statusEl = document.getElementById("status");
-      const btn = document.getElementById("generateBtn");
-
-      if (!baseUrl || !pass || !apiKey || !ghToken || !ghOwner || !ghRepo) {
-        statusEl.className = "status error";
-        statusEl.textContent = "Preencha todas as configurações (Drive, Gemini e GitHub) acima.";
-        return;
-      }
-      if (!fileId) {
-        statusEl.className = "status error";
-        statusEl.textContent = "Selecione um PDF da lista do Google Drive.";
-        return;
-      }
-
-      btn.disabled = true;
-      statusEl.className = "status";
-      statusEl.textContent = "1/4: Baixando PDF direto do Google Drive...";
-
-      try {
-        const driveRes = await fetch(`${baseUrl}?acao=get&id=${encodeURIComponent(fileId)}&senha=${encodeURIComponent(pass)}`);
-        const driveData = await driveRes.json();
-        if (driveData.erro) throw new Error("Drive: " + driveData.erro);
-
-        const defaultTheme = customTheme || driveData.nome.replace(/\.pdf$/i, "");
-
-        statusEl.textContent = "2/4: Extraindo questões e gerando justificativas com o Gemini...";
-
-        const promptText = `
-Você receberá um PDF contendo questões de múltipla escolha já prontas.
-SUA TAREFA:
-- NÃO crie, NÃO invente e NÃO altere questões. Apenas EXTRAIA e TRANSCREVA fielmente o enunciado e todas as alternativas das questões já existentes no PDF.
-${questionRange ? `- Extraia APENAS as questões do intervalo: ${questionRange}.` : "- Extraia todas as questões presentes no PDF."}
-- Para cada questão extraída, resolva-a com precisão, marcando qual alternativa é a correta (correta: true) e as demais como incorretas (correta: false).
-- Para TODAS as alternativas (tanto a correta quanto cada uma das erradas), escreva uma explicação clara, objetiva e fundamentada justificando por que está certa ou errada.
-- Preencha o campo "tema" com "${defaultTheme}".
-${extraPrompt ? `- Instrução adicional: ${extraPrompt}` : ""}
-        `.trim();
-
-        const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`;
-        const geminiPayload = {
-          contents: [{
-            parts: [
-              { inlineData: { mimeType: "application/pdf", data: driveData.base64 } },
-              { text: promptText }
-            ]
-          }],
-          generationConfig: {
-            responseMimeType: "application/json",
-            responseSchema: {
-              type: "ARRAY",
-              items: {
-                type: "OBJECT",
-                properties: {
-                  tema: { type: "STRING" },
-                  enunciado: { type: "STRING" },
-                  alternativas: {
-                    type: "ARRAY",
-                    items: {
-                      type: "OBJECT",
-                      properties: {
-                        letra: { type: "STRING" },
-                        texto: { type: "STRING" },
-                        correta: { type: "BOOLEAN" },
-                        explicacao: { type: "STRING" }
-                      },
-                      required: ["letra", "texto", "correta", "explicacao"]
-                    }
-                  }
-                },
-                required: ["tema", "enunciado", "alternativas"]
-              }
-            }
-          }
-        };
-
-        const gRes = await fetch(geminiUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(geminiPayload)
-        });
-        const gData = await gRes.json();
-        if (!gRes.ok) throw new Error(gData.error?.message || "Erro na API do Gemini.");
-
-        const rawText = gData.candidates?.[0]?.content?.parts?.[0]?.text;
-        if (!rawText) throw new Error("O Gemini não retornou texto. Tente informar um intervalo menor (ex: 1 a 10).");
-
-        const newQuestions = JSON.parse(rawText);
-        if (!Array.isArray(newQuestions) || newQuestions.length === 0) {
-          throw new Error("Nenhuma questão foi encontrada neste PDF.");
-        }
-
-        newQuestions.forEach((q, idx) => {
-          q.id = `q_${Date.now()}_${idx}`;
-          q.tema = defaultTheme;
-        });
-
-        statusEl.textContent = "3/4: Lendo banco atual no GitHub...";
-
-        const ghApiUrl = `https://api.github.com/repos/${encodeURIComponent(ghOwner)}/${encodeURIComponent(ghRepo)}/contents/${FILE_PATH}`;
-        const ghHeaders = {
-          "Authorization": `Bearer ${ghToken}`,
-          "Accept": "application/vnd.github+json",
-          "Content-Type": "application/json"
-        };
-
-        let existingQuestions = [];
-        let fileSha = null;
-
-        const getRes = await fetch(ghApiUrl, { headers: ghHeaders });
-        if (getRes.ok) {
-          const fileData = await getRes.json();
-          fileSha = fileData.sha;
-          existingQuestions = JSON.parse(base64ToUtf8(fileData.content));
-        } else if (getRes.status !== 404) {
-          const errData = await getRes.json();
-          throw new Error("Erro ao acessar GitHub: " + (errData.message || getRes.status));
-        }
-
-        statusEl.textContent = "4/4: Salvando questões resolvidas no GitHub...";
-
-        const merged = [...newQuestions, ...existingQuestions];
-        const putBody = {
-          message: `Importa ${newQuestions.length} questões de ${defaultTheme}`,
-          content: utf8ToBase64(JSON.stringify(merged, null, 2))
-        };
-        if (fileSha) putBody.sha = fileSha;
-
-        const putRes = await fetch(ghApiUrl, {
-          method: "PUT",
-          headers: ghHeaders,
-          body: JSON.stringify(putBody)
-        });
-
-        if (!putRes.ok) {
-          const errData = await putRes.json();
-          throw new Error("Erro ao salvar no GitHub: " + (errData.message || putRes.status));
-        }
-
-        allQuestions = merged;
-        populateThemes();
-        renderStudyQuiz(true);
-
-        statusEl.className = "status ok";
-        statusEl.textContent = `${newQuestions.length} questões de "${defaultTheme}" importadas do Drive e salvas no GitHub!`;
-      } catch (err) {
-        statusEl.className = "status error";
-        statusEl.textContent = "Erro: " + err.message;
-      } finally {
-        btn.disabled = false;
-      }
     }
   </script>
 </body>
