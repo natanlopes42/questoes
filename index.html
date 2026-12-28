@@ -390,6 +390,14 @@
             </div>
           </div>
           <div class="enunciado">${escapeHtml(q.enunciado)}</div>
+          ${q.tem_imagem && q.pdf_id ? `
+  <div style="margin-bottom: 14px;">
+    <a href="https://drive.google.com/file/d/${encodeURIComponent(q.pdf_id)}/view" target="_blank" rel="noopener"
+       style="display:inline-block; background:#eff6ff; color:#1d4ed8; border:1px solid #93c5fd; padding:8px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:0.9rem;">
+      🖼️ Abrir imagem original no PDF ${q.pagina_pdf ? `(Página ${q.pagina_pdf})` : ""}
+    </a>
+  </div>
+` : ""}
           <div class="options">${optionsHtml}</div>
           <div class="explanations" id="exp-${qIndex}">
             <h4>Comentários das alternativas</h4>
